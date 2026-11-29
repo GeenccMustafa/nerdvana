@@ -5,49 +5,58 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-11-28T03:23:55Z</updated>
+  <updated>2026-11-29T03:22:11Z</updated>
   <author><name>Nerdvana</name></author>
   <entry>
     <id>tag:nerdvana,2026:video:cmGMlzXlbUQ</id>
-    <title>▶ Can You Catch Lightning in a Bottle?</title>
+    <title>▶ I Caught Lightning in a Bottle</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cmGMlzXlbUQ"/>
-    <updated>2026-11-27T14:00:00Z</updated>
-    <summary>Video · Mark Rober · 5.5M views · 25 min</summary>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Video · Mark Rober · 12.0M views · 25 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:WbM7GP7QoEM</id>
-    <title>▶ Scientists Said This Wave Was Impossible</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=WbM7GP7QoEM"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Veritasium · 8.4M views · 28 min</summary>
+    <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
+    <title>▶ You Were Right About my Braces</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=dei21VQ_NuU"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.2M views · 15 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:8cc6fec76c</id>
+    <title>Qualcomm's Oryon 3 Reaches the Top</title>
+    <link href="https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top"/>
+    <updated>2026-11-26T02:14:27Z</updated>
+    <summary>Article · Chips and Cheese · ▲ 80 on Hacker News · 20 min read
+
+Qualcomm’s laptop effort had humble beginnings.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SyLzrF7LeUY</id>
-    <title>▶ The iPhone Duo's Weird Redemption Arc</title>
+    <title>▶ The iPhone Duo’s Bizarre Comeback</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SyLzrF7LeUY"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 5.3M views · 11 min</summary>
+    <summary>Video · Mrwhosetheboss · 5.7M views · 11 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:-Cd_JmKG1SM</id>
     <title>▶ I've Been Keeping This A Secret</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=-Cd_JmKG1SM"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.1M views · 18 min</summary>
+    <summary>Video · Marques Brownlee · 4.2M views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Jatwf_XOncE</id>
     <title>▶ Math's million dollar problem is solved... and nobody knows how</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Jatwf_XOncE"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.7M views · 6 min</summary>
+    <summary>Video · Fireship · 1.9M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:dadebd14f2</id>
     <title>Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
     <link href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Article · Discovered · ▲ 420 on Hacker News · 7 min read
+    <summary>Article · Discovered · ▲ 422 on Hacker News · 7 min read
 
 From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the…</summary>
   </entry>
@@ -56,7 +65,7 @@ From February 2027, Google's terms require AI agents to reach Gmail, Drive and t
     <title>Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</title>
     <link href="https://scottaaronson.blog/?p=10379"/>
     <updated>2026-11-25T19:01:13Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 2036 on Hacker News · 53 min read
+    <summary>Article · Scott Aaronson · ▲ 2048 on Hacker News · 53 min read
 
 I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we ha…</summary>
   </entry>
@@ -65,14 +74,14 @@ I feel like my previous posts (and post titles), and podcasts, and talks, have f
     <title>In C++, = default and {} are not the same constructor</title>
     <link href="https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/"/>
     <updated>2026-11-25T15:20:15Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 129 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 130 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:1d62290067</id>
     <title>Multiagent coding is the future</title>
     <link href="https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/"/>
     <updated>2026-11-25T03:15:00Z</updated>
-    <summary>Article · Kalzumeus (patio11) · ▲ 80 on Hacker News · 18 min read
+    <summary>Article · Kalzumeus (patio11) · ▲ 82 on Hacker News · 18 min read
 
 Like many people with engineering degrees, I didn’t make it to thirty as an engineer. Doctors who manage doctors are doctors; lawyers who manage lawyers are lawyers; engineers who manage engineers are either engineering…</summary>
   </entry>
@@ -90,7 +99,7 @@ See I don’t even like alcohol much. Like, I’ll have a half-glass of wine at 
     <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
     <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"/>
     <updated>2026-11-24T13:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 356 on Hacker News · 19 min read
+    <summary>Article · OpenAI · ▲ 358 on Hacker News · 19 min read
 
 GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</summary>
   </entry>
@@ -99,28 +108,51 @@ GPT-6 models design protein structures and sequences using reasoning and code. L
     <title>▶ I'm Starting Over</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cc5C8hRblBY"/>
     <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 5.6M views · 22 min</summary>
+    <summary>Video · Marques Brownlee · 5.8M views · 22 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Ip5EiqbuBpE</id>
     <title>▶ Mac Gaming is Solved But Not By Apple</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Ip5EiqbuBpE"/>
     <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.6M views · 19 min</summary>
+    <summary>Video · Linus Tech Tips · 2.8M views · 19 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:PjGlt3y-Nco</id>
     <title>▶ How did they crack the Riemann Hypothesis? - Numberphile</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=PjGlt3y-Nco"/>
     <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Numberphile · 1.7M views · 27 min</summary>
+    <summary>Video · Numberphile · 1.8M views · 27 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:jP9yjEDlc4k</id>
+    <title>▶ Google's mid-tier model just beat its own flagship...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=jP9yjEDlc4k"/>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.6M views · 5 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:gF09cRVoX_w</id>
+    <title>▶ JENSEN RETURNS TO NVIDIA. THE CIRCUS MUST CONTINUE.</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=gF09cRVoX_w"/>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <summary>Video · Gamers Nexus · 1.1M views · 52 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:60167006a5</id>
+    <title>Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux</title>
+    <link href="https://openai.com/index/introducing-shirudo/"/>
+    <updated>2026-11-23T21:20:00Z</updated>
+    <summary>Article · OpenAI · ▲ 90 on Hacker News · 4 min read
+
+OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:c8be8459a2</id>
     <title>Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
     <link href="https://research.google/blog/supercharging-transformer-residual-connections/"/>
     <updated>2026-11-23T17:21:12Z</updated>
-    <summary>Article · Google Research · ▲ 164 on Hacker News · 7 min read
+    <summary>Article · Google Research · ▲ 601 on Hacker News · 7 min read
 
 Kyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, Google Research</summary>
   </entry>
@@ -129,40 +161,8 @@ Kyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, G
     <title>When in Doubt, Flail About</title>
     <link href="https://www.seangoedecke.com/when-in-doubt-flail-about/"/>
     <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Article · Sean Goedecke · ▲ 134 on Hacker News · 6 min read
+    <summary>Article · Sean Goedecke · ▲ 135 on Hacker News · 6 min read
 
 When you’re working in an unclear situation — you have no clear guidance, or you don’t know what will help — the best course of action is often just to flail…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:gicEOsFtMxw</id>
-    <title>▶ I Tested The World's Most Dangerous Animals</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=gicEOsFtMxw"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Video · Mark Rober · 27.0M views · 34 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:zqzk43bSdDI</id>
-    <title>▶ We've been asking: “What if AI solved the Riemann Hypothesis?”</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=zqzk43bSdDI"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Video · 3Blue1Brown · 3.5M views · 14 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:bd545a438b</id>
-    <title>Perplexity and Intelligence</title>
-    <link href="https://openai.com/index/perplexity-and-intelligence/"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 721 on Hacker News · 7 min read
-
-How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:c1eb51f93d</id>
-    <title>Notes on the discrete Fourier transform (DFT)</title>
-    <link href="https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/"/>
-    <updated>2026-11-21T22:26:00Z</updated>
-    <summary>Article · Eli Bendersky · ▲ 107 on Hacker News · 10 min read
-
-In the previous post on this topic , we’ve seen how the Discrete-Time Fourier Series (DTFS) and transform (DTFT) are used to analyze infinite-duration periodic and non-periodic discrete signals. Now, it’s time to turn…</summary>
   </entry>
 </feed>
