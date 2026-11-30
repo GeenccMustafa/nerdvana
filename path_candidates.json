@@ -1,15 +1,6 @@
 [
  {
   "path": "agents",
-  "step": "What are AI Agents?",
-  "current": "What are AI Agents?",
-  "kind": "v",
-  "candidate": "nAubbmlhPfI",
-  "title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
-  "gain": 0.036
- },
- {
-  "path": "agents",
   "step": "Python + AI: Large Language Models",
   "current": "Python + AI: Large Language Models",
   "kind": "v",

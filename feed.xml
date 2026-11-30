@@ -5,58 +5,72 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-11-29T03:22:11Z</updated>
+  <updated>2026-11-30T03:21:27Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:ffa42bb335</id>
+    <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
+    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html"/>
+    <updated>2026-11-28T10:37:40Z</updated>
+    <summary>Article · Discovered · ▲ 984 on Hacker News · 8 min read
+
+tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing…</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:cmGMlzXlbUQ</id>
     <title>▶ I Caught Lightning in a Bottle</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cmGMlzXlbUQ"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Mark Rober · 12.0M views · 25 min</summary>
+    <summary>Video · Mark Rober · 15.0M views · 25 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:sPGzM3ktJVE</id>
+    <title>▶ The wild world of tech in 2027...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=sPGzM3ktJVE"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.7M views · 12 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
     <title>▶ You Were Right About my Braces</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=dei21VQ_NuU"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.2M views · 15 min</summary>
+    <summary>Video · Linus Tech Tips · 1.4M views · 15 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:8cc6fec76c</id>
-    <title>Qualcomm's Oryon 3 Reaches the Top</title>
-    <link href="https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top"/>
-    <updated>2026-11-26T02:14:27Z</updated>
-    <summary>Article · Chips and Cheese · ▲ 80 on Hacker News · 20 min read
-
-Qualcomm’s laptop effort had humble beginnings.</summary>
+    <id>tag:nerdvana,2026:video:WbM7GP7QoEM</id>
+    <title>▶ Scientists Said This Wave Was Impossible</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=WbM7GP7QoEM"/>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <summary>Video · Veritasium · 10.0M views · 28 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SyLzrF7LeUY</id>
-    <title>▶ The iPhone Duo’s Bizarre Comeback</title>
+    <title>▶ The iPhone Duo’s Weird Comeback</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SyLzrF7LeUY"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 5.7M views · 11 min</summary>
+    <summary>Video · Mrwhosetheboss · 6.0M views · 11 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:-Cd_JmKG1SM</id>
     <title>▶ I've Been Keeping This A Secret</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=-Cd_JmKG1SM"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.2M views · 18 min</summary>
+    <summary>Video · Marques Brownlee · 4.3M views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Jatwf_XOncE</id>
-    <title>▶ Math's million dollar problem is solved... and nobody knows how</title>
+    <title>▶ 17 million lines of AI slop just cracked a 167-year-old math problem...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Jatwf_XOncE"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.9M views · 6 min</summary>
+    <summary>Video · Fireship · 2.1M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:dadebd14f2</id>
     <title>Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
     <link href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Article · Discovered · ▲ 422 on Hacker News · 7 min read
+    <summary>Article · Discovered · ▲ 425 on Hacker News · 7 min read
 
 From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the…</summary>
   </entry>
@@ -65,7 +79,7 @@ From February 2027, Google's terms require AI agents to reach Gmail, Drive and t
     <title>Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</title>
     <link href="https://scottaaronson.blog/?p=10379"/>
     <updated>2026-11-25T19:01:13Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 2048 on Hacker News · 53 min read
+    <summary>Article · Scott Aaronson · ▲ 2050 on Hacker News · 53 min read
 
 I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we ha…</summary>
   </entry>
@@ -74,7 +88,7 @@ I feel like my previous posts (and post titles), and podcasts, and talks, have f
     <title>In C++, = default and {} are not the same constructor</title>
     <link href="https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/"/>
     <updated>2026-11-25T15:20:15Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 130 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 131 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:1d62290067</id>
@@ -95,6 +109,15 @@ Like many people with engineering degrees, I didn’t make it to thirty as an en
 See I don’t even like alcohol much. Like, I’ll have a half-glass of wine at a fancy dinner if everyone else is having some, or one beer at a reception, but that’s it. These days, …</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:article:f5319246d6</id>
+    <title>Werner Vogels' Tech predictions for 2027 and beyond</title>
+    <link href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html"/>
+    <updated>2026-11-24T13:30:00Z</updated>
+    <summary>Article · All Things Distributed · ▲ 103 on Hacker News · 18 min read
+
+Robotics, space, biotech, and of course AI, are converging to power a golden era of innovation. Some of my predictions are a reality check, while others imagine what is possible in the decade to come.</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:article:e32ed061be</id>
     <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
     <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"/>
@@ -108,7 +131,7 @@ GPT-6 models design protein structures and sequences using reasoning and code. L
     <title>▶ I'm Starting Over</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cc5C8hRblBY"/>
     <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 5.8M views · 22 min</summary>
+    <summary>Video · Marques Brownlee · 5.9M views · 22 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Ip5EiqbuBpE</id>
@@ -125,20 +148,6 @@ GPT-6 models design protein structures and sequences using reasoning and code. L
     <summary>Video · Numberphile · 1.8M views · 27 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:jP9yjEDlc4k</id>
-    <title>▶ Google's mid-tier model just beat its own flagship...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=jP9yjEDlc4k"/>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.6M views · 5 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:gF09cRVoX_w</id>
-    <title>▶ JENSEN RETURNS TO NVIDIA. THE CIRCUS MUST CONTINUE.</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=gF09cRVoX_w"/>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Video · Gamers Nexus · 1.1M views · 52 min</summary>
-  </entry>
-  <entry>
     <id>tag:nerdvana,2026:article:60167006a5</id>
     <title>Shirudo: OpenAI and Cisco's open-source runtime for shielding unpatched Linux</title>
     <link href="https://openai.com/index/introducing-shirudo/"/>
@@ -152,17 +161,8 @@ OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps t
     <title>Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
     <link href="https://research.google/blog/supercharging-transformer-residual-connections/"/>
     <updated>2026-11-23T17:21:12Z</updated>
-    <summary>Article · Google Research · ▲ 601 on Hacker News · 7 min read
+    <summary>Article · Google Research · ▲ 624 on Hacker News · 7 min read
 
 Kyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, Google Research</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:f174abc5c6</id>
-    <title>When in Doubt, Flail About</title>
-    <link href="https://www.seangoedecke.com/when-in-doubt-flail-about/"/>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>Article · Sean Goedecke · ▲ 135 on Hacker News · 6 min read
-
-When you’re working in an unclear situation — you have no clear guidance, or you don’t know what will help — the best course of action is often just to flail…</summary>
   </entry>
 </feed>
