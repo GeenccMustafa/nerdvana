@@ -346,9 +346,7 @@
      {
       "k": "v",
       "note": "The security problem every agent with tools has, and the ways to limit the damage.",
-      "swap": "What Is a Prompt Injection Attack?",
-      "id": "e4KUdwh8rGo",
-      "pin": "jrHRe9lSqqA"
+      "id": "jrHRe9lSqqA"
      },
      {
       "k": "v",
@@ -1625,9 +1623,7 @@
      {
       "k": "v",
       "note": "How attackers get hold of passwords: five methods explained.",
-      "swap": "How Hackers Steal Passwords: 5 Attack Methods Explained",
-      "id": "Wf520OJDzfs",
-      "pin": "vKPGZHoHX8k"
+      "id": "vKPGZHoHX8k"
      },
      {
       "k": "a",
@@ -11974,6 +11970,11 @@
     "steps": [
      {
       "k": "v",
+      "id": "ueLPr_YjAnY",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "F8NKVhkZZWI",
       "note": ""
      },
@@ -12299,12 +12300,27 @@
      },
      {
       "k": "v",
+      "id": "-Mip_TAht3M",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "TmtNq5pELvk",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "4LINhsEZEDI",
       "note": ""
      },
      {
       "k": "v",
       "id": "OX9-zSfT4xI",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "8CGOcXDFyls",
       "note": ""
      },
      {
@@ -13985,6 +14001,11 @@
     "steps": [
      {
       "k": "v",
+      "id": "svGRZtwuUs4",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "DGI4vucR71w",
       "note": ""
      },
@@ -14041,6 +14062,21 @@
      {
       "k": "v",
       "id": "y2cwbmOy12U",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "_iVIugwpiUI",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "aDHf1r6ZZRA",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "J61-q-mk9y0",
       "note": ""
      }
     ]
@@ -14481,6 +14517,26 @@
      {
       "k": "v",
       "id": "v5tm5EAzsAs",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "4VmugsE-iP0",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "JGtkTjn4120",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "BOCjybvJYM4",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "VZzUhELgYk4",
       "note": ""
      }
     ]
@@ -16428,7 +16484,7 @@
      },
      {
       "k": "v",
-      "id": "tQp1YkB2Tgs",
+      "id": "ukzA54oxToc",
       "note": ""
      },
      {
@@ -16479,11 +16535,6 @@
      {
       "k": "v",
       "id": "WK2BvjOYTCQ",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "ukzA54oxToc",
       "note": ""
      }
     ]
@@ -17006,6 +17057,11 @@
      {
       "k": "v",
       "id": "uoSynlTDyMs",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "rkByitBwAQo",
       "note": ""
      }
     ]
