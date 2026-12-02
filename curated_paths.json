@@ -1538,6 +1538,11 @@
             "v": "1nENigGr-a0",
             "t": "System Design Was HARD - Until You Knew the Trade-Offs",
             "note": "Every design decision is a trade-off; this names the ones you meet most."
+          },
+          {
+            "v": "lfIvJF1ia6M",
+            "t": "Lesson 145 - Analyzing Tradeoffs",
+            "note": "Mark Richards on how to actually weigh one trade-off against another."
           }
         ]
       },
@@ -1555,6 +1560,11 @@
             "note": "Why simple solutions win in practice even though complex ones are easier to sell."
           },
           {
+            "v": "4MEKu2TcEHM",
+            "t": "Don't Walk Away from Complexity, Run • Venkat Subramaniam • GOTO 2018",
+            "note": "Venkat Subramaniam on spotting accidental complexity and getting rid of it."
+          },
+          {
             "a": "b3121f9a1c",
             "t": "Systems that defy detailed understanding",
             "note": "How to work with systems too big for anyone to fully understand."
@@ -1564,6 +1574,16 @@
       {
         "title": "Code that lasts",
         "steps": [
+          {
+            "v": "-J3wNP6u5YU",
+            "t": "Naming Things in Code",
+            "note": "Good names do most of the work of making code readable."
+          },
+          {
+            "v": "CFRhGnuXG-4",
+            "t": "Why You Shouldn't Nest Your Code",
+            "note": "Flattening deeply nested code with early returns and extraction."
+          },
           {
             "v": "eiDyK_ofPPM",
             "t": "Cohesion and Coupling: Write BETTER PYTHON CODE Part 1",
@@ -1575,9 +1595,14 @@
             "note": "The SOLID principles, each shown with a small refactor."
           },
           {
-            "v": "0mcP8ZpUR38",
-            "t": "Composition Is Better Than Inheritance in Python",
-            "note": "Why composing small pieces usually beats deep inheritance trees."
+            "v": "hxGOiiR9ZKg",
+            "t": "The Flaws of Inheritance",
+            "note": "Where inheritance goes wrong, and composition with interfaces instead."
+          },
+          {
+            "v": "rQlMtztiAoA",
+            "t": "Abstraction Can Make Your Code Worse",
+            "note": "Abstraction has a cost: every layer adds coupling."
           },
           {
             "a": "1d9550edfe",
@@ -1595,19 +1620,29 @@
             "note": "A fast tour of ten classic patterns, to know the names."
           },
           {
-            "v": "g7EGMWvJ1fI",
-            "t": "I Hate Long If-Elif Chains: This Design Pattern Solved It Once and For All",
-            "note": "One pattern (strategy) applied to a real mess of if/elif branches."
+            "v": "v9ejT8FO-7I",
+            "t": "Strategy Pattern – Design Patterns (ep 1)",
+            "note": "Strategy, the first episode of Christopher Okhravi's series built on Head First Design Patterns."
           },
           {
-            "v": "NU_1StN5Tkk",
-            "t": "Design Patterns in Plain English | Mosh Hamedani",
-            "note": "The longer walk-through: the Gang of Four patterns in plain English, with examples."
+            "v": "_BpmfnqjgzQ",
+            "t": "Observer Pattern – Design Patterns (ep 2)",
+            "note": "Observer: letting objects react to changes without knowing about each other."
+          },
+          {
+            "v": "EcFVTgRHJLM",
+            "t": "Factory Method Pattern – Design Patterns (ep 4)",
+            "note": "Factory Method: leaving the choice of which class to create to subclasses. The rest of the series is on his channel."
+          },
+          {
+            "v": "J1f5b4vcxCQ",
+            "t": "Dependency Injection, The Best Pattern",
+            "note": "Dependency injection, the pattern that makes code easy to test and change."
           }
         ]
       },
       {
-        "title": "Architecture",
+        "title": "Architecture: the basics",
         "steps": [
           {
             "a": "171e59e28a",
@@ -1615,9 +1650,24 @@
             "note": "Martin Fowler's guide: what architecture is and why it matters."
           },
           {
+            "v": "Ic6q7S48Mho",
+            "t": "Lesson 6 - Classifying Architecture Patterns",
+            "note": "Mark Richards on sorting architecture styles into a few families."
+          },
+          {
             "v": "f6zXyq4VPP8",
             "t": "Top 5 Most Used Architecture Patterns",
             "note": "Layered, event-driven, microservices and other common shapes side by side."
+          },
+          {
+            "v": "PzEox3szeRc",
+            "t": "\"Good Enough\" Architecture • Stefan Tilkov • GOTO 2019",
+            "note": "Stefan Tilkov on architecture that is good enough instead of perfect."
+          },
+          {
+            "v": "LMBqGPLvonU",
+            "t": "Lesson 55 - Architecture Decision Records",
+            "note": "Architecture decision records: writing down why, not just what."
           },
           {
             "a": "124b1e5317",
@@ -1625,9 +1675,29 @@
             "note": "Write down your project's architecture in one short file; here's how."
           },
           {
+            "a": "27fdda2525",
+            "t": "Conway’s Law",
+            "note": "Conway's law: systems end up shaped like the teams that build them."
+          }
+        ]
+      },
+      {
+        "title": "Architecture styles",
+        "steps": [
+          {
             "a": "69c853c062",
             "t": "Monolith First",
             "note": "Start with a monolith and split it only once the boundaries are clear."
+          },
+          {
+            "v": "ikuu3QIuJuc",
+            "t": "Lesson 159 - Modular Monolith Architecture",
+            "note": "The modular monolith: clear boundaries without a network in between."
+          },
+          {
+            "v": "Ys_W6MyWOCw",
+            "t": "Clean Architecture Example & Breakdown - Do I use it?",
+            "note": "Clean architecture shown on a real codebase, and when Derek Comartin uses it."
           },
           {
             "a": "b70b99e50a",
@@ -1635,19 +1705,14 @@
             "note": "What microservices give you and what they cost."
           },
           {
-            "v": "hrvx8Nv9eQA",
-            "t": "Unlock the Power of Event-Driven Architecture: How Netflix & Uber Handle Billions of Events",
-            "note": "Event-driven architecture and how large companies use it."
+            "v": "STKCRSUsyP0",
+            "t": "The Many Meanings of Event-Driven Architecture • Martin Fowler • GOTO 2017",
+            "note": "Martin Fowler on the different things people mean by event-driven."
           },
           {
             "a": "cb90daccde",
             "t": "In Defense of Simple Architectures",
             "note": "Dan Luu's case for simple architectures, with a real company as the example."
-          },
-          {
-            "a": "27fdda2525",
-            "t": "Conway’s Law",
-            "note": "Conway's law: systems end up shaped like the teams that build them."
           }
         ]
       },
@@ -1670,9 +1735,9 @@
             "note": "Caching helps until it doesn't: the pitfalls to know."
           },
           {
-            "a": "8dd38a29e3",
-            "t": "A Beginner's Guide to Scaling to 11M+ Users on Amazon's AWS",
-            "note": "One architecture growing step by step from one user to millions. The System design path goes deeper."
+            "v": "kb-m2fasdDY",
+            "t": "What I Wish I Had Known Before Scaling Uber to 1000 Services • Matt Ranney • GOTO 2016",
+            "note": "Lessons from growing Uber to a thousand services. The System design path goes deeper."
           }
         ]
       },
@@ -1683,6 +1748,11 @@
             "a": "3333867c01",
             "t": "Technical Debt",
             "note": "Technical debt: what it is and when it's worth paying down."
+          },
+          {
+            "v": "gHLqroFX2Eg",
+            "t": "Lesson 7 - Analyzing Architecture: Structural Decay",
+            "note": "How an architecture decays over time, and how to see it happening."
           },
           {
             "a": "cc193c5c44",
