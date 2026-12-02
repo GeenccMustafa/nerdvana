@@ -642,16 +642,12 @@
      {
       "k": "a",
       "note": "How one routing mistake took down large parts of the internet.",
-      "swap": "How Verizon and a BGP Optimizer Knocked Large Parts of the Internet Offline Today",
-      "id": "bec507f95c",
-      "pin": "81a022d49d"
+      "id": "81a022d49d"
      },
      {
       "k": "a",
       "note": "What it takes to run DNS for millions of people.",
-      "swap": "1.1.1.1: Fast, privacy-first consumer DNS service",
-      "id": "3aaf6dea91",
-      "pin": "1e37988bd1"
+      "id": "1e37988bd1"
      }
     ]
    }
@@ -769,7 +765,9 @@
      {
       "k": "v",
       "note": "Start here: the whole language in two hours. Variables, strings, numbers, lists, loops and functions. Code along.",
-      "id": "K5KVEU3aaeQ"
+      "swap": "Python Full Course for Beginners",
+      "id": "s3KhqPjBPaQ",
+      "pin": "K5KVEU3aaeQ"
      },
      {
       "k": "v",
@@ -961,6 +959,142 @@
   ]
  },
  {
+  "id": "rust",
+  "title": "Rust",
+  "level": "Intermediate",
+  "blurb": "Rust for people who already code: why it exists, ownership and borrowing, modelling data with enums and traits, fearless concurrency and async, and an honest look at where it pays off.",
+  "checked": "2026-12-02",
+  "sections": [
+   {
+    "title": "Why Rust",
+    "steps": [
+     {
+      "k": "v",
+      "note": "The pitch in two minutes: memory safety without a garbage collector.",
+      "id": "5C_HPTJg5ek"
+     },
+     {
+      "k": "v",
+      "note": "What sets Rust apart from the languages you know, before any syntax.",
+      "id": "v6RxJsk8otY"
+     }
+    ]
+   },
+   {
+    "title": "First steps",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Install Rust and write your first program.",
+      "fresh": "Rust Tutorial #1 - Introduction To Rust Programming",
+      "id": "2hXNd6x9sZs",
+      "pin": "T_KrYLW4jw8"
+     },
+     {
+      "k": "v",
+      "note": "Cargo, rustfmt and the tooling you'll use every day.",
+      "id": "gvgBUY8iNO4"
+     },
+     {
+      "k": "v",
+      "note": "Variables, mutability and shadowing, the first places Rust differs.",
+      "id": "xYgfW8cIbMA"
+     },
+     {
+      "k": "a",
+      "note": "A fast tour of the syntax you'll keep meeting, read with a playground open.",
+      "id": "f8e840454c"
+     }
+    ]
+   },
+   {
+    "title": "Ownership and borrowing",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Where ownership comes from: RAII, and how Rust frees memory without a GC.",
+      "id": "pTMvh6VzDls"
+     },
+     {
+      "k": "a",
+      "note": "Julia Evans untangles references and borrows, the idea that trips everyone up.",
+      "id": "a8cf39ca5d"
+     },
+     {
+      "k": "v",
+      "note": "The borrow checker shown on small examples, for anyone coming from a GC language.",
+      "id": "ZNFdkTIzdXM"
+     }
+    ]
+   },
+   {
+    "title": "Modelling data",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Structs, enums and traits in place of classes and inheritance.",
+      "id": "z-0-bbc80JM"
+     },
+     {
+      "k": "v",
+      "note": "Why enums with data, plus Option and Result, replace null and exceptions.",
+      "id": "Epwlk4B90vk"
+     },
+     {
+      "k": "a",
+      "note": "Traits explained by the Rust team: generics that cost nothing at runtime.",
+      "id": "3bc9a3acee"
+     }
+    ]
+   },
+   {
+    "title": "Concurrency and async",
+    "steps": [
+     {
+      "k": "a",
+      "note": "How ownership makes data races a compile-time error.",
+      "id": "61d4f2a21b"
+     },
+     {
+      "k": "v",
+      "note": "Async Rust in practice with Tokio, the runtime most projects use.",
+      "id": "dOzrO40jgbU"
+     },
+     {
+      "k": "a",
+      "note": "Why async Rust is designed the way it is, from one of its designers.",
+      "id": "a7e0bf7346"
+     }
+    ]
+   },
+   {
+    "title": "Rust in the real world",
+    "steps": [
+     {
+      "k": "a",
+      "note": "A Rust tool many Python developers already use, and why it's so fast.",
+      "id": "bdea9ada10"
+     },
+     {
+      "k": "a",
+      "note": "Rust earns a permanent place in the Linux kernel.",
+      "id": "3990add739"
+     },
+     {
+      "k": "a",
+      "note": "A seasoned systems programmer on what Rust gets right and what still hurts.",
+      "id": "375ad0ca68"
+     },
+     {
+      "k": "a",
+      "note": "The honest counterweight: when Rust is not the right choice.",
+      "id": "efc4ce8911"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "git",
   "title": "Git and GitHub",
   "level": "Beginner",
@@ -993,7 +1127,9 @@
      {
       "k": "v",
       "note": "GitHub: remotes, pushing, pull requests and collaborating.",
-      "id": "vA5TTz6BXhY"
+      "swap": "Git & GitHub Crash Course 2025",
+      "id": "ulQA5tjJark",
+      "pin": "vA5TTz6BXhY"
      }
     ]
    },
@@ -1181,7 +1317,9 @@
      {
       "k": "v",
       "note": "A fast map of the whole web development landscape.",
-      "id": "u72H_zZzkcw"
+      "swap": "Web Development In 2023 - A Practical Guide",
+      "id": "iBcpIPPXja8",
+      "pin": "u72H_zZzkcw"
      },
      {
       "k": "a",
@@ -1251,7 +1389,9 @@
      {
       "k": "v",
       "note": "Components and props: building UIs out of pieces.",
-      "id": "SqcY0GlETPk"
+      "swap": "React Tutorial for Beginners",
+      "id": "dMH1_YtUTSQ",
+      "pin": "SqcY0GlETPk"
      },
      {
       "k": "v",
@@ -1271,7 +1411,9 @@
      {
       "k": "v",
       "note": "JavaScript on the server with Node.js.",
-      "id": "32M1al-Y6Ag"
+      "swap": "Node.js Crash Course",
+      "id": "OIBIXYLJjsI",
+      "pin": "32M1al-Y6Ag"
      },
      {
       "k": "v",
@@ -1806,9 +1948,7 @@
      {
       "k": "a",
       "note": "Saving 100 terabytes of memory in a DNS server.",
-      "swap": "Saving 100 terabytes of memory by optimizing 1.1.1.1's DNS cache",
-      "id": "7838772372",
-      "pin": "9d6c2943b9"
+      "id": "9d6c2943b9"
      },
      {
       "k": "a",

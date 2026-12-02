@@ -5,37 +5,28 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-02T03:21:52Z</updated>
+  <updated>2026-12-02T16:29:39Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:1f0dc6aca5</id>
+    <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
+    <link href="https://deepmind.google/models/gemma/cellgemma/"/>
+    <updated>2026-12-02T08:41:23Z</updated>
+    <summary>Article · Google DeepMind · ▲ 442 on Hacker News · 10 min read</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:or7HNFrK3Lg</id>
     <title>▶ Something Is Very Wrong Inside Neptune</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=or7HNFrK3Lg"/>
-    <updated>2026-12-01T15:00:00Z</updated>
-    <summary>Video · Kurzgesagt – In a Nutshell · 2.2M views · 14 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:859f8ff254</id>
-    <title>Post-quantum cryptography is still safe</title>
-    <link href="https://blog.cloudflare.com/pq-is-still-safe/"/>
-    <updated>2026-12-01T01:04:14Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 230 on Hacker News · 5 min read
-
-Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:FaxbxdI64UM</id>
-    <title>▶ We Can See Forces Now</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=FaxbxdI64UM"/>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Video · Steve Mould · 1.2M views · 14 min</summary>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Video · Kurzgesagt – In a Nutshell · 3.6M views · 14 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:6cc4bc8eda</id>
     <title>Ty 1.0: Fast Python type checker and language server</title>
     <link href="https://astral.sh/blog/ty-1.0"/>
     <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Article · Astral · ▲ 479 on Hacker News · 12 min read
+    <summary>Article · Astral · ▲ 674 on Hacker News · 12 min read
 
 ty, Astral's Python type checker and language server, is now stable and ready for production use.</summary>
   </entry>
@@ -44,41 +35,55 @@ ty, Astral's Python type checker and language server, is now stable and ready fo
     <title>Writing a paper is no longer a signal</title>
     <link href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"/>
     <updated>2026-11-30T21:27:13Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 376 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 383 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:38afd7725f</id>
     <title>Cryptanalytic result from Anthropic: paper title leaked</title>
     <link href="https://scottaaronson.blog/?p=10405"/>
     <updated>2026-11-30T18:17:02Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 556 on Hacker News · 47 min read
+    <summary>Article · Scott Aaronson · ▲ 559 on Hacker News · 47 min read
 
 So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:2708d4a69e</id>
-    <title>Netflix turns low-fidelity media into production-grade HDR with GlowNet</title>
-    <link href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"/>
-    <updated>2026-11-30T17:01:05Z</updated>
-    <summary>Article · Netflix TechBlog · ▲ 226 on Hacker News
-
-Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced…</summary>
+    <id>tag:nerdvana,2026:video:vOTsLo-nT5I</id>
+    <title>▶ The $40 GTA 6 Gaming Setup is MUCH Better Than You'd Think</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=vOTsLo-nT5I"/>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.5M views · 19 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:453a7f5a85</id>
     <title>People must remain in control of the future</title>
     <link href="https://openai.com/index/people-must-remain-in-control-of-the-future/"/>
     <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 308 on Hacker News · 3 min read
+    <summary>Article · OpenAI · ▲ 309 on Hacker News · 3 min read
 
 OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:vOTsLo-nT5I</id>
-    <title>▶ The $40 GTA 6 Gaming Setup is MUCH Better Than You'd Think</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=vOTsLo-nT5I"/>
+    <id>tag:nerdvana,2026:video:FMJrEzK1wz4</id>
+    <title>▶ "No-one was close to solving The Riemann Hypothesis" - Numberphile</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=FMJrEzK1wz4"/>
     <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.5M views · 19 min</summary>
+    <summary>Video · Numberphile · 2.0M views · 19 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
+    <title>▶ You Were Right About my Braces</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=dei21VQ_NuU"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.6M views · 15 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:d3f22cc891</id>
+    <title>Code-driven AI illustrations are more useful than images from image models</title>
+    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
+    <updated>2026-11-28T17:45:40Z</updated>
+    <summary>Article · Simon Willison · ▲ 379 on Hacker News · 5 min read
+
+An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ffa42bb335</id>
@@ -94,7 +99,7 @@ tl;dr Motivated by recent discussions of AI research sabotage, we ran a prelimin
     <title>▶ I Caught Lightning in a Bottle</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cmGMlzXlbUQ"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Mark Rober · 18.0M views · 25 min</summary>
+    <summary>Video · Mark Rober · 19.0M views · 25 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:sPGzM3ktJVE</id>
@@ -104,27 +109,27 @@ tl;dr Motivated by recent discussions of AI research sabotage, we ran a prelimin
     <summary>Video · Fireship · 2.3M views · 12 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:FMJrEzK1wz4</id>
-    <title>▶ "No-one was close to solving The Riemann Hypothesis" - Numberphile</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=FMJrEzK1wz4"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Numberphile · 1.9M views · 19 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
-    <title>▶ You Were Right About my Braces</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=dei21VQ_NuU"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.6M views · 15 min</summary>
-  </entry>
-  <entry>
     <id>tag:nerdvana,2026:article:2e331e5df5</id>
     <title>Bob's Company</title>
     <link href="https://lucumr.pocoo.org/2026/11/28/bob/"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Article · Armin Ronacher · ▲ 488 on Hacker News · 2 min read
+    <summary>Article · Armin Ronacher · ▲ 506 on Hacker News · 2 min read
 
 AI put an owner back into the driver’s seat.</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:-Cd_JmKG1SM</id>
+    <title>▶ I've Been Keeping This A Secret</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=-Cd_JmKG1SM"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Video · Marques Brownlee · 4.4M views · 18 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:Jatwf_XOncE</id>
+    <title>▶ Math's million dollar problem is solved... and nobody knows how</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=Jatwf_XOncE"/>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <summary>Video · Fireship · 2.5M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:WbM7GP7QoEM</id>
@@ -135,24 +140,17 @@ AI put an owner back into the driver’s seat.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SyLzrF7LeUY</id>
-    <title>▶ The iPhone Duo’s Weird Comeback</title>
+    <title>▶ The iPhone Duo’s Bizarre Comeback</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SyLzrF7LeUY"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 6.3M views · 11 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:Jatwf_XOncE</id>
-    <title>▶ 17 million lines of AI slop just cracked a 167-year-old math problem...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=Jatwf_XOncE"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.4M views · 6 min</summary>
+    <summary>Video · Mrwhosetheboss · 6.4M views · 11 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:dadebd14f2</id>
     <title>Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
     <link href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Article · Discovered · ▲ 427 on Hacker News · 7 min read
+    <summary>Article · Discovered · ▲ 428 on Hacker News · 7 min read
 
 From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the…</summary>
   </entry>
