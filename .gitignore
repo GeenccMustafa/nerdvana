@@ -6,3 +6,5 @@ __pycache__/
 transcripts/
 .cache/
 raw_articles/
+.wrangler/
+.dev.vars

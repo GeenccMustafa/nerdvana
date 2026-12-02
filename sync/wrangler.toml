@@ -1,0 +1,9 @@
+name = "nerdvana-sync"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Create it once with `npx wrangler d1 create nerdvana-sync` and paste the id it prints here.
+[[d1_databases]]
+binding = "DB"
+database_name = "nerdvana-sync"
+database_id = "71850b7f-a785-48c2-b46d-a5ae93a7453c"

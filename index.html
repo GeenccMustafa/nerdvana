@@ -189,6 +189,14 @@ select.chip { padding-right: 8px; }
 .up-label { font: 500 11px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--fg2); margin: 4px 4px 8px; }
 #upLabel { margin-top: 14px; }
 
+#syncBtn[data-on="1"] { color: var(--accent); border-color: var(--accent); }
+.sync-dlg { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--fg); padding: 20px; width: min(360px, calc(100vw - 32px)); }
+.sync-dlg::backdrop { background: rgba(0,0,0,.45); }
+.sync-dlg h2 { margin: 0 0 6px; font-size: 18px; }
+.sync-dlg p { margin: 0 0 14px; color: var(--fg2); font-size: 14px; }
+.sync-dlg input { width: 100%; height: 38px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); font: inherit; margin-bottom: 12px; }
+.sync-dlg .row { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.sync-dlg .err { color: #d64545; min-height: 1em; margin: -4px 0 10px; font-size: 13px; }
 .toast { position: fixed; left: 50%; bottom: max(24px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 70; background: var(--fg); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-weight: 500; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
 
 main { padding-block: 20px 60px; min-width: 0; }
@@ -372,6 +380,8 @@ body[data-mode="articles"] #tvBtn { display: none; }
         <button class="btn primary" id="tvBtn" type="button">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m8 2 4 3 4-3"/></svg>TV mode</button>
         <button class="btn icon-btn" id="themeBtn" type="button" aria-label="Toggle theme" title="Theme">◐</button>
+        <button class="btn icon-btn" id="syncBtn" type="button" aria-label="Sync across browsers" title="Sync across browsers">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-9.96A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7z"/></svg></button>
       </div>
     </div>
     <div class="filters">
@@ -485,6 +495,20 @@ body[data-mode="articles"] #tvBtn { display: none; }
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<dialog class="sync-dlg" id="syncDlg" aria-labelledby="syncTitle">
+  <form id="syncIn" method="dialog">
+    <h2 id="syncTitle">Sync</h2>
+    <p>Sign in to keep what you've watched, saved and where you stopped the same in every browser.</p>
+    <input id="syncPw" type="password" autocomplete="current-password" placeholder="Password" required>
+    <div class="err" id="syncErr"></div>
+    <div class="row"><button class="btn" type="button" value="cancel" id="syncCancel">Cancel</button><button class="btn primary" type="submit">Sign in</button></div>
+  </form>
+  <div id="syncOut" hidden>
+    <h2>Sync is on</h2>
+    <p id="syncInfo"></p>
+    <div class="row"><button class="btn" type="button" id="syncOff">Sign out</button><button class="btn" type="button" id="syncNow">Sync now</button><button class="btn primary" type="button" id="syncClose">Done</button></div>
+  </div>
+</dialog>
 
 <div class="tv" id="tv" hidden>
   <div class="frame"><div id="tvPlayer"></div></div>
@@ -504,8 +528,81 @@ body[data-mode="articles"] #tvBtn { display: none; }
 const $ = s => document.querySelector(s);
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} if (SYNC_KEYS.has(k)) syncTouch(k); },
 };
+
+/* ---------- Sync across browsers ----------
+   Signed in, these keys are kept by a small Cloudflare Worker (sync/worker.js). Each key carries the time it
+   last changed here and the newer copy wins; the first sign-in in a browser merges instead, so nothing is lost. */
+const SYNC_URL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://localhost:8787" : "https://nerdvana-sync.muerselerhan.workers.dev";
+const SYNC_KEYS = new Set(["seen", "read", "later", "readLater", "progress", "ytonly", "theme", "cc", "autoplay"]);
+const raw = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const sync = { token: localStorage.getItem("syncToken"), ts: raw("syncTs", {}), dirty: new Set(raw("syncDirty", [])), timer: null, last: 0, busy: false };
+const syncSave = () => { localStorage.setItem("syncTs", JSON.stringify(sync.ts)); localStorage.setItem("syncDirty", JSON.stringify([...sync.dirty])); };
+function syncTouch(k) {
+  sync.ts[k] = Date.now();
+  if (sync.token) { sync.dirty.add(k); clearTimeout(sync.timer); sync.timer = setTimeout(syncPush, 4000); }
+  syncSave();
+}
+const syncFetch = (path, opt = {}) => fetch(SYNC_URL + path, { ...opt, headers: { "Content-Type": "application/json", ...(sync.token ? { Authorization: "Bearer " + sync.token } : {}) } });
+function syncSignedOut(msg) {
+  sync.token = null; sync.dirty.clear(); localStorage.removeItem("syncToken"); localStorage.removeItem("syncFirstDone"); syncSave(); renderSync();
+  if (msg) toast(msg);
+}
+async function syncPush(keepalive = false) {
+  clearTimeout(sync.timer);
+  if (!sync.token || !sync.dirty.size) return;
+  const data = {};
+  for (const k of sync.dirty) { const v = localStorage.getItem(k); if (v != null) data[k] = { v: JSON.parse(v), ts: sync.ts[k] || Date.now() }; }
+  try {
+    const r = await syncFetch("/state", { method: "POST", body: JSON.stringify({ data }), keepalive });
+    if (r.status === 401) return syncSignedOut("Signed out of sync");
+    if (!r.ok) throw new Error(r.status);
+    // keys changed again while this was in flight stay dirty for the next push
+    for (const [k, x] of Object.entries(data)) if ((sync.ts[k] || 0) <= x.ts) sync.dirty.delete(k);
+    sync.last = Date.now(); syncSave(); renderSync();
+  } catch { if (!keepalive) sync.timer = setTimeout(syncPush, 60000); }
+}
+// The first sign-in in a browser keeps both sides: lists are joined, progress keeps the latest per video
+function syncMerge(k, mine, theirs) {
+  if (k === "progress") { const out = { ...theirs };
+    for (const [id, p] of Object.entries(mine || {})) if (!out[id] || (p.at || 0) > (out[id].at || 0)) out[id] = p;
+    return out; }
+  if (Array.isArray(mine) && Array.isArray(theirs)) return [...new Set([...theirs, ...mine])];
+  return theirs;
+}
+// Brings the server's copy in; true when something here changed (the page then reloads to show it)
+async function syncPull() {
+  if (!sync.token || sync.busy) return false;
+  sync.busy = true;
+  try {
+    const r = await syncFetch("/state");
+    if (r.status === 401) { syncSignedOut("Signed out of sync"); return false; }
+    if (!r.ok) throw new Error(r.status);
+    const { data } = await r.json(), first = !localStorage.getItem("syncFirstDone"), now = Date.now();
+    let changed = false;
+    for (const k of SYNC_KEYS) {
+      const there = data[k], mine = localStorage.getItem(k);
+      if (first && mine != null) {
+        const merged = there ? syncMerge(k, JSON.parse(mine), there.v) : JSON.parse(mine), s = JSON.stringify(merged);
+        if (s !== mine) { localStorage.setItem(k, s); changed = true; }
+        sync.ts[k] = now; sync.dirty.add(k);
+      } else if (there && there.ts > (sync.ts[k] || 0)) {
+        if (JSON.stringify(there.v) !== mine) { localStorage.setItem(k, JSON.stringify(there.v)); changed = true; }
+        sync.ts[k] = there.ts; sync.dirty.delete(k);
+      } else if (mine != null && (!there || (sync.ts[k] || 0) > there.ts)) sync.dirty.add(k);   // newer here, or never sent
+    }
+    localStorage.setItem("syncFirstDone", "1"); sync.last = now; syncSave(); renderSync();
+    await syncPush();
+    return changed;
+  } finally { sync.busy = false; }
+}
+function syncPullAndReload() {
+  syncPull().then(changed => {
+    if (changed && !sessionStorage.getItem("syncReloaded")) { sessionStorage.setItem("syncReloaded", "1"); location.reload(); }
+    else sessionStorage.removeItem("syncReloaded");
+  }).catch(() => {});
+}
 const theme = store.get("theme", null);
 if (theme) document.documentElement.dataset.theme = theme;
 $("#themeBtn").onclick = () => {
@@ -1559,6 +1656,41 @@ window.addEventListener("pagehide", saveCurrentProgress);
     clearTimeout(tt); tt = setTimeout(() => { taps = 0; }, 1000);
     if (++taps >= 5) { taps = 0; location.href = "https://geenccmustafa.github.io/cme295-turkce-rehber/"; }
   });
+}
+
+function renderSync() {
+  $("#syncBtn").dataset.on = sync.token ? "1" : "";
+  $("#syncBtn").title = sync.token ? "Sync is on" : "Sync across browsers";
+  $("#syncIn").hidden = !!sync.token; $("#syncOut").hidden = !sync.token;
+  $("#syncInfo").textContent = sync.last ? `Last synced ${new Date(sync.last).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}.` : "Not synced yet.";
+}
+$("#syncBtn").onclick = () => { renderSync(); $("#syncErr").textContent = ""; $("#syncDlg").showModal(); if (!sync.token) $("#syncPw").focus(); };
+$("#syncCancel").onclick = $("#syncClose").onclick = () => $("#syncDlg").close();
+$("#syncIn").onsubmit = async e => {
+  e.preventDefault();
+  $("#syncErr").textContent = "Signing in…";
+  try {
+    const r = await fetch(SYNC_URL + "/login", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ password: $("#syncPw").value }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) { $("#syncErr").textContent = d.error || "Couldn't sign in"; return; }
+    sync.token = d.token; localStorage.setItem("syncToken", d.token); $("#syncPw").value = "";
+    const changed = await syncPull();
+    $("#syncDlg").close();
+    if (changed) location.reload(); else { renderSync(); toast("Sync is on"); }
+  } catch { $("#syncErr").textContent = "Couldn't reach the sync server"; }
+};
+$("#syncOff").onclick = () => { syncPush(); syncSignedOut(); $("#syncDlg").close(); toast("Signed out. This browser keeps its own copy."); };
+$("#syncNow").onclick = () => syncPull().then(changed => changed ? location.reload() : toast("Up to date")).catch(() => toast("Couldn't reach the sync server"));
+renderSync();
+if (sync.token) {
+  syncPullAndReload();
+  // back to a tab left open elsewhere: catch up first, so old data here doesn't win over newer data
+  let hiddenAt = 0;
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) { hiddenAt = Date.now(); syncPush(true); return; }
+    if (Date.now() - hiddenAt > 5 * 60 * 1000 && $("#watch").hidden && $("#tv").hidden) syncPullAndReload();
+  });
+  window.addEventListener("pagehide", () => syncPush(true));
 }
 
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { state.q = norm(e.target.value.trim()); renderFilters(); apply(); }, 150); });

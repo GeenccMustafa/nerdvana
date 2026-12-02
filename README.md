@@ -176,6 +176,22 @@ Run locally:
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
+## Sync across browsers
+
+Watched and read items, Watch later, where you stopped in each video and a few settings live in the browser's `localStorage`. The cloud button in the header signs in to a small Cloudflare Worker ([`sync/worker.js`](sync/worker.js), with a D1 database) that keeps one copy of them, so every browser you sign in from picks up where you left off. One password, set as a Worker secret, signs in; it is never in this repo. Each key keeps the time it last changed and the newer copy wins; the first sign-in in a browser joins both sides instead, so nothing is lost. Ten wrong passwords lock sign-in for 15 minutes.
+
+Set it up once:
+
+```bash
+cd sync
+npx wrangler login
+npx wrangler d1 create nerdvana-sync      # paste the database_id it prints into wrangler.toml
+npx wrangler secret put SYNC_PASSWORD     # pick a long password
+npx wrangler deploy                       # prints https://nerdvana-sync.<you>.workers.dev
+```
+
+Then put that address in `SYNC_URL` in `index.html`. To try it locally, put `SYNC_PASSWORD="…"` in `sync/.dev.vars` (git-ignored) and run `npx wrangler dev`; on `localhost` the site talks to it at port 8787.
+
 ## Suggest a channel or blog
 
 Know a great channel or blog that's missing? Suggest a [channel](https://github.com/GeenccMustafa/nerdvana/issues/new?template=suggest-channel.yml) or a [blog](https://github.com/GeenccMustafa/nerdvana/issues/new?template=suggest-blog.yml).
