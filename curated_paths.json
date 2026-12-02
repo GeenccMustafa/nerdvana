@@ -951,6 +951,139 @@
     ]
   },
   {
+    "id": "rust",
+    "title": "Rust",
+    "level": "Intermediate",
+    "blurb": "Rust for people who already code: why it exists, ownership and borrowing, modelling data with enums and traits, fearless concurrency and async, and an honest look at where it pays off.",
+    "sections": [
+      {
+        "title": "Why Rust",
+        "steps": [
+          {
+            "v": "5C_HPTJg5ek",
+            "t": "Rust in 100 Seconds",
+            "note": "The pitch in two minutes: memory safety without a garbage collector."
+          },
+          {
+            "v": "v6RxJsk8otY",
+            "t": "What Makes Rust Different?",
+            "note": "What sets Rust apart from the languages you know, before any syntax."
+          }
+        ]
+      },
+      {
+        "title": "First steps",
+        "steps": [
+          {
+            "v": "T_KrYLW4jw8",
+            "t": "Rust Tutorial #1 - Introduction To Rust Programming",
+            "note": "Install Rust and write your first program."
+          },
+          {
+            "v": "gvgBUY8iNO4",
+            "t": "Rust Tutorial #2 - Using Rust Tools (cargo, rustfmt)",
+            "note": "Cargo, rustfmt and the tooling you'll use every day."
+          },
+          {
+            "v": "xYgfW8cIbMA",
+            "t": "Rust Tutorial #3 - Variables, Constants and Shadowing",
+            "note": "Variables, mutability and shadowing, the first places Rust differs."
+          },
+          {
+            "a": "f8e840454c",
+            "t": "A half-hour to learn Rust",
+            "note": "A fast tour of the syntax you'll keep meeting, read with a playground open."
+          }
+        ]
+      },
+      {
+        "title": "Ownership and borrowing",
+        "steps": [
+          {
+            "v": "pTMvh6VzDls",
+            "t": "Rust and RAII Memory Management - Computerphile",
+            "note": "Where ownership comes from: RAII, and how Rust frees memory without a GC."
+          },
+          {
+            "a": "a8cf39ca5d",
+            "t": "What's a reference in Rust?",
+            "note": "Julia Evans untangles references and borrows, the idea that trips everyone up."
+          },
+          {
+            "v": "ZNFdkTIzdXM",
+            "t": "Rust for TypeScript devs : Borrow Checker",
+            "note": "The borrow checker shown on small examples, for anyone coming from a GC language."
+          }
+        ]
+      },
+      {
+        "title": "Modelling data",
+        "steps": [
+          {
+            "v": "z-0-bbc80JM",
+            "t": "Rust Data Modelling Without Classes",
+            "note": "Structs, enums and traits in place of classes and inheritance."
+          },
+          {
+            "v": "Epwlk4B90vk",
+            "t": "RUST Enums ARE Better",
+            "note": "Why enums with data, plus Option and Result, replace null and exceptions."
+          },
+          {
+            "a": "3bc9a3acee",
+            "t": "Abstraction without overhead: traits in Rust",
+            "note": "Traits explained by the Rust team: generics that cost nothing at runtime."
+          }
+        ]
+      },
+      {
+        "title": "Concurrency and async",
+        "steps": [
+          {
+            "a": "61d4f2a21b",
+            "t": "Fearless concurrency with Rust",
+            "note": "How ownership makes data races a compile-time error."
+          },
+          {
+            "v": "dOzrO40jgbU",
+            "t": "Getting started with Tokio. The ultimate starter guide to writing async Rust.",
+            "note": "Async Rust in practice with Tokio, the runtime most projects use."
+          },
+          {
+            "a": "a7e0bf7346",
+            "t": "Why Async Rust?",
+            "note": "Why async Rust is designed the way it is, from one of its designers."
+          }
+        ]
+      },
+      {
+        "title": "Rust in the real world",
+        "steps": [
+          {
+            "a": "bdea9ada10",
+            "t": "Uv: Python packaging in Rust",
+            "note": "A Rust tool many Python developers already use, and why it's so fast."
+          },
+          {
+            "a": "3990add739",
+            "t": "Rust in the kernel is no longer experimental",
+            "note": "Rust earns a permanent place in the Linux kernel."
+          },
+          {
+            "a": "375ad0ca68",
+            "t": "Rust: A Critical Retrospective",
+            "note": "A seasoned systems programmer on what Rust gets right and what still hurts."
+          },
+          {
+            "a": "efc4ce8911",
+            "t": "Why Not Rust?",
+            "note": "The honest counterweight: when Rust is not the right choice."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "git",
     "title": "Git and GitHub",
     "level": "Beginner",
