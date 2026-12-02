@@ -158,7 +158,7 @@
   "title": "AI agents, from LLM calls to multi-agent systems",
   "level": "Intermediate",
   "blurb": "What you need to build agents and chatbots at work, in order: what an agent is, structured output and tool calling, a first agent from scratch, context, RAG and memory, MCP, frameworks, design patterns and multi-agent orchestration, then evals and production. Ends with agents on Azure.",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "sections": [
    {
     "title": "What an agent is",
@@ -642,12 +642,16 @@
      {
       "k": "a",
       "note": "How one routing mistake took down large parts of the internet.",
-      "id": "81a022d49d"
+      "swap": "How Verizon and a BGP Optimizer Knocked Large Parts of the Internet Offline Today",
+      "id": "bec507f95c",
+      "pin": "81a022d49d"
      },
      {
       "k": "a",
       "note": "What it takes to run DNS for millions of people.",
-      "id": "1e37988bd1"
+      "swap": "1.1.1.1: Fast, privacy-first consumer DNS service",
+      "id": "3aaf6dea91",
+      "pin": "1e37988bd1"
      }
     ]
    }
@@ -1802,7 +1806,9 @@
      {
       "k": "a",
       "note": "Saving 100 terabytes of memory in a DNS server.",
-      "id": "9d6c2943b9"
+      "swap": "Saving 100 terabytes of memory by optimizing 1.1.1.1's DNS cache",
+      "id": "7838772372",
+      "pin": "9d6c2943b9"
      },
      {
       "k": "a",
@@ -12320,6 +12326,11 @@
      },
      {
       "k": "v",
+      "id": "FjtrS3hzXh0",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "8CGOcXDFyls",
       "note": ""
      },
@@ -14001,11 +14012,6 @@
     "steps": [
      {
       "k": "v",
-      "id": "svGRZtwuUs4",
-      "note": ""
-     },
-     {
-      "k": "v",
       "id": "DGI4vucR71w",
       "note": ""
      },
@@ -14077,6 +14083,11 @@
      {
       "k": "v",
       "id": "J61-q-mk9y0",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "svGRZtwuUs4",
       "note": ""
      }
     ]

@@ -5,21 +5,62 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-01T03:24:11Z</updated>
+  <updated>2026-12-02T03:21:52Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:video:or7HNFrK3Lg</id>
+    <title>▶ Something Is Very Wrong Inside Neptune</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=or7HNFrK3Lg"/>
+    <updated>2026-12-01T15:00:00Z</updated>
+    <summary>Video · Kurzgesagt – In a Nutshell · 2.2M views · 14 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:859f8ff254</id>
+    <title>Post-quantum cryptography is still safe</title>
+    <link href="https://blog.cloudflare.com/pq-is-still-safe/"/>
+    <updated>2026-12-01T01:04:14Z</updated>
+    <summary>Article · Cloudflare Blog · ▲ 230 on Hacker News · 5 min read
+
+Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:FaxbxdI64UM</id>
+    <title>▶ We Can See Forces Now</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=FaxbxdI64UM"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Video · Steve Mould · 1.2M views · 14 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:6cc4bc8eda</id>
+    <title>Ty 1.0: Fast Python type checker and language server</title>
+    <link href="https://astral.sh/blog/ty-1.0"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Article · Astral · ▲ 479 on Hacker News · 12 min read
+
+ty, Astral's Python type checker and language server, is now stable and ready for production use.</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:43682de77b</id>
     <title>Writing a paper is no longer a signal</title>
     <link href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"/>
     <updated>2026-11-30T21:27:13Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 130 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 376 on Hacker News</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:38afd7725f</id>
+    <title>Cryptanalytic result from Anthropic: paper title leaked</title>
+    <link href="https://scottaaronson.blog/?p=10405"/>
+    <updated>2026-11-30T18:17:02Z</updated>
+    <summary>Article · Scott Aaronson · ▲ 556 on Hacker News · 47 min read
+
+So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:2708d4a69e</id>
-    <title>Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</title>
+    <title>Netflix turns low-fidelity media into production-grade HDR with GlowNet</title>
     <link href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da"/>
     <updated>2026-11-30T17:01:05Z</updated>
-    <summary>Article · Netflix TechBlog · ▲ 131 on Hacker News
+    <summary>Article · Netflix TechBlog · ▲ 226 on Hacker News
 
 Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ananya Poddar, Nagendra Kamath, Patrick Hulce, Dao Mi, Pablo Delgado, Joseph McCormick, Paul Debevec Image quality is often reduced…</summary>
   </entry>
@@ -28,7 +69,7 @@ Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Caroly
     <title>People must remain in control of the future</title>
     <link href="https://openai.com/index/people-must-remain-in-control-of-the-future/"/>
     <updated>2026-11-30T00:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 168 on Hacker News · 3 min read
+    <summary>Article · OpenAI · ▲ 308 on Hacker News · 3 min read
 
 OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</summary>
   </entry>
@@ -37,21 +78,14 @@ OpenAI proposes a starting point for shared AI safety standards to help ensure p
     <title>▶ The $40 GTA 6 Gaming Setup is MUCH Better Than You'd Think</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=vOTsLo-nT5I"/>
     <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.4M views · 19 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:qV-JDd4V41k</id>
-    <title>▶ Why Everyone Stopped Buying Xbox</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=qV-JDd4V41k"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Video · ColdFusion · 1.0M views · 25 min</summary>
+    <summary>Video · Linus Tech Tips · 1.5M views · 19 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ffa42bb335</id>
     <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
     <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html"/>
     <updated>2026-11-28T10:37:40Z</updated>
-    <summary>Article · Discovered · ▲ 996 on Hacker News · 8 min read
+    <summary>Article · Discovered · ▲ 998 on Hacker News · 8 min read
 
 tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing…</summary>
   </entry>
@@ -60,21 +94,21 @@ tl;dr Motivated by recent discussions of AI research sabotage, we ran a prelimin
     <title>▶ I Caught Lightning in a Bottle</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=cmGMlzXlbUQ"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Mark Rober · 17.0M views · 25 min</summary>
+    <summary>Video · Mark Rober · 18.0M views · 25 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:sPGzM3ktJVE</id>
     <title>▶ The wild world of tech in 2027...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=sPGzM3ktJVE"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.1M views · 12 min</summary>
+    <summary>Video · Fireship · 2.3M views · 12 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:FMJrEzK1wz4</id>
     <title>▶ "No-one was close to solving The Riemann Hypothesis" - Numberphile</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=FMJrEzK1wz4"/>
     <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Numberphile · 1.7M views · 19 min</summary>
+    <summary>Video · Numberphile · 1.9M views · 19 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
@@ -84,32 +118,34 @@ tl;dr Motivated by recent discussions of AI research sabotage, we ran a prelimin
     <summary>Video · Linus Tech Tips · 1.6M views · 15 min</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:article:2e331e5df5</id>
+    <title>Bob's Company</title>
+    <link href="https://lucumr.pocoo.org/2026/11/28/bob/"/>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Article · Armin Ronacher · ▲ 488 on Hacker News · 2 min read
+
+AI put an owner back into the driver’s seat.</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:video:WbM7GP7QoEM</id>
     <title>▶ Scientists Said This Wave Was Impossible</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=WbM7GP7QoEM"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Veritasium · 10.0M views · 28 min</summary>
+    <summary>Video · Veritasium · 11.0M views · 28 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SyLzrF7LeUY</id>
     <title>▶ The iPhone Duo’s Weird Comeback</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SyLzrF7LeUY"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 6.2M views · 11 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:-Cd_JmKG1SM</id>
-    <title>▶ I've Been Keeping This A Secret</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=-Cd_JmKG1SM"/>
-    <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.4M views · 18 min</summary>
+    <summary>Video · Mrwhosetheboss · 6.3M views · 11 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Jatwf_XOncE</id>
-    <title>▶ Did Claude just solve the most famous unsolved problem in math?</title>
+    <title>▶ 17 million lines of AI slop just cracked a 167-year-old math problem...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Jatwf_XOncE"/>
     <updated>2026-11-26T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.3M views · 6 min</summary>
+    <summary>Video · Fireship · 2.4M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:dadebd14f2</id>
@@ -125,42 +161,8 @@ From February 2027, Google's terms require AI agents to reach Gmail, Drive and t
     <title>Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</title>
     <link href="https://scottaaronson.blog/?p=10379"/>
     <updated>2026-11-25T19:01:13Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 2053 on Hacker News · 53 min read
+    <summary>Article · Scott Aaronson · ▲ 2056 on Hacker News · 53 min read
 
 I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we ha…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:5003e0cbeb</id>
-    <title>In C++, = default and {} are not the same constructor</title>
-    <link href="https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/"/>
-    <updated>2026-11-25T15:20:15Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 131 on Hacker News</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:c99173277f</id>
-    <title>I've been drinking wine in my kitchen</title>
-    <link href="https://scottaaronson.blog/?p=10362"/>
-    <updated>2026-11-24T23:17:20Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 268 on Hacker News · 12 min read
-
-See I don’t even like alcohol much. Like, I’ll have a half-glass of wine at a fancy dinner if everyone else is having some, or one beer at a reception, but that’s it. These days, …</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:f5319246d6</id>
-    <title>Werner Vogels' Tech predictions for 2027 and beyond</title>
-    <link href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html"/>
-    <updated>2026-11-24T13:30:00Z</updated>
-    <summary>Article · All Things Distributed · ▲ 105 on Hacker News · 18 min read
-
-Robotics, space, biotech, and of course AI, are converging to power a golden era of innovation. Some of my predictions are a reality check, while others imagine what is possible in the decade to come.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:e32ed061be</id>
-    <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-    <link href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"/>
-    <updated>2026-11-24T13:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 358 on Hacker News · 19 min read
-
-GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</summary>
   </entry>
 </feed>
