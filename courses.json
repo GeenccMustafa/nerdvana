@@ -346,7 +346,9 @@
      {
       "k": "v",
       "note": "The security problem every agent with tools has, and the ways to limit the damage.",
-      "id": "jrHRe9lSqqA"
+      "swap": "What Is a Prompt Injection Attack?",
+      "id": "e4KUdwh8rGo",
+      "pin": "jrHRe9lSqqA"
      },
      {
       "k": "v",
@@ -627,7 +629,9 @@
      {
       "k": "v",
       "note": "How the padlock works: encryption and certificates.",
-      "id": "j9QmMEWmcfo"
+      "swap": "SSL, TLS, HTTPS Explained",
+      "id": "VcV4T8cL3xw",
+      "pin": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -671,7 +675,9 @@
      {
       "k": "v",
       "note": "The one component everything is built from, and how it switches.",
-      "id": "_Pqfjer8-O4"
+      "swap": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
+      "id": "DXvAlwMAxiA",
+      "pin": "_Pqfjer8-O4"
      },
      {
       "k": "v",
@@ -696,7 +702,9 @@
      {
       "k": "v",
       "note": "A beautifully animated tour of what's inside a processor.",
-      "id": "16zrEPOsIcI"
+      "swap": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
+      "id": "jx-w2o-Lj8g",
+      "pin": "16zrEPOsIcI"
      },
      {
       "k": "v",
@@ -716,7 +724,9 @@
      {
       "k": "v",
       "note": "How RAM stores bits, down to the capacitor.",
-      "id": "TfhL5kBiQVI"
+      "swap": "How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️",
+      "id": "XETZoRYdtkw",
+      "pin": "TfhL5kBiQVI"
      },
      {
       "k": "v",
@@ -736,12 +746,16 @@
      {
       "k": "v",
       "note": "How billions of transistors get printed onto silicon.",
-      "id": "dX9CGRZwD-w"
+      "swap": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
+      "id": "cnAFTMaS5R0",
+      "pin": "dX9CGRZwD-w"
      },
      {
       "k": "v",
       "note": "A 3D teardown of the whole machine, part by part.",
-      "id": "d86ws7mQYIg"
+      "swap": "How does Computer Hardware Work?  💻🛠🔬  [3D Animated Teardown]",
+      "id": "HWpi9n2H3kE",
+      "pin": "d86ws7mQYIg"
      },
      {
       "k": "a",
@@ -1105,7 +1119,9 @@
      {
       "k": "v",
       "note": "What Git and GitHub are, and why version control exists.",
-      "id": "QzvA7r-WndM"
+      "swap": "What is Git and GitHub?",
+      "id": "fIMySI_gZJU",
+      "pin": "QzvA7r-WndM"
      },
      {
       "k": "v",
@@ -1437,7 +1453,9 @@
      {
       "k": "v",
       "note": "The essential SQL in one hour. Practise every query.",
-      "id": "OT1RErkfLNQ"
+      "swap": "Learn SQL Beginner to Advanced in Under 4 Hours",
+      "id": "7mz73uXD9DA",
+      "pin": "OT1RErkfLNQ"
      },
      {
       "k": "v",
@@ -1552,6 +1570,11 @@
       "k": "v",
       "note": "Every design decision is a trade-off; this names the ones you meet most.",
       "id": "1nENigGr-a0"
+     },
+     {
+      "k": "v",
+      "note": "Mark Richards on how to actually weigh one trade-off against another.",
+      "id": "lfIvJF1ia6M"
      }
     ]
    },
@@ -1569,6 +1592,11 @@
       "id": "9d24cd71bb"
      },
      {
+      "k": "v",
+      "note": "Venkat Subramaniam on spotting accidental complexity and getting rid of it.",
+      "id": "4MEKu2TcEHM"
+     },
+     {
       "k": "a",
       "note": "How to work with systems too big for anyone to fully understand.",
       "id": "b3121f9a1c"
@@ -1578,6 +1606,16 @@
    {
     "title": "Code that lasts",
     "steps": [
+     {
+      "k": "v",
+      "note": "Good names do most of the work of making code readable.",
+      "id": "-J3wNP6u5YU"
+     },
+     {
+      "k": "v",
+      "note": "Flattening deeply nested code with early returns and extraction.",
+      "id": "CFRhGnuXG-4"
+     },
      {
       "k": "v",
       "note": "Cohesion and coupling: the two ideas behind most other design advice.",
@@ -1590,8 +1628,13 @@
      },
      {
       "k": "v",
-      "note": "Why composing small pieces usually beats deep inheritance trees.",
-      "id": "0mcP8ZpUR38"
+      "note": "Where inheritance goes wrong, and composition with interfaces instead.",
+      "id": "hxGOiiR9ZKg"
+     },
+     {
+      "k": "v",
+      "note": "Abstraction has a cost: every layer adds coupling.",
+      "id": "rQlMtztiAoA"
      },
      {
       "k": "a",
@@ -1610,18 +1653,28 @@
      },
      {
       "k": "v",
-      "note": "One pattern (strategy) applied to a real mess of if/elif branches.",
-      "id": "g7EGMWvJ1fI"
+      "note": "Strategy, the first episode of Christopher Okhravi's series built on Head First Design Patterns.",
+      "id": "v9ejT8FO-7I"
      },
      {
       "k": "v",
-      "note": "The longer walk-through: the Gang of Four patterns in plain English, with examples.",
-      "id": "NU_1StN5Tkk"
+      "note": "Observer: letting objects react to changes without knowing about each other.",
+      "id": "_BpmfnqjgzQ"
+     },
+     {
+      "k": "v",
+      "note": "Factory Method: leaving the choice of which class to create to subclasses. The rest of the series is on his channel.",
+      "id": "EcFVTgRHJLM"
+     },
+     {
+      "k": "v",
+      "note": "Dependency injection, the pattern that makes code easy to test and change.",
+      "id": "J1f5b4vcxCQ"
      }
     ]
    },
    {
-    "title": "Architecture",
+    "title": "Architecture: the basics",
     "steps": [
      {
       "k": "a",
@@ -1630,8 +1683,25 @@
      },
      {
       "k": "v",
+      "note": "Mark Richards on sorting architecture styles into a few families.",
+      "id": "Ic6q7S48Mho"
+     },
+     {
+      "k": "v",
       "note": "Layered, event-driven, microservices and other common shapes side by side.",
-      "id": "f6zXyq4VPP8"
+      "swap": "Top 5 Most Used Architecture Patterns",
+      "id": "126ALse1rWA",
+      "pin": "f6zXyq4VPP8"
+     },
+     {
+      "k": "v",
+      "note": "Stefan Tilkov on architecture that is good enough instead of perfect.",
+      "id": "PzEox3szeRc"
+     },
+     {
+      "k": "v",
+      "note": "Architecture decision records: writing down why, not just what.",
+      "id": "LMBqGPLvonU"
      },
      {
       "k": "a",
@@ -1640,8 +1710,28 @@
      },
      {
       "k": "a",
+      "note": "Conway's law: systems end up shaped like the teams that build them.",
+      "id": "27fdda2525"
+     }
+    ]
+   },
+   {
+    "title": "Architecture styles",
+    "steps": [
+     {
+      "k": "a",
       "note": "Start with a monolith and split it only once the boundaries are clear.",
       "id": "69c853c062"
+     },
+     {
+      "k": "v",
+      "note": "The modular monolith: clear boundaries without a network in between.",
+      "id": "ikuu3QIuJuc"
+     },
+     {
+      "k": "v",
+      "note": "Clean architecture shown on a real codebase, and when Derek Comartin uses it.",
+      "id": "Ys_W6MyWOCw"
      },
      {
       "k": "a",
@@ -1650,18 +1740,13 @@
      },
      {
       "k": "v",
-      "note": "Event-driven architecture and how large companies use it.",
-      "id": "hrvx8Nv9eQA"
+      "note": "Martin Fowler on the different things people mean by event-driven.",
+      "id": "STKCRSUsyP0"
      },
      {
       "k": "a",
       "note": "Dan Luu's case for simple architectures, with a real company as the example.",
       "id": "cb90daccde"
-     },
-     {
-      "k": "a",
-      "note": "Conway's law: systems end up shaped like the teams that build them.",
-      "id": "27fdda2525"
      }
     ]
    },
@@ -1684,9 +1769,9 @@
       "id": "wh98s0XhMmQ"
      },
      {
-      "k": "a",
-      "note": "One architecture growing step by step from one user to millions. The System design path goes deeper.",
-      "id": "8dd38a29e3"
+      "k": "v",
+      "note": "Lessons from growing Uber to a thousand services. The System design path goes deeper.",
+      "id": "kb-m2fasdDY"
      }
     ]
    },
@@ -1697,6 +1782,11 @@
       "k": "a",
       "note": "Technical debt: what it is and when it's worth paying down.",
       "id": "3333867c01"
+     },
+     {
+      "k": "v",
+      "note": "How an architecture decays over time, and how to see it happening.",
+      "id": "gHLqroFX2Eg"
      },
      {
       "k": "a",
@@ -1790,7 +1880,9 @@
      {
       "k": "v",
       "note": "Single sign-on across many apps.",
-      "id": "O1cRJWYF-g4"
+      "swap": "What Is Single Sign-on (SSO)? How It Works",
+      "id": "5KChrGWFcpk",
+      "pin": "O1cRJWYF-g4"
      }
     ]
    },
@@ -1800,7 +1892,9 @@
      {
       "k": "v",
       "note": "A step-by-step method for designing any system.",
-      "id": "i7twT3x5yv8"
+      "swap": "System Design Interview: A Step-By-Step Guide",
+      "id": "bwt09KXDH94",
+      "pin": "i7twT3x5yv8"
      },
      {
       "k": "v",
@@ -1948,7 +2042,9 @@
      {
       "k": "v",
       "note": "How attackers get hold of passwords: five methods explained.",
-      "id": "vKPGZHoHX8k"
+      "swap": "How Hackers Steal Passwords: 5 Attack Methods Explained",
+      "id": "STjqHxJoYKs",
+      "pin": "vKPGZHoHX8k"
      },
      {
       "k": "a",
@@ -1993,7 +2089,9 @@
      {
       "k": "v",
       "note": "How TLS uses it to protect the web.",
-      "id": "j9QmMEWmcfo"
+      "swap": "SSL, TLS, HTTPS Explained",
+      "id": "hExRDVZHhig",
+      "pin": "j9QmMEWmcfo"
      },
      {
       "k": "a",
