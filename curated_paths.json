@@ -1511,6 +1511,194 @@
     ]
   },
   {
+    "id": "software-design",
+    "title": "Software design and architecture",
+    "level": "Intermediate",
+    "blurb": "A handbook for building software that lasts: thinking clearly about trade-offs, keeping things simple, code design and patterns, architecture, scaling, and living with change.",
+    "sections": [
+      {
+        "title": "Thinking clearly",
+        "steps": [
+          {
+            "v": "vKA4w2O61Xo",
+            "t": "The Most Common Cognitive Bias",
+            "note": "Why we look for evidence that we're right instead of trying to prove ourselves wrong."
+          },
+          {
+            "a": "2aa7b40aa2",
+            "t": "How to Think for Yourself",
+            "note": "Paul Graham on independent-mindedness: questioning what everyone else takes for granted."
+          },
+          {
+            "a": "5411e3805c",
+            "t": "Be sceptical of your own work",
+            "note": "Terence Tao on checking your own work as hard as you'd check someone else's."
+          },
+          {
+            "v": "1nENigGr-a0",
+            "t": "System Design Was HARD - Until You Knew the Trade-Offs",
+            "note": "Every design decision is a trade-off; this names the ones you meet most."
+          }
+        ]
+      },
+      {
+        "title": "Simplicity and complexity",
+        "steps": [
+          {
+            "a": "57ffa96bbe",
+            "t": "Against Essential and Accidental Complexity",
+            "note": "Dan Luu questions the idea that most complexity in software is unavoidable."
+          },
+          {
+            "a": "9d24cd71bb",
+            "t": "Simplicity is an advantage but sadly complexity sells better",
+            "note": "Why simple solutions win in practice even though complex ones are easier to sell."
+          },
+          {
+            "a": "b3121f9a1c",
+            "t": "Systems that defy detailed understanding",
+            "note": "How to work with systems too big for anyone to fully understand."
+          }
+        ]
+      },
+      {
+        "title": "Code that lasts",
+        "steps": [
+          {
+            "v": "eiDyK_ofPPM",
+            "t": "Cohesion and Coupling: Write BETTER PYTHON CODE Part 1",
+            "note": "Cohesion and coupling: the two ideas behind most other design advice."
+          },
+          {
+            "v": "pTB30aXS77U",
+            "t": "Uncle Bob’s SOLID Principles Made Easy 🍀 - In Python!",
+            "note": "The SOLID principles, each shown with a small refactor."
+          },
+          {
+            "v": "0mcP8ZpUR38",
+            "t": "Composition Is Better Than Inheritance in Python",
+            "note": "Why composing small pieces usually beats deep inheritance trees."
+          },
+          {
+            "a": "1d9550edfe",
+            "t": "Goodbye, Clean Code",
+            "note": "Dan Abramov on the day removing duplication made his code worse."
+          }
+        ]
+      },
+      {
+        "title": "Design patterns",
+        "steps": [
+          {
+            "v": "tv-_1er1mWI",
+            "t": "10 Design Patterns Explained in 10 Minutes",
+            "note": "A fast tour of ten classic patterns, to know the names."
+          },
+          {
+            "v": "g7EGMWvJ1fI",
+            "t": "I Hate Long If-Elif Chains: This Design Pattern Solved It Once and For All",
+            "note": "One pattern (strategy) applied to a real mess of if/elif branches."
+          },
+          {
+            "v": "NU_1StN5Tkk",
+            "t": "Design Patterns in Plain English | Mosh Hamedani",
+            "note": "The longer walk-through: the Gang of Four patterns in plain English, with examples."
+          }
+        ]
+      },
+      {
+        "title": "Architecture",
+        "steps": [
+          {
+            "a": "171e59e28a",
+            "t": "Software Architecture Guide",
+            "note": "Martin Fowler's guide: what architecture is and why it matters."
+          },
+          {
+            "v": "f6zXyq4VPP8",
+            "t": "Top 5 Most Used Architecture Patterns",
+            "note": "Layered, event-driven, microservices and other common shapes side by side."
+          },
+          {
+            "a": "124b1e5317",
+            "t": "Architecture.md",
+            "note": "Write down your project's architecture in one short file; here's how."
+          },
+          {
+            "a": "69c853c062",
+            "t": "Monolith First",
+            "note": "Start with a monolith and split it only once the boundaries are clear."
+          },
+          {
+            "a": "b70b99e50a",
+            "t": "Microservice Trade-Offs",
+            "note": "What microservices give you and what they cost."
+          },
+          {
+            "v": "hrvx8Nv9eQA",
+            "t": "Unlock the Power of Event-Driven Architecture: How Netflix & Uber Handle Billions of Events",
+            "note": "Event-driven architecture and how large companies use it."
+          },
+          {
+            "a": "cb90daccde",
+            "t": "In Defense of Simple Architectures",
+            "note": "Dan Luu's case for simple architectures, with a real company as the example."
+          },
+          {
+            "a": "27fdda2525",
+            "t": "Conway’s Law",
+            "note": "Conway's law: systems end up shaped like the teams that build them."
+          }
+        ]
+      },
+      {
+        "title": "Scaling",
+        "steps": [
+          {
+            "v": "EWS_CIxttVw",
+            "t": "Scalability Simply Explained in 10 Minutes",
+            "note": "Scalability in ten minutes: what grows, and what breaks first."
+          },
+          {
+            "v": "_1IKwnbscQU",
+            "t": "7 Must-know Strategies to Scale Your Database",
+            "note": "The usual ways to scale a database, from indexes to sharding."
+          },
+          {
+            "v": "wh98s0XhMmQ",
+            "t": "Caching Pitfalls Every Developer Should Know",
+            "note": "Caching helps until it doesn't: the pitfalls to know."
+          },
+          {
+            "a": "8dd38a29e3",
+            "t": "A Beginner's Guide to Scaling to 11M+ Users on Amazon's AWS",
+            "note": "One architecture growing step by step from one user to millions. The System design path goes deeper."
+          }
+        ]
+      },
+      {
+        "title": "Living with change",
+        "steps": [
+          {
+            "a": "3333867c01",
+            "t": "Technical Debt",
+            "note": "Technical debt: what it is and when it's worth paying down."
+          },
+          {
+            "a": "cc193c5c44",
+            "t": "Strangler pattern, a powerful simple concept to do refactoring",
+            "note": "The strangler pattern: replace an old system piece by piece instead of all at once."
+          },
+          {
+            "a": "36d120dcff",
+            "t": "My approach to building large technical projects",
+            "note": "Mitchell Hashimoto on building large projects without losing momentum."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "system-design",
     "title": "System design",
     "level": "Intermediate",
