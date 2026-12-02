@@ -765,9 +765,7 @@
      {
       "k": "v",
       "note": "Start here: the whole language in two hours. Variables, strings, numbers, lists, loops and functions. Code along.",
-      "swap": "Python Full Course for Beginners",
-      "id": "s3KhqPjBPaQ",
-      "pin": "K5KVEU3aaeQ"
+      "id": "K5KVEU3aaeQ"
      },
      {
       "k": "v",
@@ -1127,9 +1125,7 @@
      {
       "k": "v",
       "note": "GitHub: remotes, pushing, pull requests and collaborating.",
-      "swap": "Git & GitHub Crash Course 2025",
-      "id": "ulQA5tjJark",
-      "pin": "vA5TTz6BXhY"
+      "id": "vA5TTz6BXhY"
      }
     ]
    },
@@ -1317,9 +1313,7 @@
      {
       "k": "v",
       "note": "A fast map of the whole web development landscape.",
-      "swap": "Web Development In 2023 - A Practical Guide",
-      "id": "iBcpIPPXja8",
-      "pin": "u72H_zZzkcw"
+      "id": "u72H_zZzkcw"
      },
      {
       "k": "a",
@@ -1389,9 +1383,7 @@
      {
       "k": "v",
       "note": "Components and props: building UIs out of pieces.",
-      "swap": "React Tutorial for Beginners",
-      "id": "dMH1_YtUTSQ",
-      "pin": "SqcY0GlETPk"
+      "id": "SqcY0GlETPk"
      },
      {
       "k": "v",
@@ -1411,9 +1403,7 @@
      {
       "k": "v",
       "note": "JavaScript on the server with Node.js.",
-      "swap": "Node.js Crash Course",
-      "id": "OIBIXYLJjsI",
-      "pin": "32M1al-Y6Ag"
+      "id": "32M1al-Y6Ag"
      },
      {
       "k": "v",
@@ -1528,6 +1518,195 @@
       "k": "a",
       "note": "What happens when a real database is tested for correctness.",
       "id": "3b6d2ffb38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "software-design",
+  "title": "Software design and architecture",
+  "level": "Intermediate",
+  "blurb": "A handbook for building software that lasts: thinking clearly about trade-offs, keeping things simple, code design and patterns, architecture, scaling, and living with change.",
+  "checked": "2026-12-02",
+  "sections": [
+   {
+    "title": "Thinking clearly",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Why we look for evidence that we're right instead of trying to prove ourselves wrong.",
+      "id": "vKA4w2O61Xo"
+     },
+     {
+      "k": "a",
+      "note": "Paul Graham on independent-mindedness: questioning what everyone else takes for granted.",
+      "id": "2aa7b40aa2"
+     },
+     {
+      "k": "a",
+      "note": "Terence Tao on checking your own work as hard as you'd check someone else's.",
+      "id": "5411e3805c"
+     },
+     {
+      "k": "v",
+      "note": "Every design decision is a trade-off; this names the ones you meet most.",
+      "id": "1nENigGr-a0"
+     }
+    ]
+   },
+   {
+    "title": "Simplicity and complexity",
+    "steps": [
+     {
+      "k": "a",
+      "note": "Dan Luu questions the idea that most complexity in software is unavoidable.",
+      "id": "57ffa96bbe"
+     },
+     {
+      "k": "a",
+      "note": "Why simple solutions win in practice even though complex ones are easier to sell.",
+      "id": "9d24cd71bb"
+     },
+     {
+      "k": "a",
+      "note": "How to work with systems too big for anyone to fully understand.",
+      "id": "b3121f9a1c"
+     }
+    ]
+   },
+   {
+    "title": "Code that lasts",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Cohesion and coupling: the two ideas behind most other design advice.",
+      "id": "eiDyK_ofPPM"
+     },
+     {
+      "k": "v",
+      "note": "The SOLID principles, each shown with a small refactor.",
+      "id": "pTB30aXS77U"
+     },
+     {
+      "k": "v",
+      "note": "Why composing small pieces usually beats deep inheritance trees.",
+      "id": "0mcP8ZpUR38"
+     },
+     {
+      "k": "a",
+      "note": "Dan Abramov on the day removing duplication made his code worse.",
+      "id": "1d9550edfe"
+     }
+    ]
+   },
+   {
+    "title": "Design patterns",
+    "steps": [
+     {
+      "k": "v",
+      "note": "A fast tour of ten classic patterns, to know the names.",
+      "id": "tv-_1er1mWI"
+     },
+     {
+      "k": "v",
+      "note": "One pattern (strategy) applied to a real mess of if/elif branches.",
+      "id": "g7EGMWvJ1fI"
+     },
+     {
+      "k": "v",
+      "note": "The longer walk-through: the Gang of Four patterns in plain English, with examples.",
+      "id": "NU_1StN5Tkk"
+     }
+    ]
+   },
+   {
+    "title": "Architecture",
+    "steps": [
+     {
+      "k": "a",
+      "note": "Martin Fowler's guide: what architecture is and why it matters.",
+      "id": "171e59e28a"
+     },
+     {
+      "k": "v",
+      "note": "Layered, event-driven, microservices and other common shapes side by side.",
+      "id": "f6zXyq4VPP8"
+     },
+     {
+      "k": "a",
+      "note": "Write down your project's architecture in one short file; here's how.",
+      "id": "124b1e5317"
+     },
+     {
+      "k": "a",
+      "note": "Start with a monolith and split it only once the boundaries are clear.",
+      "id": "69c853c062"
+     },
+     {
+      "k": "a",
+      "note": "What microservices give you and what they cost.",
+      "id": "b70b99e50a"
+     },
+     {
+      "k": "v",
+      "note": "Event-driven architecture and how large companies use it.",
+      "id": "hrvx8Nv9eQA"
+     },
+     {
+      "k": "a",
+      "note": "Dan Luu's case for simple architectures, with a real company as the example.",
+      "id": "cb90daccde"
+     },
+     {
+      "k": "a",
+      "note": "Conway's law: systems end up shaped like the teams that build them.",
+      "id": "27fdda2525"
+     }
+    ]
+   },
+   {
+    "title": "Scaling",
+    "steps": [
+     {
+      "k": "v",
+      "note": "Scalability in ten minutes: what grows, and what breaks first.",
+      "id": "EWS_CIxttVw"
+     },
+     {
+      "k": "v",
+      "note": "The usual ways to scale a database, from indexes to sharding.",
+      "id": "_1IKwnbscQU"
+     },
+     {
+      "k": "v",
+      "note": "Caching helps until it doesn't: the pitfalls to know.",
+      "id": "wh98s0XhMmQ"
+     },
+     {
+      "k": "a",
+      "note": "One architecture growing step by step from one user to millions. The System design path goes deeper.",
+      "id": "8dd38a29e3"
+     }
+    ]
+   },
+   {
+    "title": "Living with change",
+    "steps": [
+     {
+      "k": "a",
+      "note": "Technical debt: what it is and when it's worth paying down.",
+      "id": "3333867c01"
+     },
+     {
+      "k": "a",
+      "note": "The strangler pattern: replace an old system piece by piece instead of all at once.",
+      "id": "cc193c5c44"
+     },
+     {
+      "k": "a",
+      "note": "Mitchell Hashimoto on building large projects without losing momentum.",
+      "id": "36d120dcff"
      }
     ]
    }

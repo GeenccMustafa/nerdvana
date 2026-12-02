@@ -16,5 +16,14 @@
   "candidate": "s0S38lz6O7M",
   "title": "How AI Agents Use Tools: Function Calling & MCP | Stanford CS329Z Lecture 4 with Diyi Yang",
   "gain": 0.061
+ },
+ {
+  "path": "software-design",
+  "step": "Monolith First",
+  "current": "Monolith First",
+  "kind": "a",
+  "candidate": "c93eeab967",
+  "title": "Notes on the Complex Roots of Unity",
+  "gain": 0.027
  }
 ]
