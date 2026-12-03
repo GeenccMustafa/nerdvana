@@ -346,9 +346,7 @@
      {
       "k": "v",
       "note": "The security problem every agent with tools has, and the ways to limit the damage.",
-      "swap": "What Is a Prompt Injection Attack?",
-      "id": "e4KUdwh8rGo",
-      "pin": "jrHRe9lSqqA"
+      "id": "jrHRe9lSqqA"
      },
      {
       "k": "v",
@@ -629,9 +627,7 @@
      {
       "k": "v",
       "note": "How the padlock works: encryption and certificates.",
-      "swap": "SSL, TLS, HTTPS Explained",
-      "id": "VcV4T8cL3xw",
-      "pin": "j9QmMEWmcfo"
+      "id": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -675,9 +671,7 @@
      {
       "k": "v",
       "note": "The one component everything is built from, and how it switches.",
-      "swap": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
-      "id": "DXvAlwMAxiA",
-      "pin": "_Pqfjer8-O4"
+      "id": "_Pqfjer8-O4"
      },
      {
       "k": "v",
@@ -702,9 +696,7 @@
      {
       "k": "v",
       "note": "A beautifully animated tour of what's inside a processor.",
-      "swap": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
-      "id": "jx-w2o-Lj8g",
-      "pin": "16zrEPOsIcI"
+      "id": "16zrEPOsIcI"
      },
      {
       "k": "v",
@@ -724,9 +716,7 @@
      {
       "k": "v",
       "note": "How RAM stores bits, down to the capacitor.",
-      "swap": "How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️",
-      "id": "XETZoRYdtkw",
-      "pin": "TfhL5kBiQVI"
+      "id": "TfhL5kBiQVI"
      },
      {
       "k": "v",
@@ -746,16 +736,12 @@
      {
       "k": "v",
       "note": "How billions of transistors get printed onto silicon.",
-      "swap": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
-      "id": "cnAFTMaS5R0",
-      "pin": "dX9CGRZwD-w"
+      "id": "dX9CGRZwD-w"
      },
      {
       "k": "v",
       "note": "A 3D teardown of the whole machine, part by part.",
-      "swap": "How does Computer Hardware Work?  💻🛠🔬  [3D Animated Teardown]",
-      "id": "HWpi9n2H3kE",
-      "pin": "d86ws7mQYIg"
+      "id": "d86ws7mQYIg"
      },
      {
       "k": "a",
@@ -1119,9 +1105,7 @@
      {
       "k": "v",
       "note": "What Git and GitHub are, and why version control exists.",
-      "swap": "What is Git and GitHub?",
-      "id": "fIMySI_gZJU",
-      "pin": "QzvA7r-WndM"
+      "id": "QzvA7r-WndM"
      },
      {
       "k": "v",
@@ -1453,9 +1437,7 @@
      {
       "k": "v",
       "note": "The essential SQL in one hour. Practise every query.",
-      "swap": "Learn SQL Beginner to Advanced in Under 4 Hours",
-      "id": "7mz73uXD9DA",
-      "pin": "OT1RErkfLNQ"
+      "id": "OT1RErkfLNQ"
      },
      {
       "k": "v",
@@ -1689,9 +1671,7 @@
      {
       "k": "v",
       "note": "Layered, event-driven, microservices and other common shapes side by side.",
-      "swap": "Top 5 Most Used Architecture Patterns",
-      "id": "126ALse1rWA",
-      "pin": "f6zXyq4VPP8"
+      "id": "f6zXyq4VPP8"
      },
      {
       "k": "v",
@@ -1880,9 +1860,7 @@
      {
       "k": "v",
       "note": "Single sign-on across many apps.",
-      "swap": "What Is Single Sign-on (SSO)? How It Works",
-      "id": "5KChrGWFcpk",
-      "pin": "O1cRJWYF-g4"
+      "id": "O1cRJWYF-g4"
      }
     ]
    },
@@ -1892,9 +1870,7 @@
      {
       "k": "v",
       "note": "A step-by-step method for designing any system.",
-      "swap": "System Design Interview: A Step-By-Step Guide",
-      "id": "bwt09KXDH94",
-      "pin": "i7twT3x5yv8"
+      "id": "i7twT3x5yv8"
      },
      {
       "k": "v",
@@ -2042,9 +2018,7 @@
      {
       "k": "v",
       "note": "How attackers get hold of passwords: five methods explained.",
-      "swap": "How Hackers Steal Passwords: 5 Attack Methods Explained",
-      "id": "STjqHxJoYKs",
-      "pin": "vKPGZHoHX8k"
+      "id": "vKPGZHoHX8k"
      },
      {
       "k": "a",
@@ -2089,9 +2063,7 @@
      {
       "k": "v",
       "note": "How TLS uses it to protect the web.",
-      "swap": "SSL, TLS, HTTPS Explained",
-      "id": "hExRDVZHhig",
-      "pin": "j9QmMEWmcfo"
+      "id": "j9QmMEWmcfo"
      },
      {
       "k": "a",
