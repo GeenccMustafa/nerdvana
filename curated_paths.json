@@ -1514,6 +1514,9 @@
     "id": "software-design",
     "title": "Software design and architecture",
     "level": "Intermediate",
+    "hubs": [
+      "design"
+    ],
     "blurb": "A handbook for building software that lasts: thinking clearly about trade-offs, keeping things simple, code design and patterns, architecture, scaling, and living with change.",
     "sections": [
       {
@@ -1772,6 +1775,9 @@
     "id": "system-design",
     "title": "System design",
     "level": "Intermediate",
+    "hubs": [
+      "design"
+    ],
     "blurb": "How large systems are put together: APIs, proxies, caches, queues, auth, and how to design one yourself.",
     "sections": [
       {
@@ -1880,6 +1886,9 @@
     "id": "distributed-systems",
     "title": "Distributed systems",
     "level": "Advanced",
+    "hubs": [
+      "design"
+    ],
     "blurb": "Why things get hard when work is spread across machines, and the ideas that make it work: consistency, consensus and failure handling. Mostly reading.",
     "sections": [
       {

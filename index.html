@@ -425,6 +425,8 @@ body[data-mode="articles"] #tvBtn { display: none; }
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg>LangChain<span class="n" id="hubN-langchain"></span></button>
     <button class="nav-item" type="button" data-view="azure">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.1 4.5 4.5 0 0 0 7 18z"/></svg>Azure<span class="n" id="hubN-azure"></span></button>
+    <button class="nav-item" type="button" data-view="design">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="8.5" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg>Software design<span class="n" id="hubN-design"></span></button>
     <button class="nav-item" type="button" data-view="certs">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9 14.2-1.5 7.3L12 19l4.5 2.5-1.5-7.3"/></svg>Azure certifications<span class="n" id="certsN"></span></button>
     <hr>
@@ -733,7 +735,7 @@ function pick(p) {
 document.querySelectorAll(".nav-item").forEach(b => b.onclick = () => pick({ view: b.dataset.view, tier: null, ch: null }));
 
 /* ---------- Shareable links: #v=ID&t=SEC, #c=handle, #tier=S, #path=id, #time=15, #picks, #new, #paths, #later, #history,
-   #agents, #langchain, #azure (a focus section), with a facet: #agents&f=mcp, #certs (Azure certifications) ---------- */
+   #agents, #langchain, #azure, #design (a focus section), with a facet: #agents&f=mcp, #certs (Azure certifications) ---------- */
 // Articles views carry a leading "read": #read, #read&new, #read&c=dan-luu, #read&like=ID
 function hashFor() {
   let h = "";
@@ -999,7 +1001,7 @@ function isCraft(v) {
   return r;
 }
 
-/* ---------- Focus sections: AI agents, LangChain, Azure ----------
+/* ---------- Focus sections: AI agents, LangChain, Azure, Software design ----------
    A section holds everything on its subject: titles that match rx (from tech channels and blogs only, so a
    "secret agent" in a science video stays out), every upload of the channels in chans, and what the
    section's keyword search found (discover.json "hubs"). Facets are the chips that narrow it down;
@@ -1057,6 +1059,22 @@ const HUBS = {
       ["security", "Identity & security", /entra|active directory|\baad\b|identit|rbac|key vault|defender|sentinel|secur|conditional access|zero trust|governance|polic(y|ies)|privileged|\bpim\b|compliance/i],
       ["devops", "DevOps & IaC", /devops|bicep|terraform|\barm\b|templates?|pipelines?|github actions|ci\/cd|landing zones?|\bazd\b|developer cli|infrastructure as code|\biac\b|deploy/i],
       ["architecture", "Architecture & cost", /architect|well-architected|design|\bcost|pricing|finops|resilien|high availability|disaster recovery|backup|reliab|migrat|monitor|regions?\b/i],
+    ],
+  },
+  design: {
+    name: "Software design",
+    blurb: "Building software that lasts: critical thinking and trade-offs, simplicity, clean code and refactoring, design patterns, architecture styles, system design and scaling",
+    chans: ["modernsoftwareengineeringyt", "codeaesthetic", "codeopinion", "christopherokhravi", "markrichards5014"],
+    rx: /software (design|architect\w*|engineering)|design patterns?|\b(clean|hexagonal|onion|evolutionary|layered|modular|event[- ]driven|message[- ]driven|microservices?|software|system|application|api) architecture|architecture (styles?|patterns?|decisions?|characteristics|katas?)|architectural|solid principles|domain[- ]driven|\bddd\b|bounded contexts?|micro-?services?|monolith|event sourcing|\bcqrs\b|refactor|technical debt|tech debt|code smells?|system design|scalab|distributed systems?|critical thinking|first principles|mental models?|coupling|cohesion|separation of concerns|dependency (injection|inversion)|(strategy|factory|observer|adapter|decorator|singleton|builder|outbox|saga) pattern|\byagni\b|continuous delivery|trunk[- ]based|\bcap theorem\b|eventual consistency|load balanc|sharding|message queues?/i,
+    not: /interior|fashion|graphic design|\bui\/?ux\b|figma|minecraft|landscape|feature scaling|auto-?scal|kubernetes|\bk8s\b|\beks\b|\baks\b|certif|exam\b|\b(az|sc|ai|dp)-\d{3}|\bagents?\b|agentic|\bllms?\b|\bgpus?\b|\bml\b|machine learning|neural|transformer/i,
+    facets: [
+      ["thinking", "Thinking & trade-offs", /critical thinking|first principles|mental models?|trade-?offs?|decisions?|\badrs?\b|estimat|complexity|simplicity|simple|\bkiss\b|\byagni\b|principles?\b/i],
+      ["code", "Clean code & refactoring", /clean code|refactor|code smells?|naming|readab|technical debt|tech debt|abstractions?\b|coupling|cohesion|\bsolid\b|\bdry\b|dependency (injection|inversion)|testab|\btdd\b|unit tests?/i],
+      ["patterns", "Design patterns", /patterns?\b|strategy|factory|observer|adapter|decorator|singleton|builder|composition|inheritance/i],
+      ["architecture", "Architecture", /architect|hexagonal|onion|clean architecture|layers?\b|layered|modular|monolith|domain[- ]driven|\bddd\b|bounded contexts?|vertical slice/i],
+      ["services", "Microservices & events", /micro-?services?|event[- ]driven|events?\b|event sourcing|\bcqrs\b|messag|queues?\b|\bkafka\b|sagas?\b|outbox|\bapi\b|\bapis\b|grpc|rest\b/i],
+      ["scaling", "System design & scaling", /system design|scal(e|ab|ing)|distributed|load balanc|caching|cache|sharding|replication|consistency|\bcap\b|availability|latency|throughput|database/i],
+      ["delivery", "Change & delivery", /continuous (delivery|integration|deployment)|\bci\/?cd\b|deploy|trunk[- ]based|feature flags?|release|devops|legacy|migrat|evolv|change/i],
     ],
   },
 };
