@@ -532,7 +532,9 @@
      {
       "k": "v",
       "note": "Most of those packets travel as pulses of light.",
-      "id": "G1Ke-H8I1uk"
+      "swap": "How Does LIGHT Carry Data? - Fiber Optics Explained",
+      "id": "rYodcvhh7b8",
+      "pin": "G1Ke-H8I1uk"
      },
      {
       "k": "v",
@@ -587,7 +589,9 @@
      {
       "k": "v",
       "note": "Reliable delivery versus speed, and who uses which.",
-      "id": "DSA4VFdqELg"
+      "swap": "Reliable Isn’t Always Better: TCP vs UDP",
+      "id": "uwoD5YsGACg",
+      "pin": "DSA4VFdqELg"
      },
      {
       "k": "a",
@@ -622,12 +626,16 @@
      {
       "k": "v",
       "note": "Follow one HTTP request all the way: headers, status codes and what the server does with them.",
-      "id": "hWyBeEF3CqQ"
+      "swap": "How an HTTP Request Gets Served - In Great Detail",
+      "id": "CFzgKfnmG-Q",
+      "pin": "hWyBeEF3CqQ"
      },
      {
       "k": "v",
       "note": "How the padlock works: encryption and certificates.",
-      "id": "j9QmMEWmcfo"
+      "swap": "SSL, TLS, HTTPS Explained",
+      "id": "hExRDVZHhig",
+      "pin": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -671,7 +679,9 @@
      {
       "k": "v",
       "note": "The one component everything is built from, and how it switches.",
-      "id": "_Pqfjer8-O4"
+      "swap": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
+      "id": "DXvAlwMAxiA",
+      "pin": "_Pqfjer8-O4"
      },
      {
       "k": "v",
@@ -696,7 +706,9 @@
      {
       "k": "v",
       "note": "A beautifully animated tour of what's inside a processor.",
-      "id": "16zrEPOsIcI"
+      "swap": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
+      "id": "jx-w2o-Lj8g",
+      "pin": "16zrEPOsIcI"
      },
      {
       "k": "v",
@@ -716,7 +728,9 @@
      {
       "k": "v",
       "note": "How RAM stores bits, down to the capacitor.",
-      "id": "TfhL5kBiQVI"
+      "swap": "How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️",
+      "id": "XETZoRYdtkw",
+      "pin": "TfhL5kBiQVI"
      },
      {
       "k": "v",
@@ -736,12 +750,16 @@
      {
       "k": "v",
       "note": "How billions of transistors get printed onto silicon.",
-      "id": "dX9CGRZwD-w"
+      "swap": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
+      "id": "cnAFTMaS5R0",
+      "pin": "dX9CGRZwD-w"
      },
      {
       "k": "v",
       "note": "A 3D teardown of the whole machine, part by part.",
-      "id": "d86ws7mQYIg"
+      "swap": "How does Computer Hardware Work?  💻🛠🔬  [3D Animated Teardown]",
+      "id": "HWpi9n2H3kE",
+      "pin": "d86ws7mQYIg"
      },
      {
       "k": "a",
@@ -1105,7 +1123,9 @@
      {
       "k": "v",
       "note": "What Git and GitHub are, and why version control exists.",
-      "id": "QzvA7r-WndM"
+      "swap": "What is Git and GitHub?",
+      "id": "fIMySI_gZJU",
+      "pin": "QzvA7r-WndM"
      },
      {
       "k": "v",
@@ -1437,7 +1457,9 @@
      {
       "k": "v",
       "note": "The essential SQL in one hour. Practise every query.",
-      "id": "OT1RErkfLNQ"
+      "swap": "Learn SQL Beginner to Advanced in Under 4 Hours",
+      "id": "7mz73uXD9DA",
+      "pin": "OT1RErkfLNQ"
      },
      {
       "k": "v",
@@ -1527,9 +1549,6 @@
   "id": "software-design",
   "title": "Software design and architecture",
   "level": "Intermediate",
-  "hubs": [
-   "design"
-  ],
   "blurb": "A handbook for building software that lasts: thinking clearly about trade-offs, keeping things simple, code design and patterns, architecture, scaling, and living with change.",
   "checked": "2026-12-02",
   "sections": [
@@ -1539,7 +1558,9 @@
      {
       "k": "v",
       "note": "Why we look for evidence that we're right instead of trying to prove ourselves wrong.",
-      "id": "vKA4w2O61Xo"
+      "swap": "The Most Common Cognitive Bias",
+      "id": "B01qMFMAgUQ",
+      "pin": "vKA4w2O61Xo"
      },
      {
       "k": "a",
@@ -1674,7 +1695,9 @@
      {
       "k": "v",
       "note": "Layered, event-driven, microservices and other common shapes side by side.",
-      "id": "f6zXyq4VPP8"
+      "swap": "Top 5 Most Used Architecture Patterns",
+      "id": "126ALse1rWA",
+      "pin": "f6zXyq4VPP8"
      },
      {
       "k": "v",
@@ -1783,15 +1806,15 @@
      }
     ]
    }
+  ],
+  "hubs": [
+   "design"
   ]
  },
  {
   "id": "system-design",
   "title": "System design",
   "level": "Intermediate",
-  "hubs": [
-   "design"
-  ],
   "blurb": "How large systems are put together: APIs, proxies, caches, queues, auth, and how to design one yourself.",
   "checked": "2026-11-29",
   "sections": [
@@ -1866,7 +1889,9 @@
      {
       "k": "v",
       "note": "Single sign-on across many apps.",
-      "id": "O1cRJWYF-g4"
+      "swap": "What Is Single Sign-on (SSO)? How It Works",
+      "id": "5KChrGWFcpk",
+      "pin": "O1cRJWYF-g4"
      }
     ]
    },
@@ -1876,7 +1901,9 @@
      {
       "k": "v",
       "note": "A step-by-step method for designing any system.",
-      "id": "i7twT3x5yv8"
+      "swap": "System Design Interview: A Step-By-Step Guide",
+      "id": "bwt09KXDH94",
+      "pin": "i7twT3x5yv8"
      },
      {
       "k": "v",
@@ -1895,15 +1922,15 @@
      }
     ]
    }
+  ],
+  "hubs": [
+   "design"
   ]
  },
  {
   "id": "distributed-systems",
   "title": "Distributed systems",
   "level": "Advanced",
-  "hubs": [
-   "design"
-  ],
   "blurb": "Why things get hard when work is spread across machines, and the ideas that make it work: consistency, consensus and failure handling. Mostly reading.",
   "checked": "2026-11-29",
   "sections": [
@@ -1992,6 +2019,9 @@
      }
     ]
    }
+  ],
+  "hubs": [
+   "design"
   ]
  },
  {
@@ -2047,7 +2077,9 @@
      {
       "k": "v",
       "note": "SQL injection: the classic way websites get hacked.",
-      "id": "yusJWttsD5o"
+      "swap": "SQL Injection Hacking Tutorial (Beginner to Advanced)",
+      "id": "_jKylhJtPmI",
+      "pin": "yusJWttsD5o"
      },
      {
       "k": "v",
@@ -2072,7 +2104,9 @@
      {
       "k": "v",
       "note": "How TLS uses it to protect the web.",
-      "id": "j9QmMEWmcfo"
+      "swap": "SSL, TLS, HTTPS Explained",
+      "id": "hExRDVZHhig",
+      "pin": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -14486,6 +14520,11 @@
      {
       "k": "v",
       "id": "svGRZtwuUs4",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "kx6314HoVPI",
       "note": ""
      }
     ]
