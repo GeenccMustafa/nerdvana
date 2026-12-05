@@ -5,8 +5,17 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-04T03:25:21Z</updated>
+  <updated>2026-12-05T03:23:27Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:e67ad74996</id>
+    <title>Post-quantum key exchange in Tailscale v1.106</title>
+    <link href="https://tailscale.com/blog/pqc-key-exchange"/>
+    <updated>2026-12-03T18:00:07Z</updated>
+    <summary>Article · Tailscale Blog · ▲ 504 on Hacker News · 2 min read
+
+Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:_Jm620Z6wyo</id>
     <title>▶ This AI Company Is Ripping Us Off</title>
@@ -19,16 +28,30 @@
     <title>Cloudflare will be fully post-quantum in 2027</title>
     <link href="https://blog.cloudflare.com/project-quantum-leap/"/>
     <updated>2026-12-03T12:13:29Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 776 on Hacker News · 6 min read
+    <summary>Article · Cloudflare Blog · ▲ 910 on Hacker News · 6 min read
 
 Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:9Kz-qwby4Ew</id>
+    <title>▶ Why NO ONE Will Sell You the Best Thermal Paste</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=9Kz-qwby4Ew"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.6M views · 17 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:_uakNjlJ718</id>
+    <title>▶ Did AI just crack the 49 year old math that secures the internet?</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=_uakNjlJ718"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.4M views · 5 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:cd5cfcf9bf</id>
     <title>What to Make of the NSA Advisory</title>
     <link href="https://words.filippo.io/nsa-advisory/"/>
     <updated>2026-12-02T19:03:44Z</updated>
-    <summary>Article · Filippo Valsorda · ▲ 1122 on Hacker News · 6 min read
+    <summary>Article · Filippo Valsorda · ▲ 1148 on Hacker News · 6 min read
 
 Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.</summary>
   </entry>
@@ -37,14 +60,14 @@ Reading between the lines of today's NSA advisory, that implies 256-bit elliptic
     <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
     <link href="https://deepmind.google/models/gemma/cellgemma/"/>
     <updated>2026-12-02T08:41:23Z</updated>
-    <summary>Article · Google DeepMind · ▲ 576 on Hacker News · 10 min read</summary>
+    <summary>Article · Google DeepMind · ▲ 581 on Hacker News · 10 min read</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:9be2886535</id>
     <title>Joint statement on transition to post-quantum cryptography</title>
     <link href="https://openai.com/index/joint-statement-post-quantum-cryptography/"/>
     <updated>2026-12-02T08:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 464 on Hacker News · 1 min read
+    <summary>Article · OpenAI · ▲ 470 on Hacker News · 1 min read
 
 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</summary>
   </entry>
@@ -95,7 +118,7 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
     <title>Ty 1.0: Fast Python type checker and language server</title>
     <link href="https://astral.sh/blog/ty-1.0"/>
     <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Article · Astral · ▲ 725 on Hacker News · 12 min read
+    <summary>Article · Astral · ▲ 730 on Hacker News · 12 min read
 
 ty, Astral's Python type checker and language server, is now stable and ready for production use.</summary>
   </entry>
@@ -104,23 +127,30 @@ ty, Astral's Python type checker and language server, is now stable and ready fo
     <title>Writing a paper is no longer a signal</title>
     <link href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"/>
     <updated>2026-11-30T21:27:13Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 391 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 392 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:38afd7725f</id>
     <title>Cryptanalytic result from Anthropic: paper title leaked</title>
     <link href="https://scottaaronson.blog/?p=10405"/>
     <updated>2026-11-30T18:17:02Z</updated>
-    <summary>Article · Scott Aaronson · ▲ 560 on Hacker News · 47 min read
+    <summary>Article · Scott Aaronson · ▲ 564 on Hacker News · 47 min read
 
 So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:jEWE4ko6BHU</id>
+    <title>▶ I Bought Amazon's "Frequently Returned" Tech</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=jEWE4ko6BHU"/>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <summary>Video · Austin Evans · 1.2M views · 19 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:d3f22cc891</id>
     <title>Code-driven AI illustrations are more useful than images from image models</title>
     <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
     <updated>2026-11-28T17:45:40Z</updated>
-    <summary>Article · Simon Willison · ▲ 464 on Hacker News · 5 min read
+    <summary>Article · Simon Willison · ▲ 470 on Hacker News · 5 min read
 
 An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …</summary>
   </entry>
@@ -132,35 +162,5 @@ An interesting trend in frontier LLMs released in the second half of 2026 is tha
     <summary>Article · Discovered · ▲ 998 on Hacker News · 8 min read
 
 tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:cmGMlzXlbUQ</id>
-    <title>▶ I Caught Lightning in a Bottle</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=cmGMlzXlbUQ"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Mark Rober · 21.0M views · 25 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:sPGzM3ktJVE</id>
-    <title>▶ The wild world of tech in 2027...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=sPGzM3ktJVE"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.5M views · 12 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:dei21VQ_NuU</id>
-    <title>▶ You Were Right About my Braces</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=dei21VQ_NuU"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.7M views · 15 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:2e331e5df5</id>
-    <title>Bob's Company</title>
-    <link href="https://lucumr.pocoo.org/2026/11/28/bob/"/>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Article · Armin Ronacher · ▲ 514 on Hacker News · 2 min read
-
-AI put an owner back into the driver’s seat.</summary>
   </entry>
 </feed>
