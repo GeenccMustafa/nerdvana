@@ -12,6 +12,9 @@ Balancing rules (so a few prolific channels can't drown out the rest):
   - each channel keeps at most TOP_BY_VIEWS most-viewed + NEWEST most-recent videos
   - clips of 60s or shorter (Shorts) are dropped, and so are members-only videos and upcoming premieres
 
+YouTube often leaves the subscriber count off a channel page. subs.json keeps the last count seen for each
+channel, so a missing one doesn't read as 0 and drop the channel.
+
 Videos found by keyword search (discover.py -> raw/_discovered.json) are added too: to their channel
 if it's already listed, otherwise under a "D" (Discovered) channel of their own, which the site
 keeps out of the sidebar and the Home mix.
@@ -31,12 +34,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / "raw"
 PLAYLISTS = RAW / "_playlists"
+SUBS = ROOT / "subs.json"   # {handle: last known subscriber count}
 YTDLP = ["uvx", "--from", "yt-dlp@latest", "yt-dlp"]
 FETCH_LIMIT = 3000      # newest N uploads read per channel
 MIN_SUBS = 250_000
 MAX_CHANNELS = 100
 TOP_BY_VIEWS = 300
 NEWEST = 100
+SUBS_TRIES = 4          # extra requests for the subscriber count of a channel that isn't in subs.json yet
 TIER_RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
 # can't be watched without a membership, YouTube Premium or a login; upcoming premieres can't be watched yet
 UNWATCHABLE = {"subscriber_only", "premium_only", "needs_auth"}
@@ -47,24 +52,46 @@ def watchable(e):
     return e.get("availability") not in UNWATCHABLE and e.get("live_status") != "is_upcoming"
 
 
-def fetch(ch, force=False):
+def load_subs():
+    """The last known subscriber count of each channel, by handle."""
+    return json.loads(SUBS.read_text()) if SUBS.exists() else {}
+
+
+def ask_subs(url):
+    """Ask again for just a channel's subscriber count: YouTube leaves it off some responses, not all.
+    Returns None if every try came back without one."""
+    for _ in range(SUBS_TRIES):
+        r = subprocess.run(YTDLP + ["--flat-playlist", "-J", "--playlist-end", "1", url], capture_output=True, text=True)
+        if r.returncode == 0 and r.stdout.strip():
+            subs = (json.loads(r.stdout) or {}).get("channel_follower_count")
+            if subs:
+                return subs
+    return None
+
+
+def fetch(ch, known, force=False):
     """Save a channel's newest FETCH_LIMIT uploads (yt-dlp's flat list) to raw/<handle>.json.
 
-    A channel already in raw/ is skipped unless force. Returns (handle, status line for the log)."""
+    A channel already in raw/ is skipped unless force. known is load_subs(); a channel that isn't in it and
+    came without a subscriber count is asked again. Returns (handle, status line for the log, the subscriber
+    count just read or None)."""
     out = RAW / f"{ch['handle']}.json"
     if out.exists() and not force:
-        return ch["handle"], "cached"
+        return ch["handle"], "cached", None
+    url = ch.get("url") or f"https://www.youtube.com/@{ch['handle']}/videos"
     cmd = YTDLP + ["--flat-playlist", "-J", "--playlist-end", str(FETCH_LIMIT),
-                   "--extractor-args", "youtubetab:approximate_date",
-                   ch.get("url") or f"https://www.youtube.com/@{ch['handle']}/videos"]
+                   "--extractor-args", "youtubetab:approximate_date", url]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0 or not r.stdout.strip():
-        return ch["handle"], "FAILED: " + (r.stderr.strip().splitlines() or ["?"])[-1][-200:]
+        return ch["handle"], "FAILED: " + (r.stderr.strip().splitlines() or ["?"])[-1][-200:], None
     tmp = out.with_suffix(".part")
     tmp.write_text(r.stdout)
     tmp.rename(out)  # atomic: a concurrent build never sees half a file
     d = json.loads(r.stdout)
-    return ch["handle"], f"{len(d.get('entries') or [])} videos, {d.get('channel_follower_count')} subs"
+    subs = d.get("channel_follower_count")
+    if not subs and ch["handle"] not in known:
+        subs = ask_subs(url)
+    return ch["handle"], f"{len(d.get('entries') or [])} videos, {subs} subs", subs
 
 
 def playlist_ids():
@@ -115,15 +142,16 @@ def pick_videos(entries):
 def build(channels):
     """Write videos.json from raw/: pick the channels by the balancing rules, then their videos, then add
     the keyword-search results and the learning-path playlists. Prints every channel left out and why."""
+    known = load_subs()
     loaded, skipped = [], []
     for ch in channels:
         f = RAW / f"{ch['handle']}.json"
         if not f.exists():
             skipped.append((ch["handle"], "not fetched")); continue
         d = json.loads(f.read_text())
-        subs = d.get("channel_follower_count") or 0
+        subs = known.get(ch["handle"]) or d.get("channel_follower_count") or 0
         if subs < MIN_SUBS and not ch.get("pin"):
-            skipped.append((ch["handle"], f"{subs:,} subs")); continue
+            skipped.append((ch["handle"], f"{subs:,} subs" if subs else "subscriber count unknown")); continue
         loaded.append((ch, d, subs))
     pinned = [x for x in loaded if x[0].get("pin")]
     ranked = sorted((x for x in loaded if not x[0].get("pin")),
@@ -219,9 +247,16 @@ if __name__ == "__main__":
     channels = json.loads((ROOT / "channels.json").read_text())
     if "--build" not in sys.argv:
         RAW.mkdir(exist_ok=True)
+        known = load_subs()
+        seen = {}
         with ThreadPoolExecutor(8) as ex:
-            for h, status in ex.map(lambda c: fetch(c, "--force" in sys.argv), channels):
+            for h, status, subs in ex.map(lambda c: fetch(c, known, "--force" in sys.argv), channels):
                 print(f"{h:28} {status}", flush=True)
+                if subs:
+                    seen[h] = subs
+            counts = {c["handle"]: n for c in channels if (n := seen.get(c["handle"]) or known.get(c["handle"]))}
+            SUBS.write_text(json.dumps(dict(sorted(counts.items(), key=lambda x: x[0].lower())), indent=1) + "\n")
+            print(f"subs.json: {len(seen)} counts read, {len(counts) - len(seen)} kept from before", flush=True)
             PLAYLISTS.mkdir(exist_ok=True)
             for pid, status in ex.map(lambda p: fetch_playlist(p, "--force" in sys.argv), playlist_ids()):
                 print(f"playlist {pid} {status}", flush=True)

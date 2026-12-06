@@ -39,6 +39,8 @@ jobs:
     if: always() && needs.check.outputs.done != 'true' && needs.check.result != 'failure'
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    outputs:
+      rejected: ${{ steps.sanity.outputs.rejected }}
     steps:
       - uses: actions/checkout@v4
 
@@ -74,11 +76,14 @@ jobs:
         run: python3 articles.py
 
       # If a source blocks the runner (YouTube often does), much of the data comes back empty.
-      # Keep the live version of that file instead of publishing a shrunken one.
+      # Keep the live version of that file instead of publishing a shrunken one; the "complete" job below
+      # then fails the run, so it doesn't go unnoticed.
       - name: Sanity check
+        id: sanity
         run: |
           python3 - <<'PY'
-          import json, subprocess
+          import json, os, subprocess
+          rejected = []
           def check(path, prev, groups, items, min_groups):
               old, new = json.load(open(prev)), json.load(open(path))
               og, ng, oi, ni = len(old[groups]), len(new[groups]), len(old[items]), len(new[items])
@@ -86,8 +91,11 @@ jobs:
               if ng < min(min_groups, og) or ni < 0.9 * oi:
                   print(f"::warning::{path} looks incomplete (a source may be blocking the runner); keeping the live version.")
                   subprocess.run(["cp", prev, path], check=True)
+                  rejected.append(path)
           check("videos.json", "/tmp/videos.prev.json", "channels", "videos", 95)
           check("articles.json", "/tmp/articles.prev.json", "sources", "articles", 110)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"rejected={' '.join(rejected)}\n")
           PY
 
       # Videos whose owner turned off playing on other sites (noembed.json): the site tags them and opens
@@ -103,7 +111,7 @@ jobs:
 
       - name: Commit if anything changed
         run: |
-          FILES="videos.json similar.json paths.json articles.json similar_articles.json links.json reading_paths.json feed.xml courses.json path_candidates.json learn.json noembed.json"
+          FILES="videos.json subs.json similar.json paths.json articles.json similar_articles.json links.json reading_paths.json feed.xml courses.json path_candidates.json learn.json noembed.json"
           if git diff --quiet $FILES; then echo "No changes."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -111,3 +119,17 @@ jobs:
           git commit -m "Refresh videos and articles ($(date -u +%Y-%m-%d))"
           git pull --rebase   # someone (or the morning transcripts run) may have pushed meanwhile
           git push
+
+  # Red run if the sanity check kept an old file. Everything else is already published by then, and the next
+  # hourly run tries again (the "check" job counts only successful runs). A job of its own, because
+  # actions/cache doesn't save the cache of a job that failed.
+  complete:
+    needs: refresh
+    if: always() && needs.refresh.outputs.rejected != ''
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          REJECTED: ${{ needs.refresh.outputs.rejected }}
+        run: |
+          echo "::error::Not updated, the new version looked incomplete: $REJECTED"
+          exit 1
