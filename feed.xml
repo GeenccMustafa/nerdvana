@@ -5,14 +5,23 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-05T08:15:28Z</updated>
+  <updated>2026-12-06T03:22:46Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:f83286a40e</id>
+    <title>How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</title>
+    <link href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"/>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>Article · Seth Larson · ▲ 347 on Hacker News · 3 min read
+
+Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: "long-lived") t...</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:e67ad74996</id>
     <title>Post-quantum key exchange in Tailscale v1.106</title>
     <link href="https://tailscale.com/blog/pqc-key-exchange"/>
     <updated>2026-12-03T18:00:07Z</updated>
-    <summary>Article · Tailscale Blog · ▲ 507 on Hacker News · 2 min read
+    <summary>Article · Tailscale Blog · ▲ 512 on Hacker News · 2 min read
 
 Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.</summary>
   </entry>
@@ -28,7 +37,7 @@ Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now
     <title>I just heard from a reliable source that ECC P-256 was broken</title>
     <link href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"/>
     <updated>2026-12-03T12:25:37Z</updated>
-    <summary>Article · Schneier on Security · ▲ 403 on Hacker News · 3 min read
+    <summary>Article · Schneier on Security · ▲ 506 on Hacker News · 3 min read
 
 The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly…</summary>
   </entry>
@@ -37,7 +46,7 @@ The NSA just published a press release—”NSA Advises Immediate Transition to 
     <title>Cloudflare will be fully post-quantum in 2027</title>
     <link href="https://blog.cloudflare.com/project-quantum-leap/"/>
     <updated>2026-12-03T12:13:29Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 913 on Hacker News · 6 min read
+    <summary>Article · Cloudflare Blog · ▲ 919 on Hacker News · 6 min read
 
 Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully…</summary>
   </entry>
@@ -60,7 +69,7 @@ Cloudflare spent almost a decade helping push the industry to post-quantum crypt
     <title>What to Make of the NSA Advisory</title>
     <link href="https://words.filippo.io/nsa-advisory/"/>
     <updated>2026-12-02T19:03:44Z</updated>
-    <summary>Article · Filippo Valsorda · ▲ 1149 on Hacker News · 6 min read
+    <summary>Article · Filippo Valsorda · ▲ 1151 on Hacker News · 6 min read
 
 Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.</summary>
   </entry>
@@ -76,7 +85,7 @@ Reading between the lines of today's NSA advisory, that implies 256-bit elliptic
     <title>Joint statement on transition to post-quantum cryptography</title>
     <link href="https://openai.com/index/joint-statement-post-quantum-cryptography/"/>
     <updated>2026-12-02T08:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 472 on Hacker News · 1 min read
+    <summary>Article · OpenAI · ▲ 474 on Hacker News · 1 min read
 
 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</summary>
   </entry>
@@ -123,6 +132,13 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
     <summary>Video · Technology Connections · 1.5M views · 23 min</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:video:HogW-SBsYE4</id>
+    <title>▶ Volkswagen is in Serious Crisis</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=HogW-SBsYE4"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Video · ColdFusion · 1.1M views · 23 min</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:article:6cc4bc8eda</id>
     <title>Ty 1.0: Fast Python type checker and language server</title>
     <link href="https://astral.sh/blog/ty-1.0"/>
@@ -132,6 +148,13 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
 ty, Astral's Python type checker and language server, is now stable and ready for production use.</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:article:43682de77b</id>
+    <title>Writing a paper is no longer a signal</title>
+    <link href="https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/"/>
+    <updated>2026-11-30T21:27:13Z</updated>
+    <summary>Article · Daniel Lemire · ▲ 392 on Hacker News</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:article:38afd7725f</id>
     <title>Cryptanalytic result from Anthropic: paper title leaked</title>
     <link href="https://scottaaronson.blog/?p=10405"/>
@@ -139,30 +162,5 @@ ty, Astral's Python type checker and language server, is now stable and ready fo
     <summary>Article · Scott Aaronson · ▲ 564 on Hacker News · 47 min read
 
 So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:jEWE4ko6BHU</id>
-    <title>▶ I Bought Amazon's "Frequently Returned" Tech</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=jEWE4ko6BHU"/>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <summary>Video · Austin Evans · 1.2M views · 19 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:d3f22cc891</id>
-    <title>Code-driven AI illustrations are more useful than images from image models</title>
-    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
-    <updated>2026-11-28T17:45:40Z</updated>
-    <summary>Article · Simon Willison · ▲ 470 on Hacker News · 5 min read
-
-An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:ffa42bb335</id>
-    <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
-    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html"/>
-    <updated>2026-11-28T10:37:40Z</updated>
-    <summary>Article · Discovered · ▲ 998 on Hacker News · 8 min read
-
-tl;dr Motivated by recent discussions of AI research sabotage, we ran a preliminary experiment to see whether task framing changes how Claude Code works. We tried the same GPU kernel optimization and nanoGPT bug-fixing…</summary>
   </entry>
 </feed>
