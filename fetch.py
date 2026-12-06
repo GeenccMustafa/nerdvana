@@ -6,9 +6,8 @@ Usage:
   python3 fetch.py --force  # re-fetch everything
 
 Balancing rules (so a few prolific channels can't drown out the rest):
-  - only channels with >= MIN_SUBS subscribers are kept, at most MAX_CHANNELS of them
-    (picked by tier first, then subscriber count)
-  - channels marked "pin": true in channels.json skip both limits and don't use up a slot
+  - only channels with >= MIN_SUBS subscribers are kept
+  - channels marked "pin": true in channels.json skip that limit
   - each channel keeps at most TOP_BY_VIEWS most-viewed + NEWEST most-recent videos
   - clips of 60s or shorter (Shorts) are dropped, and so are members-only videos and upcoming premieres
 
@@ -38,11 +37,9 @@ SUBS = ROOT / "subs.json"   # {handle: last known subscriber count}
 YTDLP = ["uvx", "--from", "yt-dlp@latest", "yt-dlp"]
 FETCH_LIMIT = 3000      # newest N uploads read per channel
 MIN_SUBS = 250_000
-MAX_CHANNELS = 100
 TOP_BY_VIEWS = 300
 NEWEST = 100
 SUBS_TRIES = 4          # extra requests for the subscriber count of a channel that isn't in subs.json yet
-TIER_RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
 # can't be watched without a membership, YouTube Premium or a login; upcoming premieres can't be watched yet
 UNWATCHABLE = {"subscriber_only", "premium_only", "needs_auth"}
 
@@ -153,12 +150,7 @@ def build(channels):
         if subs < MIN_SUBS and not ch.get("pin"):
             skipped.append((ch["handle"], f"{subs:,} subs" if subs else "subscriber count unknown")); continue
         loaded.append((ch, d, subs))
-    pinned = [x for x in loaded if x[0].get("pin")]
-    ranked = sorted((x for x in loaded if not x[0].get("pin")),
-                    key=lambda x: (TIER_RANK.get(x[0]["tier"], 9), -x[2]))
-    for ch, _, subs in ranked[MAX_CHANNELS:]:
-        skipped.append((ch["handle"], f"over {MAX_CHANNELS} limit ({subs:,} subs)"))
-    loaded = sorted(ranked[:MAX_CHANNELS] + pinned, key=lambda x: -x[2])
+    loaded.sort(key=lambda x: -x[2])
 
     chans, vids = [], []
     for ch, d, subs in loaded:

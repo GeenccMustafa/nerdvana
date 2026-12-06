@@ -143,8 +143,8 @@ Yellow: lists you edit by hand. Blue: scripts (dashed border: runs on a local ma
 
 So that prolific channels (daily uploaders, conference archives) can't drown out the rest:
 
-- only channels with **≥ 250K subscribers**, at most **100** of them (picked by tier, then subscribers)
-- channels marked `"pin": true` in `channels.json` skip both limits and don't use up one of the 100 slots (used for smaller but valuable Python and conference channels)
+- only channels with **≥ 250K subscribers**
+- channels marked `"pin": true` in `channels.json` skip that limit (used for smaller but valuable Python and conference channels)
 - each channel keeps at most its **300 most-viewed + 100 newest** videos (plus every video of a playlist in `playlist_paths.json`)
 - Shorts (≤ 60 s), members-only videos and upcoming premieres are dropped
 - articles: at most **150** sources, each keeping its **100 most-upvoted + 30 newest** posts (the keyword-search source, Discovered, comes on top of the 150)
