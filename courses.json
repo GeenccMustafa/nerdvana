@@ -533,7 +533,7 @@
       "k": "v",
       "note": "Most of those packets travel as pulses of light.",
       "swap": "How Does LIGHT Carry Data? - Fiber Optics Explained",
-      "id": "IXxZRZxafEQ",
+      "id": "rYodcvhh7b8",
       "pin": "G1Ke-H8I1uk"
      },
      {
@@ -590,7 +590,7 @@
       "k": "v",
       "note": "Reliable delivery versus speed, and who uses which.",
       "swap": "Reliable Isn’t Always Better: TCP vs UDP",
-      "id": "FXVg2ckuKfs",
+      "id": "uwoD5YsGACg",
       "pin": "DSA4VFdqELg"
      },
      {
@@ -627,14 +627,14 @@
       "k": "v",
       "note": "Follow one HTTP request all the way: headers, status codes and what the server does with them.",
       "swap": "How an HTTP Request Gets Served - In Great Detail",
-      "id": "JhpUch6lWMw",
+      "id": "CFzgKfnmG-Q",
       "pin": "hWyBeEF3CqQ"
      },
      {
       "k": "v",
       "note": "How the padlock works: encryption and certificates.",
       "swap": "SSL, TLS, HTTPS Explained",
-      "id": "r1nJT63BFQ0",
+      "id": "hExRDVZHhig",
       "pin": "j9QmMEWmcfo"
      },
      {
@@ -680,7 +680,7 @@
       "k": "v",
       "note": "The one component everything is built from, and how it switches.",
       "swap": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
-      "id": "uo2KgRN04XI",
+      "id": "DXvAlwMAxiA",
       "pin": "_Pqfjer8-O4"
      },
      {
@@ -707,7 +707,7 @@
       "k": "v",
       "note": "A beautifully animated tour of what's inside a processor.",
       "swap": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
-      "id": "IAkj32VPcUE",
+      "id": "jx-w2o-Lj8g",
       "pin": "16zrEPOsIcI"
      },
      {
@@ -729,7 +729,7 @@
       "k": "v",
       "note": "How RAM stores bits, down to the capacitor.",
       "swap": "How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️",
-      "id": "yi0FhRqDJfo",
+      "id": "XETZoRYdtkw",
       "pin": "TfhL5kBiQVI"
      },
      {
@@ -751,14 +751,14 @@
       "k": "v",
       "note": "How billions of transistors get printed onto silicon.",
       "swap": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
-      "id": "CkNn98WE5_k",
+      "id": "cnAFTMaS5R0",
       "pin": "dX9CGRZwD-w"
      },
      {
       "k": "v",
       "note": "A 3D teardown of the whole machine, part by part.",
       "swap": "How does Computer Hardware Work?  💻🛠🔬  [3D Animated Teardown]",
-      "id": "nhbyp62X1U4",
+      "id": "HWpi9n2H3kE",
       "pin": "d86ws7mQYIg"
      },
      {
@@ -1124,7 +1124,7 @@
       "k": "v",
       "note": "What Git and GitHub are, and why version control exists.",
       "swap": "What is Git and GitHub?",
-      "id": "xAAmje1H9YM",
+      "id": "fIMySI_gZJU",
       "pin": "QzvA7r-WndM"
      },
      {
@@ -1458,7 +1458,7 @@
       "k": "v",
       "note": "The essential SQL in one hour. Practise every query.",
       "swap": "Learn SQL Beginner to Advanced in Under 4 Hours",
-      "id": "p3qvj9hO_Bo",
+      "id": "7mz73uXD9DA",
       "pin": "OT1RErkfLNQ"
      },
      {
@@ -1559,7 +1559,7 @@
       "k": "v",
       "note": "Why we look for evidence that we're right instead of trying to prove ourselves wrong.",
       "swap": "The Most Common Cognitive Bias",
-      "id": "0XcEsuFs5Y8",
+      "id": "B01qMFMAgUQ",
       "pin": "vKA4w2O61Xo"
      },
      {
@@ -1696,7 +1696,7 @@
       "k": "v",
       "note": "Layered, event-driven, microservices and other common shapes side by side.",
       "swap": "Top 5 Most Used Architecture Patterns",
-      "id": "P5hq6iWn_p8",
+      "id": "126ALse1rWA",
       "pin": "f6zXyq4VPP8"
      },
      {
@@ -1890,7 +1890,7 @@
       "k": "v",
       "note": "Single sign-on across many apps.",
       "swap": "What Is Single Sign-on (SSO)? How It Works",
-      "id": "51B-jSOBF8U",
+      "id": "5KChrGWFcpk",
       "pin": "O1cRJWYF-g4"
      }
     ]
@@ -1902,7 +1902,7 @@
       "k": "v",
       "note": "A step-by-step method for designing any system.",
       "swap": "System Design Interview: A Step-By-Step Guide",
-      "id": "F2FmTdLtb_4",
+      "id": "bwt09KXDH94",
       "pin": "i7twT3x5yv8"
      },
      {
@@ -2078,7 +2078,7 @@
       "k": "v",
       "note": "SQL injection: the classic way websites get hacked.",
       "swap": "SQL Injection Hacking Tutorial (Beginner to Advanced)",
-      "id": "2OPVViV-GQk",
+      "id": "_jKylhJtPmI",
       "pin": "yusJWttsD5o"
      },
      {
@@ -2105,7 +2105,7 @@
       "k": "v",
       "note": "How TLS uses it to protect the web.",
       "swap": "SSL, TLS, HTTPS Explained",
-      "id": "WfR3ZAP96mQ",
+      "id": "hExRDVZHhig",
       "pin": "j9QmMEWmcfo"
      },
      {
@@ -12413,6 +12413,26 @@
      },
      {
       "k": "v",
+      "id": "-SBnbvhZ_zA",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "-Mip_TAht3M",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "FjtrS3hzXh0",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "8CGOcXDFyls",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "F8NKVhkZZWI",
       "note": ""
      },
@@ -12733,21 +12753,6 @@
      },
      {
       "k": "v",
-      "id": "-SBnbvhZ_zA",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "-Mip_TAht3M",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "TmtNq5pELvk",
-      "note": ""
-     },
-     {
-      "k": "v",
       "id": "4LINhsEZEDI",
       "note": ""
      },
@@ -12758,22 +12763,17 @@
      },
      {
       "k": "v",
-      "id": "FjtrS3hzXh0",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "8CGOcXDFyls",
-      "note": ""
-     },
-     {
-      "k": "v",
       "id": "_iTbNy5aOR0",
       "note": ""
      },
      {
       "k": "v",
       "id": "iR4Cy-RURbo",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "TmtNq5pELvk",
       "note": ""
      }
     ]
@@ -12800,7 +12800,7 @@
     "steps": [
      {
       "k": "v",
-      "id": "Zqno_vux6d8",
+      "id": "bjZ2M7ThOBc",
       "note": ""
      },
      {
@@ -12810,22 +12810,22 @@
      },
      {
       "k": "v",
+      "id": "BBPQYtR7oUk",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "cGuyrANVi4A",
       "note": ""
      },
      {
       "k": "v",
+      "id": "Zqno_vux6d8",
+      "note": ""
+     },
+     {
+      "k": "v",
       "id": "185XGEMefgc",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "bjZ2M7ThOBc",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "BBPQYtR7oUk",
       "note": ""
      }
     ]

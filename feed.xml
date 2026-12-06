@@ -5,23 +5,14 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-06T03:22:46Z</updated>
+  <updated>2026-12-06T12:45:06Z</updated>
   <author><name>Nerdvana</name></author>
-  <entry>
-    <id>tag:nerdvana,2026:article:f83286a40e</id>
-    <title>How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</title>
-    <link href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"/>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>Article · Seth Larson · ▲ 347 on Hacker News · 3 min read
-
-Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: "long-lived") t...</summary>
-  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:e67ad74996</id>
     <title>Post-quantum key exchange in Tailscale v1.106</title>
     <link href="https://tailscale.com/blog/pqc-key-exchange"/>
     <updated>2026-12-03T18:00:07Z</updated>
-    <summary>Article · Tailscale Blog · ▲ 512 on Hacker News · 2 min read
+    <summary>Article · Tailscale Blog · ▲ 513 on Hacker News · 2 min read
 
 Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.</summary>
   </entry>
@@ -37,7 +28,7 @@ Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now
     <title>I just heard from a reliable source that ECC P-256 was broken</title>
     <link href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"/>
     <updated>2026-12-03T12:25:37Z</updated>
-    <summary>Article · Schneier on Security · ▲ 506 on Hacker News · 3 min read
+    <summary>Article · Schneier on Security · ▲ 511 on Hacker News · 3 min read
 
 The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly…</summary>
   </entry>
@@ -46,7 +37,7 @@ The NSA just published a press release—”NSA Advises Immediate Transition to 
     <title>Cloudflare will be fully post-quantum in 2027</title>
     <link href="https://blog.cloudflare.com/project-quantum-leap/"/>
     <updated>2026-12-03T12:13:29Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 919 on Hacker News · 6 min read
+    <summary>Article · Cloudflare Blog · ▲ 920 on Hacker News · 6 min read
 
 Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully…</summary>
   </entry>
@@ -85,7 +76,7 @@ Reading between the lines of today's NSA advisory, that implies 256-bit elliptic
     <title>Joint statement on transition to post-quantum cryptography</title>
     <link href="https://openai.com/index/joint-statement-post-quantum-cryptography/"/>
     <updated>2026-12-02T08:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 474 on Hacker News · 1 min read
+    <summary>Article · OpenAI · ▲ 475 on Hacker News · 1 min read
 
 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</summary>
   </entry>
@@ -109,6 +100,15 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
     <link href="https://geenccmustafa.github.io/nerdvana/#v=AbNJtcEoqL8"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Video · Practical Engineering · 1.4M views · 18 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:cb7ca2e392</id>
+    <title>The bitter lesson for agent memory</title>
+    <link href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"/>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Article · Discovered · ▲ 384 on Hacker News · 17 min read
+
+Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:FaxbxdI64UM</id>
@@ -143,7 +143,7 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
     <title>Ty 1.0: Fast Python type checker and language server</title>
     <link href="https://astral.sh/blog/ty-1.0"/>
     <updated>2026-12-01T00:00:00Z</updated>
-    <summary>Article · Astral · ▲ 730 on Hacker News · 12 min read
+    <summary>Article · Astral · ▲ 731 on Hacker News · 12 min read
 
 ty, Astral's Python type checker and language server, is now stable and ready for production use.</summary>
   </entry>
