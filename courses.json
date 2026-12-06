@@ -532,9 +532,7 @@
      {
       "k": "v",
       "note": "Most of those packets travel as pulses of light.",
-      "swap": "How Does LIGHT Carry Data? - Fiber Optics Explained",
-      "id": "rYodcvhh7b8",
-      "pin": "G1Ke-H8I1uk"
+      "id": "G1Ke-H8I1uk"
      },
      {
       "k": "v",
@@ -589,9 +587,7 @@
      {
       "k": "v",
       "note": "Reliable delivery versus speed, and who uses which.",
-      "swap": "Reliable Isn’t Always Better: TCP vs UDP",
-      "id": "uwoD5YsGACg",
-      "pin": "DSA4VFdqELg"
+      "id": "DSA4VFdqELg"
      },
      {
       "k": "a",
@@ -626,16 +622,12 @@
      {
       "k": "v",
       "note": "Follow one HTTP request all the way: headers, status codes and what the server does with them.",
-      "swap": "How an HTTP Request Gets Served - In Great Detail",
-      "id": "CFzgKfnmG-Q",
-      "pin": "hWyBeEF3CqQ"
+      "id": "hWyBeEF3CqQ"
      },
      {
       "k": "v",
       "note": "How the padlock works: encryption and certificates.",
-      "swap": "SSL, TLS, HTTPS Explained",
-      "id": "hExRDVZHhig",
-      "pin": "j9QmMEWmcfo"
+      "id": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -679,9 +671,7 @@
      {
       "k": "v",
       "note": "The one component everything is built from, and how it switches.",
-      "swap": "How do Transistors Build into a CPU?  🖥️🤔  How do Transistors Work? 🖥️🤔",
-      "id": "DXvAlwMAxiA",
-      "pin": "_Pqfjer8-O4"
+      "id": "_Pqfjer8-O4"
      },
      {
       "k": "v",
@@ -706,9 +696,7 @@
      {
       "k": "v",
       "note": "A beautifully animated tour of what's inside a processor.",
-      "swap": "The Engineering that Runs the Digital World 🛠️⚙️💻 How do CPUs Work?",
-      "id": "jx-w2o-Lj8g",
-      "pin": "16zrEPOsIcI"
+      "id": "16zrEPOsIcI"
      },
      {
       "k": "v",
@@ -728,9 +716,7 @@
      {
       "k": "v",
       "note": "How RAM stores bits, down to the capacitor.",
-      "swap": "How does Computer Cache, Memory, and Storage Work? 🖥️💿🛠️",
-      "id": "XETZoRYdtkw",
-      "pin": "TfhL5kBiQVI"
+      "id": "TfhL5kBiQVI"
      },
      {
       "k": "v",
@@ -750,16 +736,12 @@
      {
       "k": "v",
       "note": "How billions of transistors get printed onto silicon.",
-      "swap": "How are Microchips Made? 🖥️🛠️ CPU Manufacturing Process Steps",
-      "id": "cnAFTMaS5R0",
-      "pin": "dX9CGRZwD-w"
+      "id": "dX9CGRZwD-w"
      },
      {
       "k": "v",
       "note": "A 3D teardown of the whole machine, part by part.",
-      "swap": "How does Computer Hardware Work?  💻🛠🔬  [3D Animated Teardown]",
-      "id": "HWpi9n2H3kE",
-      "pin": "d86ws7mQYIg"
+      "id": "d86ws7mQYIg"
      },
      {
       "k": "a",
@@ -1123,9 +1105,7 @@
      {
       "k": "v",
       "note": "What Git and GitHub are, and why version control exists.",
-      "swap": "What is Git and GitHub?",
-      "id": "fIMySI_gZJU",
-      "pin": "QzvA7r-WndM"
+      "id": "QzvA7r-WndM"
      },
      {
       "k": "v",
@@ -1457,9 +1437,7 @@
      {
       "k": "v",
       "note": "The essential SQL in one hour. Practise every query.",
-      "swap": "Learn SQL Beginner to Advanced in Under 4 Hours",
-      "id": "7mz73uXD9DA",
-      "pin": "OT1RErkfLNQ"
+      "id": "OT1RErkfLNQ"
      },
      {
       "k": "v",
@@ -1558,9 +1536,7 @@
      {
       "k": "v",
       "note": "Why we look for evidence that we're right instead of trying to prove ourselves wrong.",
-      "swap": "The Most Common Cognitive Bias",
-      "id": "B01qMFMAgUQ",
-      "pin": "vKA4w2O61Xo"
+      "id": "vKA4w2O61Xo"
      },
      {
       "k": "a",
@@ -1695,9 +1671,7 @@
      {
       "k": "v",
       "note": "Layered, event-driven, microservices and other common shapes side by side.",
-      "swap": "Top 5 Most Used Architecture Patterns",
-      "id": "126ALse1rWA",
-      "pin": "f6zXyq4VPP8"
+      "id": "f6zXyq4VPP8"
      },
      {
       "k": "v",
@@ -1889,9 +1863,7 @@
      {
       "k": "v",
       "note": "Single sign-on across many apps.",
-      "swap": "What Is Single Sign-on (SSO)? How It Works",
-      "id": "5KChrGWFcpk",
-      "pin": "O1cRJWYF-g4"
+      "id": "O1cRJWYF-g4"
      }
     ]
    },
@@ -1901,9 +1873,7 @@
      {
       "k": "v",
       "note": "A step-by-step method for designing any system.",
-      "swap": "System Design Interview: A Step-By-Step Guide",
-      "id": "bwt09KXDH94",
-      "pin": "i7twT3x5yv8"
+      "id": "i7twT3x5yv8"
      },
      {
       "k": "v",
@@ -2077,9 +2047,7 @@
      {
       "k": "v",
       "note": "SQL injection: the classic way websites get hacked.",
-      "swap": "SQL Injection Hacking Tutorial (Beginner to Advanced)",
-      "id": "_jKylhJtPmI",
-      "pin": "yusJWttsD5o"
+      "id": "yusJWttsD5o"
      },
      {
       "k": "v",
@@ -2104,9 +2072,7 @@
      {
       "k": "v",
       "note": "How TLS uses it to protect the web.",
-      "swap": "SSL, TLS, HTTPS Explained",
-      "id": "hExRDVZHhig",
-      "pin": "j9QmMEWmcfo"
+      "id": "j9QmMEWmcfo"
      },
      {
       "k": "a",
@@ -14525,6 +14491,11 @@
      {
       "k": "v",
       "id": "kx6314HoVPI",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "qGPH0rxoBwE",
       "note": ""
      }
     ]

@@ -124,6 +124,7 @@ Yellow: lists you edit by hand. Blue: scripts (dashed border: runs on a local ma
 |---|---|
 | `channels.json` | The channel list: handle, tier, topic and optionally `pin`. This is the part to edit. |
 | `fetch.py` | Pulls every channel's uploads with [yt-dlp](https://github.com/yt-dlp/yt-dlp) (no API key) and writes `videos.json`. |
+| `subs.json` | The last known subscriber count of each channel, kept up to date by `fetch.py`. YouTube often leaves the count off a channel page; without this, the channel would look like it had none and be dropped. |
 | `enrich.py` | Embeds every title with [bge-small](https://huggingface.co/BAAI/bge-small-en-v1.5) and writes `similar.json` (More like this); with articles it also writes `similar_articles.json`, `links.json` (videos ↔ articles on the same topic) and `courses.json` (the learning paths, resolved from `curated_paths.json`). |
 | `transcripts.py` | Downloads English subtitles for the Essential channels and writes `search.json`, a compact word index with timestamps. |
 | `discover.json` | Keyword search queries for videos and articles from any channel or site, in a `python` group (searched as "python …" and filtered to Python content), a `general` group, and one group per Focus section under `hubs` (`agents`, `langchain`, `azure`), each with the topic its results get and its own thresholds (`hub_min_views`, `hub_per_query`). |
@@ -152,7 +153,7 @@ Only an article's title, a short description (the author's own summary or openin
 
 ## Update the data
 
-A GitHub Action ([`refresh.yml`](.github/workflows/refresh.yml)) runs nightly at 03:17 UTC: it re-fetches every channel and every blog (new posts and fresh HN points), rebuilds the similarity files, and commits the result, which redeploys the site. If a dataset comes back much smaller than the live one (e.g. YouTube blocks the runner), it keeps the live version of that file. You can also start it by hand from the Actions tab.
+A GitHub Action ([`refresh.yml`](.github/workflows/refresh.yml)) runs nightly at 03:17 UTC: it re-fetches every channel and every blog (new posts and fresh HN points), rebuilds the similarity files, and commits the result, which redeploys the site. If a dataset comes back much smaller than the live one (e.g. YouTube blocks the runner), it keeps the live version of that file and the run ends red, so the next hourly run tries again. You can also start it by hand from the Actions tab.
 
 Transcripts are refreshed every morning on a local machine rather than in an Action, because YouTube blocks subtitle downloads from CI runners: `python3 transcripts.py` fetches subtitles for any new videos from the Essential channels and rebuilds `search.json`, which is then committed. The transcripts themselves (~40 MB) are never committed; only the compact word index is published.
 

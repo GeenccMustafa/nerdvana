@@ -29,7 +29,7 @@
   {"handle": "Telusko",           "tier": "A", "topic": "Programming", "pin": true},
   {"handle": "WebDevSimplified",  "tier": "A", "topic": "Web Dev"},
   {"handle": "KevinPowell",       "tier": "A", "topic": "Web Dev"},
-  {"handle": "t3dotgg",           "tier": "B", "topic": "Web Dev"},
+  {"handle": "theo",              "tier": "B", "topic": "Web Dev"},
   {"handle": "ThePrimeagen",      "tier": "A", "topic": "Programming"},
   {"handle": "Computerphile",     "tier": "S", "topic": "Programming"},
   {"handle": "CSDojo",            "tier": "B", "topic": "Programming"},
