@@ -5,18 +5,18 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-06T19:37:07Z</updated>
+  <updated>2026-12-06T19:55:21Z</updated>
   <author><name>Nerdvana</name></author>
   <entry>
     <id>tag:nerdvana,2026:video:Pm09l-_p1eM</id>
     <title>▶ The 115" TV Made for Millionaires</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Pm09l-_p1eM"/>
     <updated>2026-12-06T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 3.4M views · 23 min</summary>
+    <summary>Video · Linus Tech Tips · 3.5M views · 23 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:qzK2hSTWCZU</id>
-    <title>▶ The BEST Smartphones of 2026.</title>
+    <title>▶ The BEST Smartphone of 2026.</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=qzK2hSTWCZU"/>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>Video · Mrwhosetheboss · 3.5M views · 18 min</summary>
@@ -110,14 +110,14 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:AbNJtcEoqL8</id>
-    <title>▶ Runaway Truck Ramps Are Weird</title>
+    <title>▶ How Runaway Truck Ramps Work</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=AbNJtcEoqL8"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Video · Practical Engineering · 1.9M views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Me_NU5PI8Vk</id>
-    <title>▶ The biggest launch in gaming history has one major flaw...</title>
+    <title>▶ Did a 15-year-old just beat Rockstar to the GTA VI PC port?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Me_NU5PI8Vk"/>
     <updated>2026-12-02T00:00:00Z</updated>
     <summary>Video · Fireship · 1.7M views · 6 min</summary>
@@ -127,7 +127,7 @@ Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back
     <title>The bitter lesson for agent memory</title>
     <link href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"/>
     <updated>2026-12-02T00:00:00Z</updated>
-    <summary>Article · Discovered · ▲ 490 on Hacker News · 17 min read
+    <summary>Article · Discovered · ▲ 494 on Hacker News · 17 min read
 
 Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.</summary>
   </entry>
