@@ -158,7 +158,7 @@
   "title": "AI agents, from LLM calls to multi-agent systems",
   "level": "Intermediate",
   "blurb": "What you need to build agents and chatbots at work, in order: what an agent is, structured output and tool calling, a first agent from scratch, context, RAG and memory, MCP, frameworks, design patterns and multi-agent orchestration, then evals and production. Ends with agents on Azure.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "sections": [
    {
     "title": "What an agent is",
@@ -961,7 +961,7 @@
   "title": "Rust",
   "level": "Intermediate",
   "blurb": "Rust for people who already code: why it exists, ownership and borrowing, modelling data with enums and traits, fearless concurrency and async, and an honest look at where it pays off.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "sections": [
    {
     "title": "Why Rust",
@@ -1528,7 +1528,7 @@
   "title": "Software design and architecture",
   "level": "Intermediate",
   "blurb": "A handbook for building software that lasts: thinking clearly about trade-offs, keeping things simple, code design and patterns, architecture, scaling, and living with change.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "sections": [
    {
     "title": "Thinking clearly",
@@ -14520,6 +14520,16 @@
    {
     "title": "Lectures, autumn 2026",
     "steps": [
+     {
+      "k": "v",
+      "id": "QCv-HMzsJ9U",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "RMt6D0oxBDg",
+      "note": ""
+     },
      {
       "k": "v",
       "id": "I7zvCSGMkoc",
