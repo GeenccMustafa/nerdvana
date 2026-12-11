@@ -17391,7 +17391,7 @@
   "id": "transformers-llms-stanford",
   "title": "Transformers and large language models (Stanford CME295)",
   "level": "Intermediate",
-  "blurb": "From the transformer to how LLMs are trained, tuned, made to reason, turned into agents and evaluated. The autumn 2026 edition follows as its lectures come out.",
+  "blurb": "From the transformer to how LLMs are trained, tuned, made to reason, turned into agents and evaluated. Both editions are complete: autumn 2025 and the new autumn 2026.",
   "topic": "AI",
   "by": "Stanford Online",
   "h": "stanfordonline",
