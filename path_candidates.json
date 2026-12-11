@@ -4,6 +4,15 @@
   "step": "Python + AI: Large Language Models",
   "current": "Python + AI: Large Language Models",
   "kind": "v",
+  "candidate": "7lCL2P8krEc",
+  "title": "AI Inference Engineering Explained: What Happens Behind an LLM API Call?",
+  "gain": 0.031
+ },
+ {
+  "path": "agents",
+  "step": "Python + AI: Large Language Models",
+  "current": "Python + AI: Large Language Models",
+  "kind": "v",
   "candidate": "rYElE9GZudA",
   "title": "Turn Local LLM into AI Agent with Python",
   "gain": 0.03
