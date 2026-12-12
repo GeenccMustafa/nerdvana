@@ -27,6 +27,15 @@
   "gain": 0.061
  },
  {
+  "path": "agents",
+  "step": "Learn Live: Fundamentals of AI agents on Azure",
+  "current": "Learn Live: Fundamentals of AI agents on Azure",
+  "kind": "v",
+  "candidate": "9MYxzt00GHU",
+  "title": "Build an AI Agent with Microsoft Foundry",
+  "gain": 0.042
+ },
+ {
   "path": "software-design",
   "step": "Monolith First",
   "current": "Monolith First",
