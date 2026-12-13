@@ -5,14 +5,21 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-12T03:22:43Z</updated>
+  <updated>2026-12-13T03:25:57Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:video:JQ9DVTD6fGw</id>
+    <title>▶ The company that guards your secrets just lost its own...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=JQ9DVTD6fGw"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.2M views · 5 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:794fe3a924</id>
     <title>GPT-6.3 Astra</title>
     <link href="https://openai.com/index/introducing-gpt-6-3-astra/"/>
     <updated>2026-12-11T19:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1179 on Hacker News · 12 min read
+    <summary>Article · OpenAI · ▲ 1718 on Hacker News · 12 min read
 
 We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
   </entry>
@@ -21,7 +28,7 @@ We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest wor
     <title>Stop the STOP CSAM Act</title>
     <link href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"/>
     <updated>2026-12-11T15:48:04Z</updated>
-    <summary>Article · Matthew Green · ▲ 750 on Hacker News · 3 min read
+    <summary>Article · Matthew Green · ▲ 937 on Hacker News · 3 min read
 
 This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But …</summary>
   </entry>
@@ -30,23 +37,23 @@ This is a slightly expanded version of a Twitter/Bluesky thread, and reads like 
     <title>▶ Why the Internet is Dying.</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=QGIY1frbVik"/>
     <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 6.9M views · 25 min</summary>
+    <summary>Video · Mrwhosetheboss · 7.9M views · 25 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:060a6a1da5</id>
     <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
     <link href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"/>
     <updated>2026-12-10T14:00:00Z</updated>
-    <summary>Article · Google DeepMind · ▲ 319 on Hacker News
+    <summary>Article · Google DeepMind · ▲ 322 on Hacker News
 
 AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:58baab04cb</id>
-    <title>Unpatched Critical Vulnerabilities in Orjson</title>
+    <title>Unpatched critical vulnerabilities in orjson</title>
     <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"/>
     <updated>2026-12-10T12:00:00Z</updated>
-    <summary>Article · Trail of Bits · ▲ 232 on Hacker News · 8 min read
+    <summary>Article · Trail of Bits · ▲ 266 on Hacker News · 8 min read
 
 Unpatched orjson flaws can enable code execution and JSON cache poisoning. We explain risks, show exploits, and offer migration options, including meteorjson.</summary>
   </entry>
@@ -55,7 +62,7 @@ Unpatched orjson flaws can enable code execution and JSON cache poisoning. We ex
     <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
     <link href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"/>
     <updated>2026-12-10T10:00:00Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 1192 on Hacker News · 6 min read
+    <summary>Article · Cloudflare Blog · ▲ 1207 on Hacker News · 6 min read
 
 On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in…</summary>
   </entry>
@@ -64,14 +71,14 @@ On January 2, 2027, as a result of a recent court order, Cloudflare will stop of
     <title>The x86-64 levels do not match the hardware</title>
     <link href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"/>
     <updated>2026-12-10T00:43:23Z</updated>
-    <summary>Article · Daniel Lemire · ▲ 140 on Hacker News</summary>
+    <summary>Article · Daniel Lemire · ▲ 146 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:c303627dbf</id>
     <title>How much water and electricity does AI use?</title>
     <link href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/"/>
     <updated>2026-12-09T09:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 263 on Hacker News · 7 min read
+    <summary>Article · OpenAI · ▲ 265 on Hacker News · 7 min read
 
 New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</summary>
   </entry>
@@ -89,21 +96,28 @@ Microsoft today released updates to plug more than 1,300 security holes in Windo
     <title>▶ A Viewer Saved My Life - Numberphile</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=OURyWqHb5M4"/>
     <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Numberphile · 2.0M views · 9 min</summary>
+    <summary>Video · Numberphile · 2.2M views · 9 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:-4EfKOl0RTk</id>
+    <title>▶ Giving My Kids the ONLY Affordable PC Upgrade</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=-4EfKOl0RTk"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.6M views · 16 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Om5BiG1LgKI</id>
     <title>▶ I went back to my old job to tear down their new 3D printer</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Om5BiG1LgKI"/>
     <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Stuff Made Here · 1.5M views · 54 min</summary>
+    <summary>Video · Stuff Made Here · 1.6M views · 54 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:yn0CqeYfmTM</id>
     <title>▶ Something Strange Is Going On With Quantum Computing</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=yn0CqeYfmTM"/>
     <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Sabine Hossenfelder · 1.5M views · 7 min</summary>
+    <summary>Video · Sabine Hossenfelder · 1.6M views · 7 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:7ff302d0df</id>
@@ -119,14 +133,14 @@ In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to
     <title>▶ Stealth is so much weirder than I thought...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=A_5xGnBny0k"/>
     <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Video · Veritasium · 7.8M views · 37 min</summary>
+    <summary>Video · Veritasium · 8.4M views · 37 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SiIsHbsI_oY</id>
     <title>▶ The World's First 4K Monitor Was INSANE</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SiIsHbsI_oY"/>
     <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.4M views · 18 min</summary>
+    <summary>Video · Linus Tech Tips · 2.5M views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:smdGqiV2oyk</id>
@@ -149,20 +163,6 @@ By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a 
     <title>▶ Is Motorola... Back?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=m4sSThxGQL4"/>
     <updated>2026-12-07T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 8.1M views · 15 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:Pm09l-_p1eM</id>
-    <title>▶ We Tested the 115" TV Built for Millionaires</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=Pm09l-_p1eM"/>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 6.6M views · 23 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:-V_CUW6mZTQ</id>
-    <title>▶ Indian Tutors are on a Different Level? (LATITY-019)</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=-V_CUW6mZTQ"/>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>Video · ElectroBOOM · 1.8M views · 15 min</summary>
+    <summary>Video · Marques Brownlee · 8.4M views · 15 min</summary>
   </entry>
 </feed>
