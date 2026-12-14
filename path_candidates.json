@@ -28,6 +28,15 @@
  },
  {
   "path": "agents",
+  "step": "You should write an agent",
+  "current": "You should write an agent",
+  "kind": "a",
+  "candidate": "05d6d8b900",
+  "title": "A Language for Nobody",
+  "gain": 0.034
+ },
+ {
+  "path": "agents",
   "step": "Learn Live: Fundamentals of AI agents on Azure",
   "current": "Learn Live: Fundamentals of AI agents on Azure",
   "kind": "v",

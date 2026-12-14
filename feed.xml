@@ -5,21 +5,44 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-13T03:25:57Z</updated>
+  <updated>2026-12-14T03:19:47Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:05d6d8b900</id>
+    <title>A Language for Nobody</title>
+    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <summary>Article · Armin Ronacher · ▲ 75 on Hacker News · 7 min read
+
+Earlier in the year I wrote about what a language for agents . The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:uuXSg6BG2ZI</id>
+    <title>▶ These Tablets are Lying to You</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=uuXSg6BG2ZI"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 2.1M views · 15 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:JQ9DVTD6fGw</id>
     <title>▶ The company that guards your secrets just lost its own...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=JQ9DVTD6fGw"/>
     <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.2M views · 5 min</summary>
+    <summary>Video · Fireship · 1.4M views · 5 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:DqJv5m-Tr6s</id>
+    <title>▶ Introducing GPT-6.3 Astra</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=DqJv5m-Tr6s"/>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <summary>Video · OpenAI · 1.4M views · 2 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:794fe3a924</id>
     <title>GPT-6.3 Astra</title>
     <link href="https://openai.com/index/introducing-gpt-6-3-astra/"/>
     <updated>2026-12-11T19:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1718 on Hacker News · 12 min read
+    <summary>Article · OpenAI · ▲ 1745 on Hacker News · 12 min read
 
 We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
   </entry>
@@ -28,7 +51,7 @@ We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest wor
     <title>Stop the STOP CSAM Act</title>
     <link href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"/>
     <updated>2026-12-11T15:48:04Z</updated>
-    <summary>Article · Matthew Green · ▲ 937 on Hacker News · 3 min read
+    <summary>Article · Matthew Green · ▲ 1023 on Hacker News · 3 min read
 
 This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But …</summary>
   </entry>
@@ -37,7 +60,7 @@ This is a slightly expanded version of a Twitter/Bluesky thread, and reads like 
     <title>▶ Why the Internet is Dying.</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=QGIY1frbVik"/>
     <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 7.9M views · 25 min</summary>
+    <summary>Video · Mrwhosetheboss · 8.5M views · 25 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:060a6a1da5</id>
@@ -53,7 +76,7 @@ AlphaFold Kinome uses 3D protein structure to map how cells send signals across 
     <title>Unpatched critical vulnerabilities in orjson</title>
     <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"/>
     <updated>2026-12-10T12:00:00Z</updated>
-    <summary>Article · Trail of Bits · ▲ 266 on Hacker News · 8 min read
+    <summary>Article · Trail of Bits · ▲ 282 on Hacker News · 8 min read
 
 Unpatched orjson flaws can enable code execution and JSON cache poisoning. We explain risks, show exploits, and offer migration options, including meteorjson.</summary>
   </entry>
@@ -62,7 +85,7 @@ Unpatched orjson flaws can enable code execution and JSON cache poisoning. We ex
     <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
     <link href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/"/>
     <updated>2026-12-10T10:00:00Z</updated>
-    <summary>Article · Cloudflare Blog · ▲ 1207 on Hacker News · 6 min read
+    <summary>Article · Cloudflare Blog · ▲ 1212 on Hacker News · 6 min read
 
 On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in…</summary>
   </entry>
@@ -96,14 +119,7 @@ Microsoft today released updates to plug more than 1,300 security holes in Windo
     <title>▶ A Viewer Saved My Life - Numberphile</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=OURyWqHb5M4"/>
     <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Numberphile · 2.2M views · 9 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:-4EfKOl0RTk</id>
-    <title>▶ Giving My Kids the ONLY Affordable PC Upgrade</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=-4EfKOl0RTk"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.6M views · 16 min</summary>
+    <summary>Video · Numberphile · 2.5M views · 9 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Om5BiG1LgKI</id>
@@ -120,11 +136,18 @@ Microsoft today released updates to plug more than 1,300 security holes in Windo
     <summary>Video · Sabine Hossenfelder · 1.6M views · 7 min</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:video:wr_RP850CIY</id>
+    <title>▶ What Googlers built with Gemini 4 Neon</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=wr_RP850CIY"/>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>Video · Google for Developers · 1.4M views · 7 min</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:article:7ff302d0df</id>
     <title>The Intel 8087 chip: logarithm algorithms</title>
     <link href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"/>
     <updated>2026-12-08T17:33:50Z</updated>
-    <summary>Article · Ken Shirriff · ▲ 169 on Hacker News · 53 min read
+    <summary>Article · Ken Shirriff · ▲ 170 on Hacker News · 53 min read
 
 In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...</summary>
   </entry>
@@ -133,36 +156,13 @@ In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to
     <title>▶ Stealth is so much weirder than I thought...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=A_5xGnBny0k"/>
     <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Video · Veritasium · 8.4M views · 37 min</summary>
+    <summary>Video · Veritasium · 8.8M views · 37 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:SiIsHbsI_oY</id>
     <title>▶ The World's First 4K Monitor Was INSANE</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=SiIsHbsI_oY"/>
     <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.5M views · 18 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:smdGqiV2oyk</id>
-    <title>▶ My two worst fears, in one place.</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=smdGqiV2oyk"/>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 1.2M views · 16 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:110c23c4ea</id>
-    <title>Measuring the impact of ads on Netflix</title>
-    <link href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d"/>
-    <updated>2026-12-07T17:01:02Z</updated>
-    <summary>Article · Netflix TechBlog · ▲ 63 on Hacker News
-
-By Colin Gray , Qianwei Shen , Yan Yang Opening Scene The Netflix ads tier is a large and growing platform for advertisers, reaching over 250 million monthly active viewers worldwide as of mid-2026. Advertisers know…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:m4sSThxGQL4</id>
-    <title>▶ Is Motorola... Back?</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=m4sSThxGQL4"/>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 8.4M views · 15 min</summary>
+    <summary>Video · Linus Tech Tips · 2.6M views · 18 min</summary>
   </entry>
 </feed>
