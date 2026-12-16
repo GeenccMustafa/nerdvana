@@ -5,14 +5,42 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-15T03:23:46Z</updated>
+  <updated>2026-12-16T03:23:55Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:video:h_eoe--f5Jk</id>
+    <title>▶ The Most Terrifying Virus on Earth</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=h_eoe--f5Jk"/>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>Video · Kurzgesagt – In a Nutshell · 3.0M views · 16 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:kQf7sUyjQ_o</id>
+    <title>▶ OpenAI just set a new high score on the only benchmark that matters...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=kQf7sUyjQ_o"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.7M views · 6 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:PTuBIC_1tmc</id>
+    <title>▶ Meet Skydive in ChatGPT</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=PTuBIC_1tmc"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Video · OpenAI · 1.2M views · 2 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:KGX3NoVxPEM</id>
+    <title>▶ 45 tonnes, 2000rpm, no brakes.</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=KGX3NoVxPEM"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Video · Tom Scott · 994K views · 24 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:65e7b41be4</id>
     <title>Skydive</title>
     <link href="https://openai.com/index/meet-skydive/"/>
     <updated>2026-12-14T18:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1133 on Hacker News · 7 min read
+    <summary>Article · OpenAI · ▲ 1668 on Hacker News · 7 min read
 
 Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</summary>
   </entry>
@@ -21,14 +49,23 @@ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi
     <title>▶ Costco Knows Something I Don't</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=2Dnj9Dw-lX0"/>
     <updated>2026-12-14T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.2M views · 17 min</summary>
+    <summary>Video · Linus Tech Tips · 2.5M views · 17 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:071efacee7</id>
+    <title>Go Contributions in the LLM Era</title>
+    <link href="https://go.dev/blog/llm-era"/>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Article · The Go Blog · ▲ 351 on Hacker News · 7 min read
+
+Expectations of and policy for LLM-generated contributions to Go.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:b74696659a</id>
     <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
     <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"/>
     <updated>2026-12-13T22:16:51Z</updated>
-    <summary>Article · Simon Willison · ▲ 206 on Hacker News · 7 min read
+    <summary>Article · Simon Willison · ▲ 906 on Hacker News · 7 min read
 
 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …</summary>
   </entry>
@@ -37,35 +74,35 @@ It’s only been generally available for about 48 hours, but it’s quickly beco
     <title>AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors</title>
     <link href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"/>
     <updated>2026-12-12T21:18:38Z</updated>
-    <summary>Article · Discovered · ▲ 696 on Hacker News</summary>
+    <summary>Article · Discovered · ▲ 702 on Hacker News</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:uuXSg6BG2ZI</id>
     <title>▶ These Tablets are Lying to You</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=uuXSg6BG2ZI"/>
     <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.4M views · 15 min</summary>
+    <summary>Video · Linus Tech Tips · 2.6M views · 15 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:DqJv5m-Tr6s</id>
     <title>▶ Introducing GPT-6.3 Astra</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=DqJv5m-Tr6s"/>
     <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · OpenAI · 1.9M views · 2 min</summary>
+    <summary>Video · OpenAI · 2.2M views · 2 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:JQ9DVTD6fGw</id>
-    <title>▶ The company that guards your secrets just lost its own...</title>
+    <title>▶ A masterclass in how not to handle a security breach...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=JQ9DVTD6fGw"/>
     <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.5M views · 5 min</summary>
+    <summary>Video · Fireship · 1.6M views · 5 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:794fe3a924</id>
     <title>GPT-6.3 Astra</title>
     <link href="https://openai.com/index/introducing-gpt-6-3-astra/"/>
     <updated>2026-12-11T19:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1771 on Hacker News · 12 min read
+    <summary>Article · OpenAI · ▲ 1777 on Hacker News · 12 min read
 
 We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
   </entry>
@@ -74,7 +111,7 @@ We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest wor
     <title>Stop the STOP CSAM Act</title>
     <link href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"/>
     <updated>2026-12-11T15:48:04Z</updated>
-    <summary>Article · Matthew Green · ▲ 1035 on Hacker News · 3 min read
+    <summary>Article · Matthew Green · ▲ 1039 on Hacker News · 3 min read
 
 This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But …</summary>
   </entry>
@@ -83,14 +120,14 @@ This is a slightly expanded version of a Twitter/Bluesky thread, and reads like 
     <title>▶ Why the Internet is Dying.</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=QGIY1frbVik"/>
     <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 9.0M views · 25 min</summary>
+    <summary>Video · Mrwhosetheboss · 9.6M views · 25 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Qltb4iDnizw</id>
     <title>▶ A Pump With No Moving Parts</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Qltb4iDnizw"/>
     <updated>2026-12-11T00:00:00Z</updated>
-    <summary>Video · Steve Mould · 1.4M views · 12 min</summary>
+    <summary>Video · Steve Mould · 1.5M views · 12 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:060a6a1da5</id>
@@ -106,7 +143,7 @@ AlphaFold Kinome uses 3D protein structure to map how cells send signals across 
     <title>Unpatched critical vulnerabilities in orjson</title>
     <link href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"/>
     <updated>2026-12-10T12:00:00Z</updated>
-    <summary>Article · Trail of Bits · ▲ 282 on Hacker News · 8 min read
+    <summary>Article · Trail of Bits · ▲ 284 on Hacker News · 8 min read
 
 Unpatched orjson flaws can enable code execution and JSON cache poisoning. We explain risks, show exploits, and offer migration options, including meteorjson.</summary>
   </entry>
@@ -125,42 +162,5 @@ On January 2, 2027, as a result of a recent court order, Cloudflare will stop of
     <link href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"/>
     <updated>2026-12-10T00:43:23Z</updated>
     <summary>Article · Daniel Lemire · ▲ 146 on Hacker News</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:OURyWqHb5M4</id>
-    <title>▶ A Viewer Saved My Life - Numberphile</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=OURyWqHb5M4"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Numberphile · 2.8M views · 9 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:wr_RP850CIY</id>
-    <title>▶ What Googlers built with Gemini 4 Neon</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=wr_RP850CIY"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Google for Developers · 2.0M views · 7 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:yn0CqeYfmTM</id>
-    <title>▶ Something Strange Is Going On With Quantum Computing</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=yn0CqeYfmTM"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · Sabine Hossenfelder · 1.6M views · 7 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:y2YWcvTg-h4</id>
-    <title>▶ GTA6 is Fully Running on PC... Did Rockstar make a HUGE Mistake?</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=y2YWcvTg-h4"/>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <summary>Video · JayzTwoCents · 1.2M views · 21 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:7ff302d0df</id>
-    <title>The Intel 8087 chip: logarithm algorithms</title>
-    <link href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"/>
-    <updated>2026-12-08T17:33:50Z</updated>
-    <summary>Article · Ken Shirriff · ▲ 170 on Hacker News · 53 min read
-
-In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...</summary>
   </entry>
 </feed>
