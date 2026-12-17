@@ -536,7 +536,8 @@ const store = {
 /* ---------- Sync across browsers ----------
    Signed in, these keys are kept by a small Cloudflare Worker (sync/worker.js). Each key carries the time it
    last changed here and the newer copy wins; the first sign-in in a browser merges instead, so nothing is lost. */
-const SYNC_URL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://localhost:8787" : "https://nerdvana-sync.muerselerhan.workers.dev";
+// Every copy of the site, localhost included, syncs with the live Worker; set localStorage "syncDev" to use `wrangler dev` instead
+const SYNC_URL = localStorage.getItem("syncDev") ? "http://localhost:8787" : "https://nerdvana-sync.hirayama-san.workers.dev";
 const SYNC_KEYS = new Set(["seen", "read", "later", "readLater", "progress", "ytonly", "theme", "cc", "autoplay"]);
 const raw = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 const sync = { token: localStorage.getItem("syncToken"), ts: raw("syncTs", {}), dirty: new Set(raw("syncDirty", [])), timer: null, last: 0, busy: false };
@@ -1672,7 +1673,7 @@ window.addEventListener("pagehide", saveCurrentProgress);
 { let taps = 0, tt;
   $("header .brand h1").addEventListener("click", () => {
     clearTimeout(tt); tt = setTimeout(() => { taps = 0; }, 1000);
-    if (++taps >= 5) { taps = 0; location.href = "https://cme295-rehber.muerselerhan.workers.dev/"; }
+    if (++taps >= 5) { taps = 0; location.href = "https://cme295-rehber.hirayama-san.workers.dev/"; }
   });
 }
 
