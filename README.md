@@ -191,7 +191,7 @@ npx wrangler secret put SYNC_PASSWORD     # pick a long password
 npx wrangler deploy                       # prints https://nerdvana-sync.<you>.workers.dev
 ```
 
-Then put that address in `SYNC_URL` in `index.html`. To try it locally, put `SYNC_PASSWORD="…"` in `sync/.dev.vars` (git-ignored) and run `npx wrangler dev`; on `localhost` the site talks to it at port 8787.
+Then put that address in `SYNC_URL` in `index.html`. To try it locally, put `SYNC_PASSWORD="…"` in `sync/.dev.vars` (git-ignored) run `npx wrangler dev`, and set `localStorage.syncDev = "1"` in the browser console; the site then talks to it at port 8787 instead of the live Worker. Without that flag, `localhost` syncs with the live Worker like the published site.
 
 ## Suggest a channel or blog
 
