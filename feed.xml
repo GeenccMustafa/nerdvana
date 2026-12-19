@@ -5,28 +5,53 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-18T03:13:01Z</updated>
+  <updated>2026-12-19T03:16:46Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:31b0d23d93</id>
+    <title>GPT‑Live‑1.2 with full-duplex video</title>
+    <link href="https://openai.com/index/introducing-gpt-live-1-2/"/>
+    <updated>2026-12-18T08:00:00Z</updated>
+    <summary>Article · OpenAI · ▲ 410 on Hacker News · 9 min read
+
+GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Dcfc4CezDy0</id>
     <title>▶ Very Normal Video</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Dcfc4CezDy0"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Michael Reeves · 5.5M views · 40 min</summary>
+    <summary>Video · Michael Reeves · 7.3M views · 40 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:FKPw0JcmFrE</id>
     <title>▶ Smartphone Awards 2026!</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=FKPw0JcmFrE"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 3.0M views · 34 min</summary>
+    <summary>Video · Marques Brownlee · 3.7M views · 34 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:gDui2Yjezmo</id>
+    <title>▶ Jensen's worst month just got even worse...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=gDui2Yjezmo"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.6M views · 6 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:cdb4f5ec18</id>
+    <title>Lies, Damned Lies, and AI Benchmarks</title>
+    <link href="https://hamel.dev/blog/posts/benchmarks/"/>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <summary>Article · Hamel Husain · ▲ 497 on Hacker News · 24 min read
+
+Don’t use somebody else’s score to choose a model.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:4f2b7baaa4</id>
     <title>AI attack tools are making margin calls on tech debt</title>
     <link href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"/>
     <updated>2026-12-16T03:00:29Z</updated>
-    <summary>Article · Krebs on Security · ▲ 518 on Hacker News · 8 min read
+    <summary>Article · Krebs on Security · ▲ 523 on Hacker News · 8 min read
 
 The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…</summary>
   </entry>
@@ -35,16 +60,39 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
     <title>▶ The Most Terrifying Virus on Earth</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=h_eoe--f5Jk"/>
     <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Kurzgesagt – In a Nutshell · 7.0M views · 16 min</summary>
+    <summary>Video · Kurzgesagt – In a Nutshell · 7.9M views · 16 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:b-MVZQAdhwE</id>
+    <title>▶ Look at Me. I Am The ISP Now</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=b-MVZQAdhwE"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 2.3M views · 30 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:WH4E2UaiTiQ</id>
+    <title>▶ The Secret Pipe Saving Europe’s Most Fairytale Lake</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=WH4E2UaiTiQ"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video · Practical Engineering · 1.2M views · 22 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:e25f881b9b</id>
     <title>Pwned Rewind: Your Data Breach History in Review</title>
     <link href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"/>
     <updated>2026-12-15T16:05:21Z</updated>
-    <summary>Article · Troy Hunt · ▲ 122 on Hacker News · 2 min read
+    <summary>Article · Troy Hunt · ▲ 123 on Hacker News · 2 min read
 
 I found my Spotify "Wrapped" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:3cb7c1d1e1</id>
+    <title>The case of the bug that caused network cards to catch fire</title>
+    <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/"/>
+    <updated>2026-12-15T15:00:00Z</updated>
+    <summary>Article · The Old New Thing · ▲ 107 on Hacker News · 2 min read
+
+Each attempt to fix it literally burns a repro.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:1c7208963e</id>
@@ -60,14 +108,14 @@ Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança
     <title>▶ OpenAI just crashed Anthropic's trillion-dollar party...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=kQf7sUyjQ_o"/>
     <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.2M views · 6 min</summary>
+    <summary>Video · Fireship · 2.3M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:PTuBIC_1tmc</id>
     <title>▶ Meet Skydive in ChatGPT</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=PTuBIC_1tmc"/>
     <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video · OpenAI · 1.8M views · 2 min</summary>
+    <summary>Video · OpenAI · 1.9M views · 2 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:KGX3NoVxPEM</id>
@@ -77,20 +125,11 @@ Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança
     <summary>Video · Tom Scott · 1.2M views · 24 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:0285c5fffb</id>
-    <title>The Xserve Raid Battery Module Has an iBook G3 Battery Inside</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"/>
-    <updated>2026-12-14T22:47:00Z</updated>
-    <summary>Article · Jeff Geerling · ▲ 102 on Hacker News · 2 min read
-
-I recently acquired an Xserve RAID through Facebook Marketplace. Along with it I got two mostly functional Intel Xserves, spare (brand new) Xserve motherboards1, spare power supplies, IDE</summary>
-  </entry>
-  <entry>
     <id>tag:nerdvana,2026:article:65e7b41be4</id>
     <title>Skydive</title>
     <link href="https://openai.com/index/meet-skydive/"/>
     <updated>2026-12-14T18:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1697 on Hacker News · 7 min read
+    <summary>Article · OpenAI · ▲ 1699 on Hacker News · 7 min read
 
 Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</summary>
   </entry>
@@ -99,14 +138,14 @@ Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voi
     <title>▶ Costco Knows Something I Don't</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=2Dnj9Dw-lX0"/>
     <updated>2026-12-14T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.7M views · 17 min</summary>
+    <summary>Video · Linus Tech Tips · 2.8M views · 17 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:071efacee7</id>
     <title>Go Contributions in the LLM Era</title>
     <link href="https://go.dev/blog/llm-era"/>
     <updated>2026-12-14T00:00:00Z</updated>
-    <summary>Article · The Go Blog · ▲ 527 on Hacker News · 7 min read
+    <summary>Article · The Go Blog · ▲ 533 on Hacker News · 7 min read
 
 Expectations of and policy for LLM-generated contributions to Go.</summary>
   </entry>
@@ -115,7 +154,7 @@ Expectations of and policy for LLM-generated contributions to Go.</summary>
     <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
     <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"/>
     <updated>2026-12-13T22:16:51Z</updated>
-    <summary>Article · Simon Willison · ▲ 948 on Hacker News · 7 min read
+    <summary>Article · Simon Willison · ▲ 950 on Hacker News · 7 min read
 
 It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …</summary>
   </entry>
@@ -125,44 +164,5 @@ It’s only been generally available for about 48 hours, but it’s quickly beco
     <link href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"/>
     <updated>2026-12-12T21:18:38Z</updated>
     <summary>Article · Discovered · ▲ 705 on Hacker News</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:uuXSg6BG2ZI</id>
-    <title>▶ These Tablets are Lying to You</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=uuXSg6BG2ZI"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.9M views · 15 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:DqJv5m-Tr6s</id>
-    <title>▶ Introducing GPT-6.3 Astra</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=DqJv5m-Tr6s"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · OpenAI · 2.6M views · 2 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:JQ9DVTD6fGw</id>
-    <title>▶ The company that guards your secrets just lost its own...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=JQ9DVTD6fGw"/>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.6M views · 5 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:794fe3a924</id>
-    <title>GPT-6.3 Astra</title>
-    <link href="https://openai.com/index/introducing-gpt-6-3-astra/"/>
-    <updated>2026-12-11T19:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1779 on Hacker News · 12 min read
-
-We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:2263441b41</id>
-    <title>Stop the STOP CSAM Act</title>
-    <link href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"/>
-    <updated>2026-12-11T15:48:04Z</updated>
-    <summary>Article · Matthew Green · ▲ 1041 on Hacker News · 3 min read
-
-This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But …</summary>
   </entry>
 </feed>
