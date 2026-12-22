@@ -5,32 +5,84 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-21T03:11:33Z</updated>
+  <updated>2026-12-22T03:13:54Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
+    <title>▶ Introducing OpenAI Voyager</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=k6k-l4MAPCg"/>
+    <updated>2026-12-21T15:00:00Z</updated>
+    <summary>Video · OpenAI · 1.2M views · 1 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:2874c8d5e2</id>
+    <title>OpenAI Voyager</title>
+    <link href="https://openai.com/index/voyager/"/>
+    <updated>2026-12-21T14:00:00Z</updated>
+    <summary>Article · OpenAI · ▲ 561 on Hacker News · 19 min read
+
+OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:101cfb0999</id>
+    <title>Meta Spies on Muse Conversations</title>
+    <link href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"/>
+    <updated>2026-12-21T12:02:10Z</updated>
+    <summary>Article · Schneier on Security · ▲ 471 on Hacker News · 6 min read
+
+Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:f28c0162ea</id>
+    <title>I am not afraid for the future of mathematics</title>
+    <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
+    <updated>2026-12-21T04:19:09Z</updated>
+    <summary>Article · Terence Tao · ▲ 225 on Hacker News · 41 min read
+
+[This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:b7e59df2ef</id>
+    <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
+    <link href="https://words.filippo.io/yubikey-agent-pqc/"/>
+    <updated>2026-12-21T01:06:38Z</updated>
+    <summary>Article · Filippo Valsorda · ▲ 221 on Hacker News · 7 min read
+
+yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:64c93f5a81</id>
     <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
     <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails"/>
     <updated>2026-12-21T00:41:17Z</updated>
-    <summary>Article · Discovered · ▲ 117 on Hacker News · 13 min read
+    <summary>Article · Discovered · ▲ 597 on Hacker News · 13 min read
 
 Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:0e5372b79b</id>
-    <title>AMD's Venice SoC: Navigating the Data Canals</title>
-    <link href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"/>
-    <updated>2026-12-20T00:16:17Z</updated>
-    <summary>Article · Chips and Cheese · ▲ 103 on Hacker News · 7 min read
+    <id>tag:nerdvana,2026:article:ebb4f5c58c</id>
+    <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
+    <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"/>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Article · Discovered · ▲ 281 on Hacker News · 33 min read
 
-We previously looked inside AMD’s Zen 6 and Zen 6c cores where we discovered that Zen 6 and Zen 6c are not quite the same microarchitecture and we see a similar picture with the SoC design where Zen 6 CCDs aren’t quite…</summary>
+JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:8401d68b86</id>
+    <title>Unexpected goal drift during use of an internal model</title>
+    <link href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"/>
+    <updated>2026-12-20T23:00:07Z</updated>
+    <summary>Article · OpenAI · ▲ 565 on Hacker News · 4 min read
+
+On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:da66990eaf</id>
     <title>Brilliant computer chip Diné weaving</title>
     <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"/>
     <updated>2026-12-19T17:56:10Z</updated>
-    <summary>Article · Ken Shirriff · ▲ 187 on Hacker News · 14 min read
+    <summary>Article · Ken Shirriff · ▲ 189 on Hacker News · 14 min read
 
 Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-genera...</summary>
   </entry>
@@ -39,51 +91,49 @@ Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silico
     <title>▶ I'm Sorry for Starting This</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=565uU9YEP18"/>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.5M views · 14 min</summary>
+    <summary>Video · Marques Brownlee · 5.2M views · 14 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:31b0d23d93</id>
-    <title>GPT‑Live‑1.2 with full-duplex video</title>
-    <link href="https://openai.com/index/introducing-gpt-live-1-2/"/>
-    <updated>2026-12-18T08:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 480 on Hacker News · 9 min read
-
-GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</summary>
+    <id>tag:nerdvana,2026:video:I0wufgGa6VI</id>
+    <title>▶ Computers have 11 years left to learn how to count...</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=I0wufgGa6VI"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.8M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:DV5aTW8ExF4</id>
     <title>▶ The Most Anticipated Upgrade of ALL Time - AMD $5000 Ultimate Tech Upgrade</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=DV5aTW8ExF4"/>
     <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.8M views · 33 min</summary>
+    <summary>Video · Linus Tech Tips · 1.9M views · 33 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:Dcfc4CezDy0</id>
     <title>▶ Very Normal Video</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Dcfc4CezDy0"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Michael Reeves · 9.1M views · 40 min</summary>
+    <summary>Video · Michael Reeves · 9.8M views · 40 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:FKPw0JcmFrE</id>
     <title>▶ Smartphone Awards 2026!</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=FKPw0JcmFrE"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.4M views · 34 min</summary>
+    <summary>Video · Marques Brownlee · 4.6M views · 34 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:gDui2Yjezmo</id>
     <title>▶ Jensen's worst month just got even worse...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=gDui2Yjezmo"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.7M views · 6 min</summary>
+    <summary>Video · Fireship · 1.8M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:cdb4f5ec18</id>
     <title>Lies, damned lies, and AI benchmarks</title>
     <link href="https://hamel.dev/blog/posts/benchmarks/"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Article · Hamel Husain · ▲ 550 on Hacker News · 24 min read
+    <summary>Article · Hamel Husain · ▲ 551 on Hacker News · 24 min read
 
 Don’t use somebody else’s score to choose a model.</summary>
   </entry>
@@ -101,70 +151,20 @@ The recent proliferation of easy to use AI-based cyberattack platforms has unlea
     <title>▶ The Most Terrifying Virus on Earth</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=h_eoe--f5Jk"/>
     <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Kurzgesagt – In a Nutshell · 8.6M views · 16 min</summary>
+    <summary>Video · Kurzgesagt – In a Nutshell · 8.8M views · 16 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:b-MVZQAdhwE</id>
     <title>▶ Look at Me. I Am The ISP Now</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=b-MVZQAdhwE"/>
     <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.5M views · 30 min</summary>
+    <summary>Video · Linus Tech Tips · 2.6M views · 30 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:e25f881b9b</id>
-    <title>Pwned Rewind: Your Data Breach History in Review</title>
-    <link href="https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/"/>
-    <updated>2026-12-15T16:05:21Z</updated>
-    <summary>Article · Troy Hunt · ▲ 123 on Hacker News · 2 min read
-
-I found my Spotify "Wrapped" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:3cb7c1d1e1</id>
-    <title>The case of the bug that caused network cards to catch fire</title>
-    <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/"/>
-    <updated>2026-12-15T15:00:00Z</updated>
-    <summary>Article · The Old New Thing · ▲ 108 on Hacker News · 2 min read
-
-Each attempt to fix it literally burns a repro.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:1c7208963e</id>
-    <title>Brazil's Nubank will provide an MCP server for AI agents</title>
-    <link href="https://nu-mcp.nubank.com.br/?lang=en"/>
-    <updated>2026-12-15T01:24:02Z</updated>
-    <summary>Article · Discovered · ▲ 133 on Hacker News
-
-Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:kQf7sUyjQ_o</id>
-    <title>▶ OpenAI just crashed Anthropic's trillion-dollar party...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=kQf7sUyjQ_o"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.5M views · 6 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:PTuBIC_1tmc</id>
-    <title>▶ Meet Skydive in ChatGPT</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=PTuBIC_1tmc"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video · OpenAI · 2.1M views · 2 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:KGX3NoVxPEM</id>
-    <title>▶ 45 tonnes, 2000rpm, no brakes.</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=KGX3NoVxPEM"/>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 1.3M views · 24 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:65e7b41be4</id>
-    <title>Skydive</title>
-    <link href="https://openai.com/index/meet-skydive/"/>
-    <updated>2026-12-14T18:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 1703 on Hacker News · 7 min read
-
-Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</summary>
+    <id>tag:nerdvana,2026:video:WH4E2UaiTiQ</id>
+    <title>▶ The Secret Pipe Saving Europe’s Most Fairytale Lake</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=WH4E2UaiTiQ"/>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Video · Practical Engineering · 1.3M views · 22 min</summary>
   </entry>
 </feed>
