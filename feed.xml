@@ -5,21 +5,37 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-22T03:13:54Z</updated>
+  <updated>2026-12-23T03:11:28Z</updated>
   <author><name>Nerdvana</name></author>
   <entry>
     <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
     <title>▶ Introducing OpenAI Voyager</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=k6k-l4MAPCg"/>
-    <updated>2026-12-21T15:00:00Z</updated>
-    <summary>Video · OpenAI · 1.2M views · 1 min</summary>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video · OpenAI · 1.6M views · 1 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:jnKVe2eIlGo</id>
+    <title>▶ AI Learns to Fly a Car (Deep Reinforcement Learning)</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=jnKVe2eIlGo"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video · Code Bullet · 1.3M views · 24 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:55d9285397</id>
+    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
+    <updated>2026-12-21T23:47:39Z</updated>
+    <summary>Article · Simon Willison · ▲ 704 on Hacker News · 5 min read
+
+Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:2874c8d5e2</id>
     <title>OpenAI Voyager</title>
     <link href="https://openai.com/index/voyager/"/>
     <updated>2026-12-21T14:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 561 on Hacker News · 19 min read
+    <summary>Article · OpenAI · ▲ 641 on Hacker News · 19 min read
 
 OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
   </entry>
@@ -28,7 +44,7 @@ OpenAI Voyager is a new program giving companies and researchers access to the n
     <title>Meta Spies on Muse Conversations</title>
     <link href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"/>
     <updated>2026-12-21T12:02:10Z</updated>
-    <summary>Article · Schneier on Security · ▲ 471 on Hacker News · 6 min read
+    <summary>Article · Schneier on Security · ▲ 501 on Hacker News · 6 min read
 
 Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that…</summary>
   </entry>
@@ -37,7 +53,7 @@ Of course Meta is spying on your conversations with its AI models—how could th
     <title>I am not afraid for the future of mathematics</title>
     <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
     <updated>2026-12-21T04:19:09Z</updated>
-    <summary>Article · Terence Tao · ▲ 225 on Hacker News · 41 min read
+    <summary>Article · Terence Tao · ▲ 267 on Hacker News · 41 min read
 
 [This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that…</summary>
   </entry>
@@ -46,7 +62,7 @@ Of course Meta is spying on your conversations with its AI models—how could th
     <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
     <link href="https://words.filippo.io/yubikey-agent-pqc/"/>
     <updated>2026-12-21T01:06:38Z</updated>
-    <summary>Article · Filippo Valsorda · ▲ 221 on Hacker News · 7 min read
+    <summary>Article · Filippo Valsorda · ▲ 233 on Hacker News · 7 min read
 
 yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.</summary>
   </entry>
@@ -55,7 +71,7 @@ yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 
     <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
     <link href="https://danclark.org/blog/anthropic-verified-ai-guardrails"/>
     <updated>2026-12-21T00:41:17Z</updated>
-    <summary>Article · Discovered · ▲ 597 on Hacker News · 13 min read
+    <summary>Article · Discovered · ▲ 605 on Hacker News · 13 min read
 
 Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</summary>
   </entry>
@@ -64,7 +80,7 @@ Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</
     <title>4k malicious agent skills on skills.sh deliver a Windows infostealer</title>
     <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"/>
     <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Article · Discovered · ▲ 281 on Hacker News · 33 min read
+    <summary>Article · Discovered · ▲ 332 on Hacker News · 33 min read
 
 JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts. Each skill…</summary>
   </entry>
@@ -73,16 +89,30 @@ JFrog Security Research found more than 8,000 fake agent skills, published from 
     <title>Unexpected goal drift during use of an internal model</title>
     <link href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"/>
     <updated>2026-12-20T23:00:07Z</updated>
-    <summary>Article · OpenAI · ▲ 565 on Hacker News · 4 min read
+    <summary>Article · OpenAI · ▲ 584 on Hacker News · 4 min read
 
 On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:EfQBoVmV-Xw</id>
+    <title>▶ Every Other Laptop is WEAK</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=EfQBoVmV-Xw"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.3M views · 35 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:wuKlZtYJzCA</id>
+    <title>▶ It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=wuKlZtYJzCA"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <summary>Video · SmarterEveryDay · 1.2M views · 38 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:da66990eaf</id>
     <title>Brilliant computer chip Diné weaving</title>
     <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"/>
     <updated>2026-12-19T17:56:10Z</updated>
-    <summary>Article · Ken Shirriff · ▲ 189 on Hacker News · 14 min read
+    <summary>Article · Ken Shirriff · ▲ 191 on Hacker News · 14 min read
 
 Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-genera...</summary>
   </entry>
@@ -91,14 +121,14 @@ Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silico
     <title>▶ I'm Sorry for Starting This</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=565uU9YEP18"/>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 5.2M views · 14 min</summary>
+    <summary>Video · Marques Brownlee · 5.6M views · 14 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:I0wufgGa6VI</id>
     <title>▶ Computers have 11 years left to learn how to count...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=I0wufgGa6VI"/>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.8M views · 6 min</summary>
+    <summary>Video · Fireship · 2.0M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:DV5aTW8ExF4</id>
@@ -112,14 +142,14 @@ Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silico
     <title>▶ Very Normal Video</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Dcfc4CezDy0"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Michael Reeves · 9.8M views · 40 min</summary>
+    <summary>Video · Michael Reeves · 10.0M views · 40 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:FKPw0JcmFrE</id>
     <title>▶ Smartphone Awards 2026!</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=FKPw0JcmFrE"/>
     <updated>2026-12-17T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 4.6M views · 34 min</summary>
+    <summary>Video · Marques Brownlee · 4.7M views · 34 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:gDui2Yjezmo</id>
@@ -136,35 +166,5 @@ Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silico
     <summary>Article · Hamel Husain · ▲ 551 on Hacker News · 24 min read
 
 Don’t use somebody else’s score to choose a model.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:4f2b7baaa4</id>
-    <title>AI attack tools are making margin calls on tech debt</title>
-    <link href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"/>
-    <updated>2026-12-16T03:00:29Z</updated>
-    <summary>Article · Krebs on Security · ▲ 525 on Hacker News · 8 min read
-
-The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:h_eoe--f5Jk</id>
-    <title>▶ The Most Terrifying Virus on Earth</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=h_eoe--f5Jk"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Kurzgesagt – In a Nutshell · 8.8M views · 16 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:b-MVZQAdhwE</id>
-    <title>▶ Look at Me. I Am The ISP Now</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=b-MVZQAdhwE"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.6M views · 30 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:WH4E2UaiTiQ</id>
-    <title>▶ The Secret Pipe Saving Europe’s Most Fairytale Lake</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=WH4E2UaiTiQ"/>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <summary>Video · Practical Engineering · 1.3M views · 22 min</summary>
   </entry>
 </feed>
