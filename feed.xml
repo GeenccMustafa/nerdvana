@@ -5,67 +5,74 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-24T03:13:38Z</updated>
+  <updated>2026-12-25T03:14:55Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:ab5b0007e2</id>
+    <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
+    <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
+    <updated>2026-12-24T15:00:00Z</updated>
+    <summary>Article · Jeff Geerling · ▲ 435 on Hacker News · 9 min read
+
+Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:UuPoIBXOttw</id>
+    <title>▶ OnePlus 16 Review But I Respect Your Time</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=UuPoIBXOttw"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Video · Marques Brownlee · 2.6M views · 8 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:7OFVKTmT1pI</id>
     <title>▶ Foldable Phones Should Have Failed. Why Didn’t They?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=7OFVKTmT1pI"/>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 1.6M views · 15 min</summary>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Video · Mrwhosetheboss · 2.1M views · 15 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:aPqG5OIbiJo</id>
-    <title>▶ Anthropic's best model now comes with a very long naughty list...</title>
+    <title>▶ Anthropic's new model is here... can it beat Gemini 4 and Astra?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=aPqG5OIbiJo"/>
     <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video · Fireship · 1.9M views · 6 min</summary>
+    <summary>Video · Fireship · 2.3M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:jnKVe2eIlGo</id>
     <title>▶ AI Learns to Fly a Car (Deep Reinforcement Learning)</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=jnKVe2eIlGo"/>
     <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Code Bullet · 1.9M views · 24 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
-    <title>▶ Introducing OpenAI Voyager</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=k6k-l4MAPCg"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · OpenAI · 1.6M views · 1 min</summary>
+    <summary>Video · Code Bullet · 2.2M views · 24 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:QdPBNbWylK8</id>
     <title>▶ The most complicated machine ever sold</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=QdPBNbWylK8"/>
     <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 1.5M views · 20 min</summary>
+    <summary>Video · Tom Scott · 1.7M views · 20 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
+    <title>▶ Introducing OpenAI Voyager</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=k6k-l4MAPCg"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video · OpenAI · 1.7M views · 1 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:55d9285397</id>
     <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
     <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
     <updated>2026-12-21T23:47:39Z</updated>
-    <summary>Article · Simon Willison · ▲ 716 on Hacker News · 5 min read
+    <summary>Article · Simon Willison · ▲ 720 on Hacker News · 5 min read
 
 Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:c0ec222340</id>
-    <title>OpenWrt 25.12.7 fixes critical vulnerability</title>
-    <link href="https://lwn.net/Articles/1115634/"/>
-    <updated>2026-12-21T19:48:17Z</updated>
-    <summary>Article · LWN.net · ▲ 177 on Hacker News · 2 min read
-
-Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a [...]</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:2874c8d5e2</id>
     <title>OpenAI Voyager</title>
     <link href="https://openai.com/index/voyager/"/>
     <updated>2026-12-21T14:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 648 on Hacker News · 19 min read
+    <summary>Article · OpenAI · ▲ 649 on Hacker News · 19 min read
 
 OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
   </entry>
@@ -74,7 +81,7 @@ OpenAI Voyager is a new program giving companies and researchers access to the n
     <title>Meta Spies on Muse Conversations</title>
     <link href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"/>
     <updated>2026-12-21T12:02:10Z</updated>
-    <summary>Article · Schneier on Security · ▲ 502 on Hacker News · 6 min read
+    <summary>Article · Schneier on Security · ▲ 503 on Hacker News · 6 min read
 
 Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that…</summary>
   </entry>
@@ -83,7 +90,7 @@ Of course Meta is spying on your conversations with its AI models—how could th
     <title>I am not afraid for the future of mathematics</title>
     <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
     <updated>2026-12-21T04:19:09Z</updated>
-    <summary>Article · Terence Tao · ▲ 270 on Hacker News · 41 min read
+    <summary>Article · Terence Tao · ▲ 274 on Hacker News · 41 min read
 
 [This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that…</summary>
   </entry>
@@ -151,20 +158,13 @@ Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silico
     <title>▶ I'm Sorry for Starting This</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=565uU9YEP18"/>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 5.9M views · 14 min</summary>
+    <summary>Video · Marques Brownlee · 6.0M views · 14 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:I0wufgGa6VI</id>
     <title>▶ Computers have 11 years left to learn how to count...</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=I0wufgGa6VI"/>
     <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.2M views · 6 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:DV5aTW8ExF4</id>
-    <title>▶ The Most Anticipated Upgrade of ALL Time - AMD $5000 Ultimate Tech Upgrade</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=DV5aTW8ExF4"/>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.0M views · 33 min</summary>
+    <summary>Video · Fireship · 2.3M views · 6 min</summary>
   </entry>
 </feed>
