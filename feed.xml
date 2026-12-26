@@ -5,14 +5,14 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-25T03:14:55Z</updated>
+  <updated>2026-12-26T03:12:24Z</updated>
   <author><name>Nerdvana</name></author>
   <entry>
     <id>tag:nerdvana,2026:article:ab5b0007e2</id>
     <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
     <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
     <updated>2026-12-24T15:00:00Z</updated>
-    <summary>Article · Jeff Geerling · ▲ 435 on Hacker News · 9 min read
+    <summary>Article · Jeff Geerling · ▲ 548 on Hacker News · 9 min read
 
 Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM…</summary>
   </entry>
@@ -21,35 +21,51 @@ Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU...
     <title>▶ OnePlus 16 Review But I Respect Your Time</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=UuPoIBXOttw"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 2.6M views · 8 min</summary>
+    <summary>Video · Marques Brownlee · 3.2M views · 8 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:7OFVKTmT1pI</id>
     <title>▶ Foldable Phones Should Have Failed. Why Didn’t They?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=7OFVKTmT1pI"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 2.1M views · 15 min</summary>
+    <summary>Video · Mrwhosetheboss · 2.4M views · 15 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:85b6c010a3</id>
+    <title>Rust 1.101</title>
+    <link href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Article · Rust Blog · ▲ 195 on Hacker News · 5 min read
+
+The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:aPqG5OIbiJo</id>
     <title>▶ Anthropic's new model is here... can it beat Gemini 4 and Astra?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=aPqG5OIbiJo"/>
     <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.3M views · 6 min</summary>
+    <summary>Video · Fireship · 2.5M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:jnKVe2eIlGo</id>
     <title>▶ AI Learns to Fly a Car (Deep Reinforcement Learning)</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=jnKVe2eIlGo"/>
     <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Code Bullet · 2.2M views · 24 min</summary>
+    <summary>Video · Code Bullet · 2.5M views · 24 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:04MpTEsSTHE</id>
+    <title>▶ Did Anthropic just kill Rust?</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=04MpTEsSTHE"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video · Fireship · 1.9M views · 5 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:QdPBNbWylK8</id>
     <title>▶ The most complicated machine ever sold</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=QdPBNbWylK8"/>
     <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 1.7M views · 20 min</summary>
+    <summary>Video · Tom Scott · 1.8M views · 20 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
@@ -90,7 +106,7 @@ Of course Meta is spying on your conversations with its AI models—how could th
     <title>I am not afraid for the future of mathematics</title>
     <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
     <updated>2026-12-21T04:19:09Z</updated>
-    <summary>Article · Terence Tao · ▲ 274 on Hacker News · 41 min read
+    <summary>Article · Terence Tao · ▲ 275 on Hacker News · 41 min read
 
 [This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that…</summary>
   </entry>
@@ -99,7 +115,7 @@ Of course Meta is spying on your conversations with its AI models—how could th
     <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
     <link href="https://words.filippo.io/yubikey-agent-pqc/"/>
     <updated>2026-12-21T01:06:38Z</updated>
-    <summary>Article · Filippo Valsorda · ▲ 233 on Hacker News · 7 min read
+    <summary>Article · Filippo Valsorda · ▲ 234 on Hacker News · 7 min read
 
 yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.</summary>
   </entry>
@@ -111,6 +127,13 @@ yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 
     <summary>Article · Discovered · ▲ 606 on Hacker News · 13 min read
 
 Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:Ghu6Od2nCuA</id>
+    <title>▶ Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=Ghu6Od2nCuA"/>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <summary>Video · Lex Fridman · 1.2M views · 154 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ebb4f5c58c</id>
@@ -126,7 +149,7 @@ JFrog Security Research found more than 8,000 fake agent skills, published from 
     <title>Unexpected goal drift during use of an internal model</title>
     <link href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"/>
     <updated>2026-12-20T23:00:07Z</updated>
-    <summary>Article · OpenAI · ▲ 585 on Hacker News · 4 min read
+    <summary>Article · OpenAI · ▲ 586 on Hacker News · 4 min read
 
 On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</summary>
   </entry>
@@ -135,36 +158,13 @@ On December 19, we identified an incident involving a team of agents powered by 
     <title>▶ Every Other Laptop is WEAK</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=EfQBoVmV-Xw"/>
     <updated>2026-12-20T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.3M views · 35 min</summary>
+    <summary>Video · Linus Tech Tips · 1.4M views · 35 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:wuKlZtYJzCA</id>
     <title>▶ It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=wuKlZtYJzCA"/>
     <updated>2026-12-20T00:00:00Z</updated>
-    <summary>Video · SmarterEveryDay · 1.3M views · 38 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:da66990eaf</id>
-    <title>Brilliant computer chip Diné weaving</title>
-    <link href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"/>
-    <updated>2026-12-19T17:56:10Z</updated>
-    <summary>Article · Ken Shirriff · ▲ 192 on Hacker News · 14 min read
-
-Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-genera...</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:565uU9YEP18</id>
-    <title>▶ I'm Sorry for Starting This</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=565uU9YEP18"/>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 6.0M views · 14 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:I0wufgGa6VI</id>
-    <title>▶ Computers have 11 years left to learn how to count...</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=I0wufgGa6VI"/>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.3M views · 6 min</summary>
+    <summary>Video · SmarterEveryDay · 1.4M views · 38 min</summary>
   </entry>
 </feed>
