@@ -5,14 +5,28 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-26T03:12:24Z</updated>
+  <updated>2026-12-27T03:10:19Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:video:XhxgnM3QQVk</id>
+    <title>▶ Batteries are really good now</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=XhxgnM3QQVk"/>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>Video · Technology Connections · 2.4M views · 52 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:Uy5rlIpWQec</id>
+    <title>▶ How to Spend 2027 If You Want to Work in AI</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=Uy5rlIpWQec"/>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Video · Vizuara · 1.7M views · 3 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ab5b0007e2</id>
     <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
     <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
     <updated>2026-12-24T15:00:00Z</updated>
-    <summary>Article · Jeff Geerling · ▲ 548 on Hacker News · 9 min read
+    <summary>Article · Jeff Geerling · ▲ 558 on Hacker News · 9 min read
 
 Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM…</summary>
   </entry>
@@ -21,21 +35,21 @@ Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU...
     <title>▶ OnePlus 16 Review But I Respect Your Time</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=UuPoIBXOttw"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 3.2M views · 8 min</summary>
+    <summary>Video · Marques Brownlee · 3.6M views · 8 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:7OFVKTmT1pI</id>
     <title>▶ Foldable Phones Should Have Failed. Why Didn’t They?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=7OFVKTmT1pI"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 2.4M views · 15 min</summary>
+    <summary>Video · Mrwhosetheboss · 2.5M views · 15 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:85b6c010a3</id>
     <title>Rust 1.101</title>
     <link href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Article · Rust Blog · ▲ 195 on Hacker News · 5 min read
+    <summary>Article · Rust Blog · ▲ 196 on Hacker News · 5 min read
 
 The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.</summary>
   </entry>
@@ -44,14 +58,21 @@ The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a pro
     <title>▶ Anthropic's new model is here... can it beat Gemini 4 and Astra?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=aPqG5OIbiJo"/>
     <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.5M views · 6 min</summary>
+    <summary>Video · Fireship · 2.6M views · 6 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:jnKVe2eIlGo</id>
     <title>▶ AI Learns to Fly a Car (Deep Reinforcement Learning)</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=jnKVe2eIlGo"/>
     <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Code Bullet · 2.5M views · 24 min</summary>
+    <summary>Video · Code Bullet · 2.7M views · 24 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:QdPBNbWylK8</id>
+    <title>▶ The most complicated machine ever sold</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=QdPBNbWylK8"/>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Video · Tom Scott · 1.9M views · 20 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:04MpTEsSTHE</id>
@@ -59,13 +80,6 @@ The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a pro
     <link href="https://geenccmustafa.github.io/nerdvana/#v=04MpTEsSTHE"/>
     <updated>2026-12-22T00:00:00Z</updated>
     <summary>Video · Fireship · 1.9M views · 5 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:QdPBNbWylK8</id>
-    <title>▶ The most complicated machine ever sold</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=QdPBNbWylK8"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 1.8M views · 20 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
@@ -79,7 +93,7 @@ The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a pro
     <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
     <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
     <updated>2026-12-21T23:47:39Z</updated>
-    <summary>Article · Simon Willison · ▲ 720 on Hacker News · 5 min read
+    <summary>Article · Simon Willison · ▲ 722 on Hacker News · 5 min read
 
 Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …</summary>
   </entry>
@@ -133,7 +147,7 @@ Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</
     <title>▶ Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Ghu6Od2nCuA"/>
     <updated>2026-12-21T00:00:00Z</updated>
-    <summary>Video · Lex Fridman · 1.2M views · 154 min</summary>
+    <summary>Video · Lex Fridman · 1.3M views · 154 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ebb4f5c58c</id>
@@ -152,19 +166,5 @@ JFrog Security Research found more than 8,000 fake agent skills, published from 
     <summary>Article · OpenAI · ▲ 586 on Hacker News · 4 min read
 
 On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:EfQBoVmV-Xw</id>
-    <title>▶ Every Other Laptop is WEAK</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=EfQBoVmV-Xw"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.4M views · 35 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:wuKlZtYJzCA</id>
-    <title>▶ It Took 2 HELICOPTERS and 4 YEARS to make this video (U.S. Coast Guard) - Smarter Every Day 319</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=wuKlZtYJzCA"/>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <summary>Video · SmarterEveryDay · 1.4M views · 38 min</summary>
   </entry>
 </feed>
