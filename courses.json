@@ -722,7 +722,7 @@
       "k": "v",
       "note": "Why memory is slow compared to the CPU, and how caches hide it.",
       "swap": "How CPU Memory & Caches Work - Computerphile",
-      "id": "6JpLD3PUAZk",
+      "id": "yi0FhRqDJfo",
       "pin": "SAk-6gVkio0"
      },
      {
@@ -2139,7 +2139,7 @@
       "k": "v",
       "note": "Why caches exist.",
       "swap": "How CPU Memory & Caches Work - Computerphile",
-      "id": "6JpLD3PUAZk",
+      "id": "TfhL5kBiQVI",
       "pin": "SAk-6gVkio0"
      },
      {
@@ -3885,22 +3885,12 @@
     "steps": [
      {
       "k": "v",
-      "id": "X5zTCgPN_D4",
+      "id": "tjqo8Hnm5mg",
       "note": ""
      },
      {
       "k": "v",
-      "id": "nKRwjXRs4mY",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "trJTgk8miw4",
-      "note": ""
-     },
-     {
-      "k": "v",
-      "id": "oA90QLr_PsM",
+      "id": "nAnCu6s1Iyk",
       "note": ""
      },
      {
@@ -3910,7 +3900,22 @@
      },
      {
       "k": "v",
-      "id": "nAnCu6s1Iyk",
+      "id": "oA90QLr_PsM",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "trJTgk8miw4",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "nKRwjXRs4mY",
+      "note": ""
+     },
+     {
+      "k": "v",
+      "id": "X5zTCgPN_D4",
       "note": ""
      }
     ]
