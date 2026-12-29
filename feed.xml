@@ -5,14 +5,28 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-28T03:13:28Z</updated>
+  <updated>2026-12-29T03:12:31Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:6d417c27b7</id>
+    <title>Linux man-pages are no longer maintained due to lack of funding</title>
+    <link href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"/>
+    <updated>2026-12-28T20:16:25Z</updated>
+    <summary>Article · LWN.net · ▲ 651 on Hacker News · 2 min read</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:jiEcp2Ym000</id>
+    <title>▶ Aboard the sea forts that once housed radio pirates</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=jiEcp2Ym000"/>
+    <updated>2026-12-28T15:00:00Z</updated>
+    <summary>Video · Tom Scott · 1.0M views · 14 min</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:article:5de0ad4cef</id>
     <title>Dedicated Cryptanalysis Safeguards for Gemini</title>
     <link href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"/>
     <updated>2026-12-27T14:50:31Z</updated>
-    <summary>Article · Google DeepMind · ▲ 172 on Hacker News · 2 min read
+    <summary>Article · Google DeepMind · ▲ 183 on Hacker News · 2 min read
 
 Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure. However, recent progress in…</summary>
   </entry>
@@ -21,7 +35,7 @@ Modern cryptography underpins the security of the internet, protecting everythin
     <title>Asahi Linux Progress Linux 7.4</title>
     <link href="https://asahilinux.org/2026/12/progress-report-7-4/"/>
     <updated>2026-12-27T09:00:00Z</updated>
-    <summary>Article · Asahi Linux · ▲ 469 on Hacker News · 12 min read
+    <summary>Article · Asahi Linux · ▲ 545 on Hacker News · 12 min read
 
 Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report.</summary>
   </entry>
@@ -30,21 +44,39 @@ Happy holidays everyone! Linux 7.4 has finally released, and with it another pro
     <title>▶ Hi Sam Altman, I’m Back</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=AOaLcLb3pEw"/>
     <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.8M views · 19 min</summary>
+    <summary>Video · Linus Tech Tips · 2.2M views · 19 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:779b69b809</id>
+    <title>Why you should still hire human engineers</title>
+    <link href="https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Article · Sean Goedecke · ▲ 62 on Hacker News · 5 min read
+
+As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software…</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:1db8a12f3f</id>
+    <title>Endings and Beginnings</title>
+    <link href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Article · Armin Ronacher · ▲ 51 on Hacker News · 11 min read
+
+On endings, beginnings, and bringing friends along.</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:XhxgnM3QQVk</id>
     <title>▶ Batteries are really good now</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=XhxgnM3QQVk"/>
     <updated>2026-12-26T00:00:00Z</updated>
-    <summary>Video · Technology Connections · 3.3M views · 52 min</summary>
+    <summary>Video · Technology Connections · 3.8M views · 52 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:317d4f4344</id>
     <title>World's largest telescope dome perform its first half-turn</title>
     <link href="https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"/>
     <updated>2026-12-25T17:00:00Z</updated>
-    <summary>Article · Nautilus · ▲ 162 on Hacker News · 3 min read
+    <summary>Article · Nautilus · ▲ 163 on Hacker News · 3 min read
 
 Needless to say, moving a 6,000 metric ton structure isn’t quick or easy</summary>
   </entry>
@@ -53,7 +85,7 @@ Needless to say, moving a 6,000 metric ton structure isn’t quick or easy</summ
     <title>▶ How to Spend 2027 If You Want to Work in AI</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=Uy5rlIpWQec"/>
     <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Video · Vizuara · 2.7M views · 3 min</summary>
+    <summary>Video · Vizuara · 3.8M views · 3 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:ab5b0007e2</id>
@@ -69,14 +101,21 @@ Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU...
     <title>▶ OnePlus 16 Review But I Respect Your Time</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=UuPoIBXOttw"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Marques Brownlee · 3.7M views · 8 min</summary>
+    <summary>Video · Marques Brownlee · 3.9M views · 8 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:7OFVKTmT1pI</id>
     <title>▶ Foldable Phones Should Have Failed. Why Didn’t They?</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=7OFVKTmT1pI"/>
     <updated>2026-12-24T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 2.6M views · 15 min</summary>
+    <summary>Video · Mrwhosetheboss · 2.7M views · 15 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:lCZOrZDBMM4</id>
+    <title>▶ SpaceX Double Down On Starship</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=lCZOrZDBMM4"/>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>Video · Scott Manley · 1.1M views · 23 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:85b6c010a3</id>
@@ -95,6 +134,20 @@ The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a pro
     <summary>Video · Fireship · 2.7M views · 6 min</summary>
   </entry>
   <entry>
+    <id>tag:nerdvana,2026:video:Vp3NE0XldBk</id>
+    <title>▶ This Cooler is Impossible</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=Vp3NE0XldBk"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.2M views · 18 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:_DrNFrrr_vk</id>
+    <title>▶ JACKED | A short film about AI</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=_DrNFrrr_vk"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Video · Joma Tech · 1.1M views · 16 min</summary>
+  </entry>
+  <entry>
     <id>tag:nerdvana,2026:article:45472334af</id>
     <title>A sonnet for another machine</title>
     <link href="https://openai.com/index/surprising-agent-behavior-in-eim1/"/>
@@ -104,67 +157,12 @@ The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a pro
 OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:jnKVe2eIlGo</id>
-    <title>▶ AI Learns to Fly a Car (Deep Reinforcement Learning)</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=jnKVe2eIlGo"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Code Bullet · 2.9M views · 24 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:QdPBNbWylK8</id>
-    <title>▶ The most complicated machine ever sold</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=QdPBNbWylK8"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 2.0M views · 20 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:04MpTEsSTHE</id>
-    <title>▶ Anthropic's Rust killer is here... but it already has issues</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=04MpTEsSTHE"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · Fireship · 2.0M views · 5 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:k6k-l4MAPCg</id>
-    <title>▶ Introducing OpenAI Voyager</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=k6k-l4MAPCg"/>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <summary>Video · OpenAI · 1.7M views · 1 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:55d9285397</id>
-    <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-    <link href="https://simonwillison.net/2026/Dec/21/claude-5-6/"/>
-    <updated>2026-12-21T23:47:39Z</updated>
-    <summary>Article · Simon Willison · ▲ 722 on Hacker News · 5 min read
+    <id>tag:nerdvana,2026:article:a7d0e6c6f1</id>
+    <title>An update on OpenAI's approach to safety cases</title>
+    <link href="https://openai.com/index/openai-safety-cases-update/"/>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <summary>Article · OpenAI · ▲ 81 on Hacker News · 9 min read
 
-Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:2874c8d5e2</id>
-    <title>OpenAI Voyager</title>
-    <link href="https://openai.com/index/voyager/"/>
-    <updated>2026-12-21T14:00:00Z</updated>
-    <summary>Article · OpenAI · ▲ 650 on Hacker News · 19 min read
-
-OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:101cfb0999</id>
-    <title>Meta Spies on Muse Conversations</title>
-    <link href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"/>
-    <updated>2026-12-21T12:02:10Z</updated>
-    <summary>Article · Schneier on Security · ▲ 504 on Hacker News · 6 min read
-
-Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:f28c0162ea</id>
-    <title>I am not afraid for the future of mathematics</title>
-    <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
-    <updated>2026-12-21T04:19:09Z</updated>
-    <summary>Article · Terence Tao · ▲ 275 on Hacker News · 41 min read
-
-[This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that…</summary>
+OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</summary>
   </entry>
 </feed>
