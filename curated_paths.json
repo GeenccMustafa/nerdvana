@@ -714,8 +714,8 @@
             "note": "How RAM stores bits, down to the capacitor."
           },
           {
-            "v": "SAk-6gVkio0",
-            "t": "How CPU Memory & Caches Work - Computerphile",
+            "v": "6JpLD3PUAZk",
+            "t": "Why do CPUs Need Caches? - Computerphile",
             "note": "Why memory is slow compared to the CPU, and how caches hide it."
           },
           {
@@ -968,6 +968,11 @@
             "v": "v6RxJsk8otY",
             "t": "What Makes Rust Different?",
             "note": "What sets Rust apart from the languages you know, before any syntax."
+          },
+          {
+            "v": "2hXNd6x9sZs",
+            "t": "How to Learn Rust",
+            "note": "How to go about learning it: what to read, what to build and in which order, before you start."
           }
         ]
       },
@@ -977,17 +982,20 @@
           {
             "v": "T_KrYLW4jw8",
             "t": "Rust Tutorial #1 - Introduction To Rust Programming",
-            "note": "Install Rust and write your first program."
+            "note": "Install Rust and write your first program.",
+            "keep": true
           },
           {
             "v": "gvgBUY8iNO4",
             "t": "Rust Tutorial #2 - Using Rust Tools (cargo, rustfmt)",
-            "note": "Cargo, rustfmt and the tooling you'll use every day."
+            "note": "Cargo, rustfmt and the tooling you'll use every day.",
+            "keep": true
           },
           {
             "v": "xYgfW8cIbMA",
             "t": "Rust Tutorial #3 - Variables, Constants and Shadowing",
-            "note": "Variables, mutability and shadowing, the first places Rust differs."
+            "note": "Variables, mutability and shadowing, the first places Rust differs.",
+            "keep": true
           },
           {
             "a": "f8e840454c",
@@ -2102,6 +2110,156 @@
     ]
   },
   {
+    "id": "cryptography",
+    "title": "Cryptography",
+    "level": "Intermediate",
+    "blurb": "How encryption works and how it is used: AES, hashes, key exchange, RSA and signatures, then TLS, Signal and passkeys, and what quantum computers change. Follows on from Security basics; the math stays light.",
+    "sections": [
+      {
+        "title": "The big picture",
+        "steps": [
+          {
+            "v": "NuyzuNBFWxQ",
+            "t": "7 Cryptography Concepts EVERY Developer Should Know",
+            "note": "Hashing, salts, HMAC, encryption and signatures in eleven minutes, each with a little code. A map of everything below.",
+            "keep": true
+          }
+        ]
+      },
+      {
+        "title": "Secret keys: AES",
+        "steps": [
+          {
+            "v": "DLjzI5dX8jc",
+            "t": "Almost All Web Encryption Works Like This (SP Networks) - Computerphile",
+            "note": "Substitute, permute, mix in the key, repeat: the recipe behind modern block ciphers.",
+            "keep": true
+          },
+          {
+            "v": "O4xNJsjtN6E",
+            "t": "AES Explained (Advanced Encryption Standard) - Computerphile",
+            "note": "The cipher that protects most of your data, one round at a time.",
+            "keep": true
+          }
+        ]
+      },
+      {
+        "title": "Hashes and integrity",
+        "steps": [
+          {
+            "v": "DMtFhACPnTY",
+            "t": "SHA: Secure Hashing Algorithm - Computerphile",
+            "note": "What a cryptographic hash promises, and what SHA does to your bits to deliver it.",
+            "keep": true
+          },
+          {
+            "a": "7583a2f21e",
+            "t": "We didn't encrypt your password, we hashed it",
+            "note": "Hashing is not encryption. The difference, explained through what happens to your password in a breach."
+          },
+          {
+            "v": "wlSG3pEiQdc",
+            "t": "Securing Stream Ciphers (HMAC) - Computerphile",
+            "note": "Encryption alone does not stop tampering. HMAC lets you detect a changed message.",
+            "keep": true
+          },
+          {
+            "a": "71aa1b2cfe",
+            "t": "“YOLO” is not a valid hash construction",
+            "note": "The home-made hash constructions auditors keep finding, why each one breaks and what to use instead."
+          }
+        ]
+      },
+      {
+        "title": "Public keys",
+        "steps": [
+          {
+            "v": "NmM9HA2MQGI",
+            "t": "Secret Key Exchange (Diffie-Hellman) - Computerphile",
+            "note": "How two strangers agree on a secret while everyone listens, without the math.",
+            "keep": true
+          },
+          {
+            "v": "Yjrfm_oRO0w",
+            "t": "Diffie Hellman -the Mathematics bit- Computerphile",
+            "note": "The same exchange with the math: powers, remainders and why it is hard to undo.",
+            "keep": true
+          },
+          {
+            "v": "NF1pwjL9-DE",
+            "t": "Elliptic Curves - Computerphile",
+            "note": "The same idea on a curve: equal security with much shorter keys, which is why it took over.",
+            "keep": true
+          },
+          {
+            "v": "Pq8gNbvfaoM",
+            "t": "RSA Algorithm - How does it work? - I'll PROVE it with an Example! -- Cryptography - Practical TLS",
+            "note": "RSA worked through by hand with small numbers, from picking primes to decrypting.",
+            "keep": true
+          },
+          {
+            "v": "s22eJ1eVLTU",
+            "t": "What are Digital Signatures? - Computerphile",
+            "note": "Turn public keys around to prove who wrote something. Certificates and passkeys rest on this.",
+            "keep": true
+          }
+        ]
+      },
+      {
+        "title": "Putting it together",
+        "steps": [
+          {
+            "v": "86cQJ0MMses",
+            "t": "TLS Handshake Explained - Computerphile",
+            "note": "Key exchange, certificates, AES and hashes in one protocol. It walks through TLS 1.2, the easier version to learn first.",
+            "keep": true
+          },
+          {
+            "a": "7229aba2f7",
+            "t": "Implementing a toy version of TLS 1.3",
+            "note": "Julia Evans writes a tiny TLS 1.3 client in Go, enough to download one page, and shows every step."
+          },
+          {
+            "v": "DXv1boalsDI",
+            "t": "How Signal Instant Messaging Protocol Works (& WhatsApp etc) - Computerphile",
+            "note": "How Signal and WhatsApp set up a shared secret with someone who is offline.",
+            "keep": true
+          },
+          {
+            "v": "xYfiOnufBSk",
+            "t": "How Passkeys Work - Computerphile",
+            "note": "Signatures instead of passwords: how passkeys work and why phishing fails against them."
+          },
+          {
+            "v": "NDgS__J1U-M",
+            "t": "The Private Key Mistake! (TLS Key set to \"4\") - Computerphile",
+            "note": "A certificate authority used the number 4 as a private key. Follow along as it gets broken: good math does not save a bad key."
+          }
+        ]
+      },
+      {
+        "title": "Quantum computers and what to use now",
+        "steps": [
+          {
+            "v": "k_kyepATqB8",
+            "t": "Shor's Algorithm for Quantum Computing - Computerphile",
+            "note": "Why a large quantum computer would break RSA, first with pen and paper, then with the quantum part."
+          },
+          {
+            "v": "1rQEGKjcVEM",
+            "t": "Bank Encryption is Not Broken! - Computerphile",
+            "note": "Lattice cryptography, the 2026 attack on it that made the news, why nothing practical broke, and why key exchange now combines two algorithms."
+          },
+          {
+            "a": "39f35bd0d8",
+            "t": "(Post-Quantum) Cryptographic Right Answers",
+            "note": "What to actually pick today for encryption, hashing, passwords, key exchange and signatures, from a cryptography engineer. Keep it as a reference."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "performance",
     "title": "Performance and the machine",
     "level": "Advanced",
@@ -2116,9 +2274,9 @@
             "note": "How fast computers really are."
           },
           {
-            "v": "SAk-6gVkio0",
-            "t": "How CPU Memory & Caches Work - Computerphile",
-            "note": "Why caches exist."
+            "v": "EmzdmqUWq3o",
+            "t": "C++ cache locality and branch predictability",
+            "note": "Cache misses and mispredicted branches in real C++ code: why the order you touch memory in matters."
           },
           {
             "a": "9b43d8cd10",
