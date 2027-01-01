@@ -5,35 +5,69 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2026-12-31T03:17:16Z</updated>
+  <updated>2027-01-01T03:11:18Z</updated>
   <author><name>Nerdvana</name></author>
+  <entry>
+    <id>tag:nerdvana,2026:article:5d8903b037</id>
+    <title>Grok 5 and River-1-Base</title>
+    <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"/>
+    <updated>2026-12-31T23:33:36Z</updated>
+    <summary>Article · Simon Willison · ▲ 87 on Hacker News · 3 min read
+
+It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this …</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:1da59edb1b</id>
+    <title>Niri 26.12 Released</title>
+    <link href="https://lwn.net/Articles/1117144/"/>
+    <updated>2026-12-31T14:17:58Z</updated>
+    <summary>Article · LWN.net · ▲ 180 on Hacker News
+
+Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the n [...]</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:8dce23a363</id>
+    <title>No One Knows What's Coming</title>
+    <link href="https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"/>
+    <updated>2026-12-31T08:00:00Z</updated>
+    <summary>Article · Bob Nystrom · ▲ 142 on Hacker News · 13 min read
+
+I envy the tech people in my life who are leaping into an AI-driven world confident that it will make their life, career, and the world at large better in a million different ways. I do believe that good things may come…</summary>
+  </entry>
   <entry>
     <id>tag:nerdvana,2026:video:teAo0VKibww</id>
     <title>▶ The Secret Behind China’s Impossibly Cheap Tech</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=teAo0VKibww"/>
-    <updated>2026-12-30T12:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 3.1M views · 28 min</summary>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>Video · Mrwhosetheboss · 5.5M views · 28 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:zjON__Yeak0</id>
-    <title>▶ I Replaced a $6000 Subscription with Local AI</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=zjON__Yeak0"/>
-    <updated>2026-12-30T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 1.0M views · 10 min</summary>
+    <id>tag:nerdvana,2026:video:_lvztttSpS8</id>
+    <title>▶ Radon is a bigger problem than we thought</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=_lvztttSpS8"/>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <summary>Video · Veritasium · 2.6M views · 41 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:dXMw4_hcWpQ</id>
     <title>▶ Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, &amp; Basics</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=dXMw4_hcWpQ"/>
     <updated>2026-12-30T00:00:00Z</updated>
-    <summary>Video · Gamers Nexus · 934K views · 37 min</summary>
+    <summary>Video · Gamers Nexus · 1.2M views · 37 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:zjON__Yeak0</id>
+    <title>▶ I Replaced a $6000 Subscription with Local AI</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=zjON__Yeak0"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video · Linus Tech Tips · 1.1M views · 10 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:715f6566d9</id>
     <title>How to install Anubis on SteamOS</title>
     <link href="https://xeiaso.net/blog/2026/anubis-steam-deck/"/>
     <updated>2026-12-30T00:00:00Z</updated>
-    <summary>Article · Xe Iaso · ▲ 65 on Hacker News
+    <summary>Article · Xe Iaso · ▲ 92 on Hacker News
 
 This does make sense, trust me. There's a reason for all this.</summary>
   </entry>
@@ -42,48 +76,46 @@ This does make sense, trust me. There's a reason for all this.</summary>
     <title>Happy 17th Birthday to Krebsonsecurity.com</title>
     <link href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"/>
     <updated>2026-12-29T23:17:21Z</updated>
-    <summary>Article · Krebs on Security · ▲ 377 on Hacker News · 6 min read
+    <summary>Article · Krebs on Security · ▲ 383 on Hacker News · 6 min read
 
 KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we’ve learned about security. Despite featuring far…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:f5988b1649</id>
-    <title>How Claude Code's compaction changed and what it means for your context</title>
-    <link href="https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html"/>
-    <updated>2026-12-29T20:12:00Z</updated>
-    <summary>Article · Drew Breunig · ▲ 23 on Hacker News · 12 min read
-
-I chased a hunch about Claude’s compaction and found a major change. But how many model releases does it take to turn expertise into superstition?</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:jiEcp2Ym000</id>
     <title>▶ Aboard the sea forts that once housed radio pirates</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=jiEcp2Ym000"/>
     <updated>2026-12-29T00:00:00Z</updated>
-    <summary>Video · Tom Scott · 2.3M views · 14 min</summary>
+    <summary>Video · Tom Scott · 2.5M views · 14 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:W9f1h89iTg0</id>
-    <title>▶ Astronomers Find New Planet In Our Solar System</title>
+    <title>▶ New Evidence for Planet X2 In Our Solar System</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=W9f1h89iTg0"/>
     <updated>2026-12-29T00:00:00Z</updated>
-    <summary>Video · Sabine Hossenfelder · 754K views · 7 min</summary>
+    <summary>Video · Sabine Hossenfelder · 798K views · 7 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:-7TJArk1-bc</id>
+    <title>▶ How Big Tech Destroyed Anna's Archive</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=-7TJArk1-bc"/>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <summary>Video · Mental Outlaw · 762K views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:6d417c27b7</id>
     <title>Linux man-pages are no longer maintained due to lack of funding</title>
     <link href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"/>
     <updated>2026-12-28T20:16:25Z</updated>
-    <summary>Article · LWN.net · ▲ 1004 on Hacker News · 2 min read</summary>
+    <summary>Article · LWN.net · ▲ 1006 on Hacker News · 2 min read</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:3033d5cde4</id>
-    <title>Backdoor in Debian Linux</title>
-    <link href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"/>
-    <updated>2026-12-28T12:03:41Z</updated>
-    <summary>Article · Schneier on Security · ▲ 34 on Hacker News · 1 min read
+    <id>tag:nerdvana,2026:article:d870339613</id>
+    <title>Performance Prompts</title>
+    <link href="https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"/>
+    <updated>2026-12-28T13:00:00Z</updated>
+    <summary>Article · Brendan Gregg · ▲ 324 on Hacker News · 6 min read
 
-Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload…</summary>
+We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently…</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:5de0ad4cef</id>
@@ -99,7 +131,7 @@ Modern cryptography underpins the security of the internet, protecting everythin
     <title>Asahi Linux Progress Linux 7.4</title>
     <link href="https://asahilinux.org/2026/12/progress-report-7-4/"/>
     <updated>2026-12-27T09:00:00Z</updated>
-    <summary>Article · Asahi Linux · ▲ 548 on Hacker News · 12 min read
+    <summary>Article · Asahi Linux · ▲ 549 on Hacker News · 12 min read
 
 Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report.</summary>
   </entry>
@@ -120,49 +152,17 @@ Happy holidays everyone! Linux 7.4 has finally released, and with it another pro
 As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software…</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:article:1db8a12f3f</id>
-    <title>Endings and Beginnings</title>
-    <link href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"/>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Article · Armin Ronacher · ▲ 54 on Hacker News · 11 min read
-
-On endings, beginnings, and bringing friends along.</summary>
-  </entry>
-  <entry>
     <id>tag:nerdvana,2026:video:XhxgnM3QQVk</id>
     <title>▶ Batteries are really good now</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=XhxgnM3QQVk"/>
     <updated>2026-12-26T00:00:00Z</updated>
-    <summary>Video · Technology Connections · 4.3M views · 52 min</summary>
+    <summary>Video · Technology Connections · 4.4M views · 52 min</summary>
   </entry>
   <entry>
-    <id>tag:nerdvana,2026:video:Uy5rlIpWQec</id>
-    <title>▶ How to Spend 2027 If You Want to Work in AI</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=Uy5rlIpWQec"/>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Video · Vizuara · 5.5M views · 3 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:0pWoH1fNruA</id>
-    <title>▶ The Hackintosh is BACK (and it's on Arm)</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=0pWoH1fNruA"/>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Video · Jeff Geerling · 995K views · 10 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:U6nmgTvAfgg</id>
-    <title>▶ Micron's Next Big Memory Scam: Robot RAM "Demand"</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=U6nmgTvAfgg"/>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <summary>Video · Gamers Nexus · 739K views · 29 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:ab5b0007e2</id>
-    <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
-    <link href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"/>
-    <updated>2026-12-24T15:00:00Z</updated>
-    <summary>Article · Jeff Geerling · ▲ 558 on Hacker News · 9 min read
-
-Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively . It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM…</summary>
+    <id>tag:nerdvana,2026:video:4oDvvS3Yjcs</id>
+    <title>▶ Rockstar files DMCA takedown for playing your own GTA VI copy on PC: DMCA fails again</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=4oDvvS3Yjcs"/>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <summary>Video · Louis Rossmann · 689K views · 9 min</summary>
   </entry>
 </feed>
