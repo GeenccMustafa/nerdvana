@@ -5,55 +5,55 @@
   <subtitle>The most-viewed tech videos and most-upvoted tech articles of the last 7 days</subtitle>
   <link href="https://geenccmustafa.github.io/nerdvana/"/>
   <link rel="self" href="https://geenccmustafa.github.io/nerdvana/feed.xml"/>
-  <updated>2027-01-01T03:11:18Z</updated>
+  <updated>2027-01-02T03:14:01Z</updated>
   <author><name>Nerdvana</name></author>
   <entry>
     <id>tag:nerdvana,2026:article:5d8903b037</id>
     <title>Grok 5 and River-1-Base</title>
     <link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/"/>
     <updated>2026-12-31T23:33:36Z</updated>
-    <summary>Article · Simon Willison · ▲ 87 on Hacker News · 3 min read
+    <summary>Article · Simon Willison · ▲ 119 on Hacker News · 3 min read
 
 It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this …</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:article:8dce23a363</id>
+    <title>No One Knows What's Coming</title>
+    <link href="https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"/>
+    <updated>2026-12-31T21:00:27Z</updated>
+    <summary>Article · Bob Nystrom · ▲ 182 on Hacker News · 13 min read
+
+I envy the tech people in my life who are leaping into an AI-driven world confident that it will make their life, career, and the world at large better in a million different ways. I do believe that good things may come…</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:1da59edb1b</id>
     <title>Niri 26.12 Released</title>
     <link href="https://lwn.net/Articles/1117144/"/>
     <updated>2026-12-31T14:17:58Z</updated>
-    <summary>Article · LWN.net · ▲ 180 on Hacker News
+    <summary>Article · LWN.net · ▲ 191 on Hacker News
 
 Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the n [...]</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:article:8dce23a363</id>
-    <title>No One Knows What's Coming</title>
-    <link href="https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/"/>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <summary>Article · Bob Nystrom · ▲ 142 on Hacker News · 13 min read
-
-I envy the tech people in my life who are leaping into an AI-driven world confident that it will make their life, career, and the world at large better in a million different ways. I do believe that good things may come…</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:teAo0VKibww</id>
     <title>▶ The Secret Behind China’s Impossibly Cheap Tech</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=teAo0VKibww"/>
     <updated>2026-12-31T00:00:00Z</updated>
-    <summary>Video · Mrwhosetheboss · 5.5M views · 28 min</summary>
+    <summary>Video · Mrwhosetheboss · 6.9M views · 28 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:_lvztttSpS8</id>
     <title>▶ Radon is a bigger problem than we thought</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=_lvztttSpS8"/>
     <updated>2026-12-31T00:00:00Z</updated>
-    <summary>Video · Veritasium · 2.6M views · 41 min</summary>
+    <summary>Video · Veritasium · 4.5M views · 41 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:dXMw4_hcWpQ</id>
     <title>▶ Valve SteamOS Deep-Dive: GameScope, Wayland, Proton, &amp; Basics</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=dXMw4_hcWpQ"/>
     <updated>2026-12-30T00:00:00Z</updated>
-    <summary>Video · Gamers Nexus · 1.2M views · 37 min</summary>
+    <summary>Video · Gamers Nexus · 1.3M views · 37 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:zjON__Yeak0</id>
@@ -61,6 +61,13 @@ I envy the tech people in my life who are leaping into an AI-driven world confid
     <link href="https://geenccmustafa.github.io/nerdvana/#v=zjON__Yeak0"/>
     <updated>2026-12-30T00:00:00Z</updated>
     <summary>Video · Linus Tech Tips · 1.1M views · 10 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:dEVUis_uG-Y</id>
+    <title>▶ Physicists Are Closing In on Dark Energy</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=dEVUis_uG-Y"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Video · Sabine Hossenfelder · 699K views · 7 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:715f6566d9</id>
@@ -89,31 +96,31 @@ KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:W9f1h89iTg0</id>
-    <title>▶ New Evidence for Planet X2 In Our Solar System</title>
+    <title>▶ Astronomers Find New Planet In Our Solar System</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=W9f1h89iTg0"/>
     <updated>2026-12-29T00:00:00Z</updated>
-    <summary>Video · Sabine Hossenfelder · 798K views · 7 min</summary>
+    <summary>Video · Sabine Hossenfelder · 810K views · 7 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:video:-7TJArk1-bc</id>
-    <title>▶ How Big Tech Destroyed Anna's Archive</title>
+    <title>▶ The Burning Of Anna's Archive</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=-7TJArk1-bc"/>
     <updated>2026-12-29T00:00:00Z</updated>
-    <summary>Video · Mental Outlaw · 762K views · 18 min</summary>
+    <summary>Video · Mental Outlaw · 797K views · 18 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:6d417c27b7</id>
     <title>Linux man-pages are no longer maintained due to lack of funding</title>
     <link href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"/>
     <updated>2026-12-28T20:16:25Z</updated>
-    <summary>Article · LWN.net · ▲ 1006 on Hacker News · 2 min read</summary>
+    <summary>Article · LWN.net · ▲ 1008 on Hacker News · 2 min read</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:d870339613</id>
     <title>Performance Prompts</title>
     <link href="https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"/>
     <updated>2026-12-28T13:00:00Z</updated>
-    <summary>Article · Brendan Gregg · ▲ 324 on Hacker News · 6 min read
+    <summary>Article · Brendan Gregg · ▲ 362 on Hacker News · 6 min read
 
 We've entered a new performance engineering era, one focused on AI prompts, skills, and agents. This is the third era I've encountered after performance math (1960s-2000s) and performance tools (2000s-2020s). I recently…</summary>
   </entry>
@@ -140,7 +147,14 @@ Happy holidays everyone! Linux 7.4 has finally released, and with it another pro
     <title>▶ Hi Sam Altman, I’m Back</title>
     <link href="https://geenccmustafa.github.io/nerdvana/#v=AOaLcLb3pEw"/>
     <updated>2026-12-27T00:00:00Z</updated>
-    <summary>Video · Linus Tech Tips · 2.4M views · 19 min</summary>
+    <summary>Video · Linus Tech Tips · 2.5M views · 19 min</summary>
+  </entry>
+  <entry>
+    <id>tag:nerdvana,2026:video:WAgDpy3XecM</id>
+    <title>▶ Claude Engineering Lead: Stop Using Claude Like It's 2026</title>
+    <link href="https://geenccmustafa.github.io/nerdvana/#v=WAgDpy3XecM"/>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Video · Nate Herk | AI Automation · 646K views · 38 min</summary>
   </entry>
   <entry>
     <id>tag:nerdvana,2026:article:779b69b809</id>
@@ -150,19 +164,5 @@ Happy holidays everyone! Linux 7.4 has finally released, and with it another pro
     <summary>Article · Sean Goedecke · ▲ 62 on Hacker News · 5 min read
 
 As a manager in a tech company, you must be wondering if it’s time yet. Can you roll out the software factories and get rid of all your expensive software…</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:XhxgnM3QQVk</id>
-    <title>▶ Batteries are really good now</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=XhxgnM3QQVk"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <summary>Video · Technology Connections · 4.4M views · 52 min</summary>
-  </entry>
-  <entry>
-    <id>tag:nerdvana,2026:video:4oDvvS3Yjcs</id>
-    <title>▶ Rockstar files DMCA takedown for playing your own GTA VI copy on PC: DMCA fails again</title>
-    <link href="https://geenccmustafa.github.io/nerdvana/#v=4oDvvS3Yjcs"/>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <summary>Video · Louis Rossmann · 689K views · 9 min</summary>
   </entry>
 </feed>
